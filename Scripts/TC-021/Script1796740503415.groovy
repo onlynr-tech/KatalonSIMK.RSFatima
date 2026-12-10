@@ -32,5 +32,7 @@ WebUI.delay(3)
 
 WebUI.click(findTestObject('Page_Dashboard Pegawai - SIMK RS Fatima/a_Pelatihan'))
 
+WebUI.delay(4)
+
 WebUI.closeBrowser()
 

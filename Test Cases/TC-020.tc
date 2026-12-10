@@ -11,16 +11,16 @@
             <value>Abc Dor</value>
          </entry>
          <entry>
+            <key>lastModifiedByName</key>
+            <value>Nurfaida</value>
+         </entry>
+         <entry>
             <key>createdByUuid</key>
             <value>bd190afe-8798-4685-87c8-223e119b71c6</value>
          </entry>
          <entry>
-            <key>lastModifiedByName</key>
-            <value>patricia lubis</value>
-         </entry>
-         <entry>
             <key>lastModifiedByUuid</key>
-            <value>61e41f66-d164-498c-a6bd-b1046f741a36</value>
+            <value>eb83f8ca-b2a3-4ad1-babb-0e1bb378209f</value>
          </entry>
       </properties>
       <type>TESTCASE</type>

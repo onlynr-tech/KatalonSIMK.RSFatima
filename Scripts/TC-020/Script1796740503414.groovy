@@ -20,33 +20,55 @@ import org.openqa.selenium.Keys as Keys
 
 WebUI.openBrowser(null)
 
+WebUI.maximizeWindow()
+
 WebUI.navigateToUrl('https://simk-rsfatima.web.id')
+
+WebUI.delay(2)
 
 WebUI.setText(findTestObject('Page_SIM Kepegawaian - SIMK RS Fatima Parepare/input_Masukkan Username Anda'), '00735')
 
 WebUI.setEncryptedText(findTestObject('Page_SIM Kepegawaian - SIMK RS Fatima Parepare/input_Masukkan Password Anda'), '/bmGRXnOmDU=')
 
+WebUI.delay(2)
+
 WebUI.click(findTestObject('Page_SIM Kepegawaian - SIMK RS Fatima Parepare/button_Masuk'))
-
-WebUI.click(findTestObject('Page_Dashboard Pegawai - SIMK RS Fatima/a_Pelatihan'))
-
-WebUI.click(findTestObject('Page_SIMK RS Fatima Parepare/span_Catat Pelatihan Baru'))
-
-WebUI.click(findTestObject('Page_SIMK RS Fatima Parepare/input_sumber_mandiri'))
-
-WebUI.setText(findTestObject('Page_SIMK RS Fatima Parepare/input_Contoh_ Workshop Penanganan Kasus Kegawatd'), 'Pelatihan sertifikasi masa lalu')
-
-WebUI.setText(findTestObject('Page_SIMK RS Fatima Parepare/input_Tanggal Mulai Pelaksanaan _'), '20/11/2027')
-
-WebUI.setText(findTestObject('Page_SIMK RS Fatima Parepare/input_Jumlah Jam Pelatihan (Jam Pelajaran) _'), '5')
-
-WebUI.setText(findTestObject('Page_SIMK RS Fatima Parepare/input_Contoh_ Kemenkes RI _ IDI _ PPNI _ Diklat'), 'Komite mutu RS fatima')
-
-WebUI.click(findTestObject('Page_SIMK RS Fatima Parepare/span_Simpan Riwayat Pelatihan'))
 
 WebUI.delay(3)
 
-WebUI.click(findTestObject('Page_SIMK RS Fatima Parepare/a_Kembali ke Daftar'))
+WebUI.click(findTestObject('Page_Dashboard Pegawai - SIMK RS Fatima/a_Pelatihan'))
+
+WebUI.delay(2)
+
+WebUI.click(findTestObject('Page_SIMK RS Fatima Parepare/span_Catat Pelatihan Baru'))
+
+WebUI.delay(2)
+
+WebUI.click(findTestObject('Page_SIMK RS Fatima Parepare/input_sumber_mandiri'))
+
+WebUI.delay(2)
+
+WebUI.setText(findTestObject('Page_SIMK RS Fatima Parepare/input_Contoh_ Workshop Penanganan Kasus Kegawatd'), 'Pelatihan Sertifikasi Masa Lalu')
+
+WebUI.delay(2)
+
+WebUI.setText(findTestObject('Page_SIMK RS Fatima Parepare/input_Jumlah Jam Pelatihan (Jam Pelajaran) _'), '5')
+
+WebUI.delay(2)
+
+WebUI.setText(findTestObject('Page_SIMK RS Fatima Parepare/input_Tanggal Mulai Pelaksanaan _'), '20112025')
+
+WebUI.delay(2)
+
+WebUI.setText(findTestObject('Page_SIMK RS Fatima Parepare/input_Tanggal Selesai Pelaksanaan _'), '20112025')
+
+WebUI.delay(2)
+
+WebUI.setText(findTestObject('Page_SIMK RS Fatima Parepare/input_Contoh_ Kemenkes RI _ IDI _ PPNI _ Diklat'), 'Komite Mutu RS Fatima')
+
+WebUI.delay(2)
+
+WebUI.click(findTestObject('Page_SIMK RS Fatima Parepare/span_Simpan Riwayat Pelatihan'))
 
 WebUI.delay(3)
 

@@ -20,29 +20,53 @@ import org.openqa.selenium.Keys as Keys
 
 WebUI.openBrowser(null)
 
+WebUI.maximizeWindow()
+
 WebUI.navigateToUrl('https://simk-rsfatima.web.id')
+
+WebUI.delay(2)
 
 WebUI.setText(findTestObject('Page_SIM Kepegawaian - SIMK RS Fatima Parepare/input_Masukkan Username Anda'), '00735')
 
 WebUI.setEncryptedText(findTestObject('Page_SIM Kepegawaian - SIMK RS Fatima Parepare/input_Masukkan Password Anda'), '/bmGRXnOmDU=')
 
+WebUI.delay(2)
+
 WebUI.click(findTestObject('Page_SIM Kepegawaian - SIMK RS Fatima Parepare/button_Masuk'))
+
+WebUI.delay(3)
 
 WebUI.click(findTestObject('Page_Dashboard Pegawai - SIMK RS Fatima/a_Pelatihan'))
 
+WebUI.delay(2)
+
 WebUI.click(findTestObject('Page_SIMK RS Fatima Parepare/span_Catat Pelatihan Baru'))
+
+WebUI.delay(2)
 
 WebUI.click(findTestObject('Page_SIMK RS Fatima Parepare/label_Catat Daftar Pelatihan Mandiri'))
 
-WebUI.setText(findTestObject('Page_SIMK RS Fatima Parepare/input_Contoh_ Workshop Penanganan Kasus Kegawatd'), 'pelatihan manajemen nyeri')
+WebUI.delay(2)
+
+WebUI.setText(findTestObject('Page_SIMK RS Fatima Parepare/input_Contoh_ Workshop Penanganan Kasus Kegawatd'), 'Pelatihan Manajemen Nyeri')
+
+WebUI.delay(2)
 
 WebUI.setText(findTestObject('Page_SIMK RS Fatima Parepare/input_Jumlah Jam Pelatihan (Jam Pelajaran) _'), '8')
 
-WebUI.setText(findTestObject('Page_SIMK RS Fatima Parepare/input_Tanggal Mulai Pelaksanaan _'), '11/11/2026')
+WebUI.delay(2)
 
-WebUI.setText(findTestObject('input__tanggal_selesai'), '11/11/2026')
+WebUI.setText(findTestObject('Page_SIMK RS Fatima Parepare/input_Tanggal Mulai Pelaksanaan _'), '11112026')
+
+WebUI.delay(2)
+
+WebUI.setText(findTestObject('input__tanggal_selesai'), '11112026')
+
+WebUI.delay(2)
 
 WebUI.setText(findTestObject('Page_SIMK RS Fatima Parepare/input_Contoh_ Kemenkes RI _ IDI _ PPNI _ Diklat'), 'Fatima')
+
+WebUI.delay(2)
 
 WebUI.click(findTestObject('Page_SIMK RS Fatima Parepare/span_Simpan Riwayat Pelatihan'))
 
@@ -50,15 +74,29 @@ WebUI.delay(3)
 
 WebUI.click(findTestObject('Page_SIMK RS Fatima Parepare/span_Keluar Sistem'))
 
+WebUI.delay(2)
+
 WebUI.setText(findTestObject('Page_SIM Kepegawaian - SIMK RS Fatima Parepare/input_Masukkan Username Anda'), '01149')
 
 WebUI.setEncryptedText(findTestObject('Page_SIM Kepegawaian - SIMK RS Fatima Parepare/input_Masukkan Password Anda'), 'l1j0uRz8Wyg=')
 
+WebUI.delay(2)
+
 WebUI.click(findTestObject('Page_SIM Kepegawaian - SIMK RS Fatima Parepare/button_Masuk'))
+
+WebUI.delay(3)
 
 WebUI.click(findTestObject('Page_Dashboard HRD - SIMK RS Fatima/a_Monitoring Pelatihan'))
 
 WebUI.delay(3)
+
+WebUI.setText(findTestObject('input_Cari Pegawai_search'), 'Sabarina')
+
+WebUI.delay(3)
+
+WebUI.click(findTestObject('a_RincianSabarina'))
+
+WebUI.delay(4)
 
 WebUI.closeBrowser()
 
