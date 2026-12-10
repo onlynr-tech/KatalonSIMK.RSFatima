@@ -1,0 +1,110 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>input_Contoh_ Kemenkes RI _ IDI _ PPNI _ Diklat</name>
+   <tag></tag>
+   <elementGuidId>ce904f1f-2457-4077-8cd9-e7c832794392</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>BASIC</key>
+         <value>//*[@type = 'text' and @id = 'penyelenggara' and @name = 'penyelenggara' and @placeholder = 'Contoh: Kemenkes RI / IDI / PPNI / Diklat RS Fatima Parepare']</value>
+      </entry>
+      <entry>
+         <key>XPATH</key>
+         <value>//*[@id = 'penyelenggara']</value>
+      </entry>
+      <entry>
+         <key>CSS</key>
+         <value>#penyelenggara</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <smartLocatorCollection>
+      <entry>
+         <key>SMART_LOCATOR</key>
+         <value>internal:attr=[placeholder=&quot;Contoh: Kemenkes RI / IDI / PPNI / Diklat RS Fatima Parepare&quot;i]</value>
+      </entry>
+   </smartLocatorCollection>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>true</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tag</name>
+      <type>Main</type>
+      <value>input</value>
+      <webElementGuid>4d7ea2da-1083-42b6-a7d9-bdeba699169a</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>type</name>
+      <type>Main</type>
+      <value>text</value>
+      <webElementGuid>ee266333-08f0-4feb-a677-31a85522908a</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>id</name>
+      <type>Main</type>
+      <value>penyelenggara</value>
+      <webElementGuid>649f696d-0ee3-41ca-9a7f-37985adbda37</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>name</name>
+      <type>Main</type>
+      <value>penyelenggara</value>
+      <webElementGuid>396d6ef7-a9f5-4a05-b0a2-b64714e2a37e</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>placeholder</name>
+      <type>Main</type>
+      <value>Contoh: Kemenkes RI / IDI / PPNI / Diklat RS Fatima Parepare</value>
+      <webElementGuid>47d72b17-62f1-4099-999e-18d9853a9738</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>class</name>
+      <type>Main</type>
+      <value>w-full px-3.5 py-2.5 text-xs rounded-xl border border-[#D5E5E0] focus:ring-[#103B32] focus:border-[#103B32] transition</value>
+      <webElementGuid>bf3e8424-ca48-4d51-82e6-f4880da09dd6</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>parent</name>
+      <type>Main</type>
+      <value>md5.v1-a9e09e4195727a2458bbb1ea78407270</value>
+      <webElementGuid>b3569105-b153-40dc-a98f-64df867cc45b</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>//*[@id = 'penyelenggara']</value>
+      <webElementGuid>25846666-98fe-44f6-a3a4-10835af372ff</webElementGuid>
+   </webElementProperties>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:attributes</name>
+      <type>Main</type>
+      <value>//*[@id = 'penyelenggara']</value>
+      <webElementGuid>fd0ce279-f1a4-42e3-838e-d982ea4389a0</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:customAttributes</name>
+      <type>Main</type>
+      <value>//input[@type = 'text' and @id = 'penyelenggara' and @name = 'penyelenggara' and @placeholder = 'Contoh: Kemenkes RI / IDI / PPNI / Diklat RS Fatima Parepare']</value>
+      <webElementGuid>180884cd-2515-4160-a4bb-9df3f10e7f6f</webElementGuid>
+   </webElementXpaths>
+</WebElementEntity>

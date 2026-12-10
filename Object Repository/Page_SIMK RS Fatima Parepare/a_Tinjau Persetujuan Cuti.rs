@@ -1,0 +1,133 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>a_Tinjau Persetujuan Cuti</name>
+   <tag></tag>
+   <elementGuidId>c50623a5-9eab-4938-b7ff-9e6350b0b266</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>XPATH</key>
+         <value>//a[@onclick='event.stopPropagation()']</value>
+      </entry>
+      <entry>
+         <key>CSS</key>
+         <value></value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>true</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tag</name>
+      <type>Main</type>
+      <value>a</value>
+      <webElementGuid>805ccf21-5cf3-4fa2-bfc0-c9fce5912948</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>href</name>
+      <type>Main</type>
+      <value>https://simk-rsfatima.web.id/notifikasi/51/buka</value>
+      <webElementGuid>c6aee67d-3cb0-4ed3-ac8d-f026fcbe23b0</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>onclick</name>
+      <type>Main</type>
+      <value>event.stopPropagation()</value>
+      <webElementGuid>f853153d-e23d-40f0-be60-abe531839f06</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>class</name>
+      <type>Main</type>
+      <value>inline-flex items-center gap-1 text-[#103B32] font-semibold group-hover:underline</value>
+      <webElementGuid>699c267f-0459-44da-aa1f-7c21070cebcf</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>text</name>
+      <type>Main</type>
+      <value>
+                                    Tinjau Persetujuan Cuti
+                                    →
+                                </value>
+      <webElementGuid>76ef22fc-cdd3-4dec-bc75-3db95f983e45</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>id(&quot;content-wrapper&quot;)/main[@class=&quot;flex-1 p-4 sm:p-6 lg:p-8 max-w-7xl mx-auto w-full transition-all duration-300 ease-in-out&quot;]/div[@class=&quot;space-y-6 pt-4 sm:pt-5&quot;]/div[@class=&quot;space-y-3&quot;]/div[@class=&quot;group cursor-pointer bg-white rounded-2xl border border-slate-300 border-l-4 border-l-[#103B32] hover:border-[#103B32] shadow-xs p-4 sm:p-5 transition hover:shadow-md hover:bg-[#FAFDFC] focus:outline-hidden focus:ring-2 focus:ring-[#103B32]/20&quot;]/div[@class=&quot;flex flex-col sm:flex-row sm:items-start justify-between gap-4&quot;]/div[@class=&quot;flex items-start gap-3.5 min-w-0 flex-1&quot;]/div[@class=&quot;space-y-1.5 min-w-0 flex-1&quot;]/div[@class=&quot;pt-1 flex flex-wrap items-center gap-3 text-xs&quot;]/a[@class=&quot;inline-flex items-center gap-1 text-[#103B32] font-semibold group-hover:underline&quot;]</value>
+      <webElementGuid>fb8e3963-ca50-4a05-a818-f4807e620fd4</webElementGuid>
+   </webElementProperties>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:attributes</name>
+      <type>Main</type>
+      <value>//a[@onclick='event.stopPropagation()']</value>
+      <webElementGuid>40f17243-6c37-481b-8ac9-3e6084e7f565</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:idRelative</name>
+      <type>Main</type>
+      <value>//div[@id='content-wrapper']/main/div/div[3]/div/div/div/div[2]/div[2]/a</value>
+      <webElementGuid>cd9ef08c-403f-49d7-b06f-2a57ce069ce0</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='| 2 hours ago'])[1]/following::a[1]</value>
+      <webElementGuid>1a6b869f-dc13-480c-aa24-7dc50a49a9a7</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='Baru'])[1]/following::a[1]</value>
+      <webElementGuid>725f9ef6-2198-4c35-aa45-8280a7eeb0d6</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:href</name>
+      <type>Main</type>
+      <value>//a[contains(@href, 'https://simk-rsfatima.web.id/notifikasi/51/buka')]</value>
+      <webElementGuid>a7f91abb-ac1b-42c0-9c31-cdf2b3ffce53</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:position</name>
+      <type>Main</type>
+      <value>//div[2]/div[2]/a</value>
+      <webElementGuid>36c863b2-9a3f-4864-a7bf-554d9c7de208</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:customAttributes</name>
+      <type>Main</type>
+      <value>//a[@href = 'https://simk-rsfatima.web.id/notifikasi/51/buka' and (text() = '
+                                    Tinjau Persetujuan Cuti
+                                    →
+                                ' or . = '
+                                    Tinjau Persetujuan Cuti
+                                    →
+                                ')]</value>
+      <webElementGuid>befcf586-e2fb-4ac6-a1dd-414b7d79f37f</webElementGuid>
+   </webElementXpaths>
+</WebElementEntity>

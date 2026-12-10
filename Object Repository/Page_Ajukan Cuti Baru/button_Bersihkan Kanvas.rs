@@ -1,0 +1,130 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>button_Bersihkan Kanvas</name>
+   <tag></tag>
+   <elementGuidId>ff31ab13-9341-4abe-a925-8b38ac5564a8</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>XPATH</key>
+         <value>//button[@id='btnClearSignature']</value>
+      </entry>
+      <entry>
+         <key>CSS</key>
+         <value>#btnClearSignature</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>true</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tag</name>
+      <type>Main</type>
+      <value>button</value>
+      <webElementGuid>3dab06ff-d93d-4d0c-96a0-022ed380515b</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>type</name>
+      <type>Main</type>
+      <value>button</value>
+      <webElementGuid>c3177077-8733-4292-bc60-83c96177644c</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>id</name>
+      <type>Main</type>
+      <value>btnClearSignature</value>
+      <webElementGuid>4e9febf6-f11d-4b75-b824-853b3bf1b4a9</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>class</name>
+      <type>Main</type>
+      <value>inline-flex items-center gap-1 px-2.5 py-1 rounded-lg border border-slate-300 bg-white text-slate-700 text-[11px] font-semibold hover:bg-slate-100 transition cursor-pointer</value>
+      <webElementGuid>fe94596b-1d8b-4dbe-a061-7bd215dcdf29</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>text</name>
+      <type>Main</type>
+      <value>
+                        Bersihkan Kanvas
+                    </value>
+      <webElementGuid>6da8bfc5-2f27-41cf-949f-42396c028312</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>id(&quot;btnClearSignature&quot;)</value>
+      <webElementGuid>806d91be-d2d3-40a5-8a07-c6e16f0faa5d</webElementGuid>
+   </webElementProperties>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:attributes</name>
+      <type>Main</type>
+      <value>//button[@id='btnClearSignature']</value>
+      <webElementGuid>b4923ab7-559f-4273-9a52-52ad0745b9c5</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:idRelative</name>
+      <type>Main</type>
+      <value>//div[@id='panelOpsiC']/div/button</value>
+      <webElementGuid>870a2e4b-fa31-4c0d-b26b-1135a96ad6fb</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='Goreskan Tanda Tangan di Kanvas'])[1]/following::button[1]</value>
+      <webElementGuid>7a3c8e8d-29a0-45dc-90b1-12d72928a8ab</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='Gunakan File Tanda Tangan'])[1]/following::button[1]</value>
+      <webElementGuid>afe05579-390a-4c6d-953b-2f905d9c39ba</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='Gunakan tetikus (mouse) atau layar sentuh untuk menggambar tanda tangan'])[1]/preceding::button[1]</value>
+      <webElementGuid>1a1377fb-8f22-4015-b417-398059cd1fb4</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:position</name>
+      <type>Main</type>
+      <value>//div[3]/div/button</value>
+      <webElementGuid>9dd7cbd1-cdb4-40d6-adaa-6cdf6256f680</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:customAttributes</name>
+      <type>Main</type>
+      <value>//button[@type = 'button' and @id = 'btnClearSignature' and (text() = '
+                        Bersihkan Kanvas
+                    ' or . = '
+                        Bersihkan Kanvas
+                    ')]</value>
+      <webElementGuid>a8d774cd-6efc-4a30-b050-64917b0accf4</webElementGuid>
+   </webElementXpaths>
+</WebElementEntity>

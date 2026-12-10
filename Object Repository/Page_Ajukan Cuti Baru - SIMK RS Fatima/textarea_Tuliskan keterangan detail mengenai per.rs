@@ -1,0 +1,110 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>textarea_Tuliskan keterangan detail mengenai per</name>
+   <tag></tag>
+   <elementGuidId>c3cf2680-7043-4f8c-8b69-dc4907d4fd5e</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>CSS</key>
+         <value>#alasan</value>
+      </entry>
+      <entry>
+         <key>XPATH</key>
+         <value>//*[@id = 'alasan']</value>
+      </entry>
+      <entry>
+         <key>BASIC</key>
+         <value>//*[@name = 'alasan' and @id = 'alasan' and @placeholder = 'Tuliskan keterangan detail mengenai permohonan izin cuti Anda...']</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <smartLocatorCollection>
+      <entry>
+         <key>SMART_LOCATOR</key>
+         <value>internal:attr=[placeholder=&quot;Tuliskan keterangan detail mengenai permohonan izin cuti Anda...&quot;i]</value>
+      </entry>
+   </smartLocatorCollection>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>true</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tag</name>
+      <type>Main</type>
+      <value>textarea</value>
+      <webElementGuid>036f3c84-1a2c-4f2f-8545-926741e444e2</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>name</name>
+      <type>Main</type>
+      <value>alasan</value>
+      <webElementGuid>189f66ca-5663-4af5-8560-b285cf3483d2</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>id</name>
+      <type>Main</type>
+      <value>alasan</value>
+      <webElementGuid>d762b3aa-ca14-4908-a4a0-e457dbed21b5</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>rows</name>
+      <type>Main</type>
+      <value>3</value>
+      <webElementGuid>8d2ae3a2-7317-406a-9247-234feda0c9a2</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>placeholder</name>
+      <type>Main</type>
+      <value>Tuliskan keterangan detail mengenai permohonan izin cuti Anda...</value>
+      <webElementGuid>14559692-336a-4b53-be24-0413ba4883e5</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>class</name>
+      <type>Main</type>
+      <value>w-full text-xs rounded-xl border border-slate-300 bg-white px-3.5 py-2.5 text-slate-800 focus:ring-2 focus:ring-[#103B32]/20 focus:border-[#103B32]</value>
+      <webElementGuid>1a15c8e5-8ec1-47a5-8390-e785acfd9c22</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>parent</name>
+      <type>Main</type>
+      <value>md5.v1-5806643acf5735f8c3b61f67ae92ffcd</value>
+      <webElementGuid>e6e86270-82da-4c62-a56b-bd71c3c658b1</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>//*[@id = 'alasan']</value>
+      <webElementGuid>8c2903a6-b0dc-4818-a1e4-c0867660b266</webElementGuid>
+   </webElementProperties>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:attributes</name>
+      <type>Main</type>
+      <value>//*[@id = 'alasan']</value>
+      <webElementGuid>7d994a19-bc37-4c3b-a160-78b7fe8a0296</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:customAttributes</name>
+      <type>Main</type>
+      <value>//textarea[@name = 'alasan' and @id = 'alasan' and @placeholder = 'Tuliskan keterangan detail mengenai permohonan izin cuti Anda...']</value>
+      <webElementGuid>6450e115-c27b-4514-a79a-5952e523e52e</webElementGuid>
+   </webElementXpaths>
+</WebElementEntity>

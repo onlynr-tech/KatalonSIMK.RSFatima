@@ -1,0 +1,154 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>button_TTD Tersimpan</name>
+   <tag></tag>
+   <elementGuidId>a7c6bd6c-f89c-4f1f-a3ed-6560095c9c8f</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>XPATH</key>
+         <value>//button[@id='tabOpsiA']</value>
+      </entry>
+      <entry>
+         <key>CSS</key>
+         <value>#tabOpsiA</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>true</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tag</name>
+      <type>Main</type>
+      <value>button</value>
+      <webElementGuid>e74b61f9-77a6-42a1-95e0-94e43a6238e1</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>type</name>
+      <type>Main</type>
+      <value>button</value>
+      <webElementGuid>2d082508-a0ce-40c9-9a43-54197c4670a1</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>id</name>
+      <type>Main</type>
+      <value>tabOpsiA</value>
+      <webElementGuid>1221b226-201e-418f-9e7c-707105879f07</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>data-tab</name>
+      <type>Main</type>
+      <value>saved</value>
+      <webElementGuid>836fc4ca-ed0e-4ab3-ab73-e895ab338b68</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>class</name>
+      <type>Main</type>
+      <value>py-2 px-2.5 rounded-lg text-[11px] sm:text-xs font-semibold transition text-slate-600 hover:text-slate-900 cursor-pointer text-center</value>
+      <webElementGuid>76d3c446-0141-4177-b221-a1c08f3b34f8</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>text</name>
+      <type>Main</type>
+      <value>
+                    TTD Tersimpan
+                </value>
+      <webElementGuid>4e8580a7-b8dd-446e-8fc1-ef440cf22532</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>id(&quot;tabOpsiA&quot;)</value>
+      <webElementGuid>d5a2c16e-7c04-4746-b7d1-a627a478e0f1</webElementGuid>
+   </webElementProperties>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:attributes</name>
+      <type>Main</type>
+      <value>//button[@id='tabOpsiA']</value>
+      <webElementGuid>b2b32c3f-db65-4c38-a50e-7630bfed57c8</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:idRelative</name>
+      <type>Main</type>
+      <value>//div[@id='modalPilihanTtd']/div/div[2]/div/button</value>
+      <webElementGuid>883290f8-f598-44eb-81e9-62b70d6899db</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='Pilih Metode Tanda Tangan Digital'])[1]/following::button[2]</value>
+      <webElementGuid>af6d2a64-1184-44d4-a9a2-032a7933f15e</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='Lanjutkan Pengajuan'])[1]/following::button[2]</value>
+      <webElementGuid>927d0387-7693-4f36-9a93-361197c54a8f</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='Unggah File'])[1]/preceding::button[1]</value>
+      <webElementGuid>2410a43b-0630-449c-9e84-d5f712f19297</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='Gambar Kanvas'])[1]/preceding::button[2]</value>
+      <webElementGuid>ecb39031-9a02-446e-93b9-7b631cd672d5</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>//*/text()[normalize-space(.)='TTD Tersimpan']/parent::*</value>
+      <webElementGuid>bdb9b414-2103-4399-9500-2e2a7e23a900</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:position</name>
+      <type>Main</type>
+      <value>//div[2]/div/div[2]/div/button</value>
+      <webElementGuid>701cba9e-94eb-4017-8915-b123c0cdf0d2</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:customAttributes</name>
+      <type>Main</type>
+      <value>//button[@type = 'button' and @id = 'tabOpsiA' and (text() = '
+                    TTD Tersimpan
+                ' or . = '
+                    TTD Tersimpan
+                ')]</value>
+      <webElementGuid>afbf675e-5ea5-42fc-8e2e-2c17d8980939</webElementGuid>
+   </webElementXpaths>
+</WebElementEntity>

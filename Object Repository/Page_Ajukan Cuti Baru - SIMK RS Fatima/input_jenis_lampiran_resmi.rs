@@ -1,0 +1,106 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>input_jenis_lampiran_resmi</name>
+   <tag></tag>
+   <elementGuidId>880c3b12-429e-4be0-b399-e5db10890e14</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>CSS</key>
+         <value>#jenis_lampiran_resmi</value>
+      </entry>
+      <entry>
+         <key>XPATH</key>
+         <value>//*[@id = 'jenis_lampiran_resmi']</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <smartLocatorCollection>
+      <entry>
+         <key>SMART_LOCATOR</key>
+         <value>internal:label=&quot;Dokumen Resmi Lengkap\n                                Status langsung diverifikasi oleh sistem&quot;i</value>
+      </entry>
+   </smartLocatorCollection>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>true</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tag</name>
+      <type>Main</type>
+      <value>input</value>
+      <webElementGuid>ae11c7cb-0cd6-4955-9ee8-87c06879afaa</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>type</name>
+      <type>Main</type>
+      <value>radio</value>
+      <webElementGuid>2fcee402-a4b5-4273-9d6f-9b76b26750e6</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>name</name>
+      <type>Main</type>
+      <value>jenis_lampiran</value>
+      <webElementGuid>6fcd3ff3-ba66-4aab-ab1a-71c398c9fb34</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>id</name>
+      <type>Main</type>
+      <value>jenis_lampiran_resmi</value>
+      <webElementGuid>379262d9-0c59-49b2-b0e4-5cd7b02db066</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>value</name>
+      <type>Main</type>
+      <value>resmi</value>
+      <webElementGuid>7d953d22-8acd-4d27-b5df-6453694174c8</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>class</name>
+      <type>Main</type>
+      <value>text-[#103B32] focus:ring-[#103B32]</value>
+      <webElementGuid>9ddd798f-f21b-402c-bb35-bc0c96ff6b67</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>parent</name>
+      <type>Main</type>
+      <value>md5.v1-61e24ad846aa86f213f4d251018b6f78</value>
+      <webElementGuid>c47df4cf-2e94-4f81-a744-767ea8ccc619</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>//*[@id = 'jenis_lampiran_resmi']</value>
+      <webElementGuid>58ec4a94-e86b-46d3-a171-b898c7024fb3</webElementGuid>
+   </webElementProperties>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:attributes</name>
+      <type>Main</type>
+      <value>//*[@id = 'jenis_lampiran_resmi']</value>
+      <webElementGuid>9ec190e0-6c16-4bc5-aee9-af6910f0c396</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:customAttributes</name>
+      <type>Main</type>
+      <value>//input[@type = 'radio' and @name = 'jenis_lampiran' and @id = 'jenis_lampiran_resmi']</value>
+      <webElementGuid>78b369e6-c9a0-4766-b182-71821245ed9b</webElementGuid>
+   </webElementXpaths>
+</WebElementEntity>

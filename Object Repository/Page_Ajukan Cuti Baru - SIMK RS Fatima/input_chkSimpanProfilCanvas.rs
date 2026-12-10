@@ -1,0 +1,94 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>input_chkSimpanProfilCanvas</name>
+   <tag></tag>
+   <elementGuidId>8351706b-3f03-4dee-bb3d-4d89d2ed392b</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>CSS</key>
+         <value>#chkSimpanProfilCanvas</value>
+      </entry>
+      <entry>
+         <key>XPATH</key>
+         <value>//*[@id = 'chkSimpanProfilCanvas']</value>
+      </entry>
+      <entry>
+         <key>BASIC</key>
+         <value>//*[@type = 'checkbox' and @id = 'chkSimpanProfilCanvas']</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <smartLocatorCollection>
+      <entry>
+         <key>SMART_LOCATOR</key>
+         <value>internal:role=checkbox[name=&quot;Simpan juga sebagai master tanda tangan di profil saya&quot;i]</value>
+      </entry>
+   </smartLocatorCollection>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>true</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tag</name>
+      <type>Main</type>
+      <value>input</value>
+      <webElementGuid>778bd5e7-4ec9-4a62-a627-fb126a6e8ca9</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>type</name>
+      <type>Main</type>
+      <value>checkbox</value>
+      <webElementGuid>b7994ff9-52d8-45e0-ac53-875b6f055ead</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>id</name>
+      <type>Main</type>
+      <value>chkSimpanProfilCanvas</value>
+      <webElementGuid>ad1a9ae0-1e7d-4943-93ed-32c0b9551092</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>class</name>
+      <type>Main</type>
+      <value>rounded text-[#103B32] focus:ring-[#103B32]</value>
+      <webElementGuid>fc2760ec-301e-40b3-9e86-43980344db56</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>parent</name>
+      <type>Main</type>
+      <value>md5.v1-f5e1db381a4c7a5c54a252b8937ab442</value>
+      <webElementGuid>d812eccc-9c9c-443d-b7f2-23ac6a6d9d73</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>//*[@id = 'chkSimpanProfilCanvas']</value>
+      <webElementGuid>5a230bef-b34e-4026-b056-cbf9d632063b</webElementGuid>
+   </webElementProperties>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:attributes</name>
+      <type>Main</type>
+      <value>//*[@id = 'chkSimpanProfilCanvas']</value>
+      <webElementGuid>b6db77e0-22e0-4c9a-ac46-6f6a45fdaea7</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:customAttributes</name>
+      <type>Main</type>
+      <value>//input[@type = 'checkbox' and @id = 'chkSimpanProfilCanvas']</value>
+      <webElementGuid>e138f8ea-2ef9-43dc-b832-82782bb343b3</webElementGuid>
+   </webElementXpaths>
+</WebElementEntity>

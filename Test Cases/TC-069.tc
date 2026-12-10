@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>TC-069</name>
+   <tag></tag>
+   <integratedEntity>
+      <productName>TESTOPS</productName>
+      <properties>
+         <entry>
+            <key>createdByName</key>
+            <value>Nurfaida</value>
+         </entry>
+         <entry>
+            <key>createdByUuid</key>
+            <value>eb83f8ca-b2a3-4ad1-babb-0e1bb378209f</value>
+         </entry>
+         <entry>
+            <key>lastModifiedByName</key>
+            <value>Nurfaida</value>
+         </entry>
+         <entry>
+            <key>lastModifiedByUuid</key>
+            <value>eb83f8ca-b2a3-4ad1-babb-0e1bb378209f</value>
+         </entry>
+      </properties>
+      <type>TESTCASE</type>
+   </integratedEntity>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>804c9775-1d89-490e-8199-ceb34c2b82a6</testCaseGuid>
+</TestCaseEntity>

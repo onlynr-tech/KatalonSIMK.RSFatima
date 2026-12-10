@@ -1,0 +1,110 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>button_btnPickerMulai</name>
+   <tag></tag>
+   <elementGuidId>b2b193dc-9ec5-4d93-88fa-e6e1f3e51ff2</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>BASIC</key>
+         <value>//*[@type = 'button' and @id = 'btnPickerMulai' and @title = 'Pilih dari kalender']</value>
+      </entry>
+      <entry>
+         <key>XPATH</key>
+         <value>//*[@id = 'btnPickerMulai']</value>
+      </entry>
+      <entry>
+         <key>CSS</key>
+         <value>#btnPickerMulai</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <smartLocatorCollection>
+      <entry>
+         <key>SMART_LOCATOR</key>
+         <value>#btnPickerMulai</value>
+      </entry>
+   </smartLocatorCollection>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>true</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tag</name>
+      <type>Main</type>
+      <value>button</value>
+      <webElementGuid>23b595fd-fd67-48f6-9fcd-79ebee5886cc</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>type</name>
+      <type>Main</type>
+      <value>button</value>
+      <webElementGuid>67107388-0203-4fb7-9159-ac702285db30</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>id</name>
+      <type>Main</type>
+      <value>btnPickerMulai</value>
+      <webElementGuid>c16c004f-3159-4d35-823d-996fe0c3f29c</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tabindex</name>
+      <type>Main</type>
+      <value>-1</value>
+      <webElementGuid>07e079b6-ed49-4ddb-8ee4-e0cc12d5c617</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>title</name>
+      <type>Main</type>
+      <value>Pilih dari kalender</value>
+      <webElementGuid>c75466c5-9b08-487f-aaa2-c9ca8e73d8b0</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>class</name>
+      <type>Main</type>
+      <value>absolute inset-y-0 right-0 px-3 flex items-center text-slate-400 hover:text-[#103B32] transition cursor-pointer</value>
+      <webElementGuid>0c253662-051d-4a17-8479-e1e2b8c7c158</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>parent</name>
+      <type>Main</type>
+      <value>md5.v1-9ddce09a80c21c8ea0541b0fd54794a3</value>
+      <webElementGuid>017152c7-4e5e-45ba-abae-b74df640dc26</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>//*[@id = 'btnPickerMulai']</value>
+      <webElementGuid>4f0b178d-f19f-4edd-bf8d-023dc53e5d55</webElementGuid>
+   </webElementProperties>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:attributes</name>
+      <type>Main</type>
+      <value>//*[@id = 'btnPickerMulai']</value>
+      <webElementGuid>fe1e2c73-89c0-489e-8f1d-054d66d81e51</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:customAttributes</name>
+      <type>Main</type>
+      <value>//button[@type = 'button' and @id = 'btnPickerMulai' and @title = 'Pilih dari kalender']</value>
+      <webElementGuid>e25b959f-839e-4962-bcd2-db516b58ed49</webElementGuid>
+   </webElementXpaths>
+</WebElementEntity>

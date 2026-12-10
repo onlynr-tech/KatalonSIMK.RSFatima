@@ -1,0 +1,96 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>a_Batal</name>
+   <tag></tag>
+   <elementGuidId>3b17c284-639e-4e0f-9b11-cc4b2f6ac370</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>XPATH</key>
+         <value>//a[@class and contains(concat(' ', normalize-space(@class), ' '), ' rounded-xl ') and contains(concat(' ', normalize-space(@class), ' '), ' font-semibold ') and (@href = 'https://simk-rsfatima.web.id/cuti')]</value>
+      </entry>
+      <entry>
+         <key>CSS</key>
+         <value>a.rounded-xl.font-semibold[href=&quot;https\:\/\/simk-rsfatima\.web\.id\/cuti&quot;]</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <smartLocatorCollection>
+      <entry>
+         <key>SMART_LOCATOR</key>
+         <value>internal:role=link[name=&quot;Batal&quot;i]</value>
+      </entry>
+   </smartLocatorCollection>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>true</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tag</name>
+      <type>Main</type>
+      <value>a</value>
+      <webElementGuid>a0018285-b605-4939-abee-89f3ee7f5ba5</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>href</name>
+      <type>Main</type>
+      <value>https://simk-rsfatima.web.id/cuti</value>
+      <webElementGuid>20ee56b0-c5bf-4e34-ae5e-99e5365c67c6</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>class</name>
+      <type>Main</type>
+      <value>px-5 py-2.5 rounded-xl border border-slate-200 text-xs font-semibold text-slate-600 hover:bg-slate-50 transition</value>
+      <webElementGuid>1efee0cf-ae9d-4a7e-b819-9637e45245ed</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>text</name>
+      <type>Main</type>
+      <value>
+                    Batal
+                </value>
+      <webElementGuid>baf9f845-2082-4f0b-b128-ed7c234c3d42</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>parent</name>
+      <type>Main</type>
+      <value>md5.v1-a2bcc4df2b384b838c1c315725ae2fe5</value>
+      <webElementGuid>d9da8aab-a3af-42fc-9f90-974772f2d092</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>//a[@class and contains(concat(' ', normalize-space(@class), ' '), ' rounded-xl ') and contains(concat(' ', normalize-space(@class), ' '), ' font-semibold ') and (@href = 'https://simk-rsfatima.web.id/cuti')]</value>
+      <webElementGuid>d4cd5749-d757-4624-b627-bd5d7289bee8</webElementGuid>
+   </webElementProperties>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:attributes</name>
+      <type>Main</type>
+      <value>//a[@class and contains(concat(' ', normalize-space(@class), ' '), ' rounded-xl ') and contains(concat(' ', normalize-space(@class), ' '), ' font-semibold ') and (@href = 'https://simk-rsfatima.web.id/cuti')]</value>
+      <webElementGuid>0462d4a0-babc-4545-bc68-f6e6c80665bb</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:customAttributes</name>
+      <type>Main</type>
+      <value>//a[@href = 'https://simk-rsfatima.web.id/cuti' and (text() = '
+                    Batal
+                ' or . = '
+                    Batal
+                ')]</value>
+      <webElementGuid>63a718a5-012b-4d4c-bc48-97b099adc17a</webElementGuid>
+   </webElementXpaths>
+</WebElementEntity>

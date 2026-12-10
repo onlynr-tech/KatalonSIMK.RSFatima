@@ -1,0 +1,98 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>button_simkModalBtnCancel</name>
+   <tag></tag>
+   <elementGuidId>7b0455a7-56f2-4a60-9fef-a4406973ea4b</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>CSS</key>
+         <value>#simkModalBtnCancel</value>
+      </entry>
+      <entry>
+         <key>XPATH</key>
+         <value>//*[@id = 'simkModalBtnCancel']</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <smartLocatorCollection>
+      <entry>
+         <key>SMART_LOCATOR</key>
+         <value>internal:role=button[name=&quot;Lengkapi Berkas&quot;i]</value>
+      </entry>
+   </smartLocatorCollection>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>true</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tag</name>
+      <type>Main</type>
+      <value>button</value>
+      <webElementGuid>f0de6329-6fe3-453c-acc5-5f56c1aa65b7</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>type</name>
+      <type>Main</type>
+      <value>button</value>
+      <webElementGuid>fb26fb66-e751-4a82-a0ee-799e277ce4f1</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>id</name>
+      <type>Main</type>
+      <value>simkModalBtnCancel</value>
+      <webElementGuid>36472417-2800-4bf1-b7ea-15b85857423b</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>class</name>
+      <type>Main</type>
+      <value>w-1/2 px-4 py-2.5 rounded-xl border border-slate-300 bg-white hover:bg-slate-50 text-slate-700 text-xs font-semibold transition cursor-pointer</value>
+      <webElementGuid>b296a2e4-32f3-49d8-bdc4-3394d1757ca3</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>text</name>
+      <type>Main</type>
+      <value>Lengkapi Berkas</value>
+      <webElementGuid>42397fd6-6113-4c63-bde6-7600e9571a45</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>parent</name>
+      <type>Main</type>
+      <value>md5.v1-cca1f45a613ceaf86529e0f4c3a60aa7</value>
+      <webElementGuid>c8966d64-6c02-4f5b-bec9-a3818a7b9356</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>//*[@id = 'simkModalBtnCancel']</value>
+      <webElementGuid>34c03345-f639-457f-8209-3d69068b8b31</webElementGuid>
+   </webElementProperties>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:attributes</name>
+      <type>Main</type>
+      <value>//*[@id = 'simkModalBtnCancel']</value>
+      <webElementGuid>80705f5a-8576-4d6f-9f5e-6b2b5a26a368</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:customAttributes</name>
+      <type>Main</type>
+      <value>//button[@type = 'button' and @id = 'simkModalBtnCancel' and (text() = 'Lengkapi Berkas' or . = 'Lengkapi Berkas')]</value>
+      <webElementGuid>3a440074-c628-417f-8498-2621b8807b13</webElementGuid>
+   </webElementXpaths>
+</WebElementEntity>

@@ -1,0 +1,146 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>button_Kembali  Ubah Data</name>
+   <tag></tag>
+   <elementGuidId>c856f147-c431-4b45-be37-2fca8f41332c</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>XPATH</key>
+         <value>//button[@id='btnTutupPreview']</value>
+      </entry>
+      <entry>
+         <key>CSS</key>
+         <value>#btnTutupPreview</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>true</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tag</name>
+      <type>Main</type>
+      <value>button</value>
+      <webElementGuid>78808cff-fd8e-445a-95cc-bf7e10539850</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>type</name>
+      <type>Main</type>
+      <value>button</value>
+      <webElementGuid>665519fc-b0b1-4763-a10d-bd7dff1ae861</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>id</name>
+      <type>Main</type>
+      <value>btnTutupPreview</value>
+      <webElementGuid>bcabae36-2b1c-4f12-83d4-375aebe92277</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>class</name>
+      <type>Main</type>
+      <value>px-5 py-2.5 rounded-xl border border-slate-300 bg-white hover:bg-slate-100 text-slate-700 text-xs font-semibold transition cursor-pointer</value>
+      <webElementGuid>bdd0061b-80e8-48a6-88fb-f4faf76f4270</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>text</name>
+      <type>Main</type>
+      <value>
+                ← Kembali / Ubah Data
+            </value>
+      <webElementGuid>ba295e86-9b82-4fbf-94f5-09e8c14bb028</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>id(&quot;btnTutupPreview&quot;)</value>
+      <webElementGuid>c47c3fe0-0888-4645-afd0-303027c5128e</webElementGuid>
+   </webElementProperties>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:attributes</name>
+      <type>Main</type>
+      <value>//button[@id='btnTutupPreview']</value>
+      <webElementGuid>7e5c392d-cf90-47ee-9a9b-b52268620b41</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:idRelative</name>
+      <type>Main</type>
+      <value>//div[@id='modalPreviewPdf']/div/div[3]/button</value>
+      <webElementGuid>b5afdbea-3514-4abb-8463-8844ec62d4ea</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='Pengajuan Lintas/Beda Tahun:'])[1]/following::button[1]</value>
+      <webElementGuid>b43afe37-e4be-48ed-ad00-52fc3b1d167a</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='Pengajuan saat ini'])[1]/following::button[1]</value>
+      <webElementGuid>19fb89ae-2dac-406a-8c72-c6123d2dec13</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='Kirim Pengajuan'])[1]/preceding::button[1]</value>
+      <webElementGuid>76264f27-6f4c-4251-be20-4cc4f70f0dea</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='Apakah Anda yakin ingin mengajukan cuti ini?'])[1]/preceding::button[2]</value>
+      <webElementGuid>48ab7e1b-d9cb-4e9d-b250-6b96f45906eb</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>//*/text()[normalize-space(.)='← Kembali / Ubah Data']/parent::*</value>
+      <webElementGuid>28053823-47ad-4d4a-9a2b-e0e62faf0695</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:position</name>
+      <type>Main</type>
+      <value>//div[3]/div/div[3]/button</value>
+      <webElementGuid>2c81a3be-e21c-43bc-b0d2-7edceb5c967f</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:customAttributes</name>
+      <type>Main</type>
+      <value>//button[@type = 'button' and @id = 'btnTutupPreview' and (text() = '
+                ← Kembali / Ubah Data
+            ' or . = '
+                ← Kembali / Ubah Data
+            ')]</value>
+      <webElementGuid>66d0a3f5-d4cd-4a96-bafd-74695a1dd00a</webElementGuid>
+   </webElementXpaths>
+</WebElementEntity>

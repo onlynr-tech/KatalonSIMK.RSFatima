@@ -1,0 +1,130 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>button_Simpan Perubahan Parameter</name>
+   <tag></tag>
+   <elementGuidId>48508289-ed32-41ac-81a3-cc82014faf65</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>XPATH</key>
+         <value>//button[@id='btnSimpanSaw']</value>
+      </entry>
+      <entry>
+         <key>CSS</key>
+         <value>#btnSimpanSaw</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>true</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tag</name>
+      <type>Main</type>
+      <value>button</value>
+      <webElementGuid>6ee34872-799b-4299-9562-2aa8c0b9cc69</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>type</name>
+      <type>Main</type>
+      <value>button</value>
+      <webElementGuid>030dfc71-7eab-4707-a15b-4321b252750b</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>id</name>
+      <type>Main</type>
+      <value>btnSimpanSaw</value>
+      <webElementGuid>6691143c-0861-4e10-8530-3d44a73cf22f</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>class</name>
+      <type>Main</type>
+      <value>w-full sm:w-auto px-6 py-2.5 rounded-xl bg-[#103B32] hover:bg-[#154D41] text-white text-xs font-bold transition shadow-xs flex items-center justify-center gap-2 cursor-pointer</value>
+      <webElementGuid>1f045dde-4e74-4e90-9615-79fa84a700e2</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>text</name>
+      <type>Main</type>
+      <value>
+                            Simpan Perubahan Parameter →
+                        </value>
+      <webElementGuid>0f4ceca1-7d92-4a6f-ab54-cd026b0c2072</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>id(&quot;btnSimpanSaw&quot;)</value>
+      <webElementGuid>a088eff9-0e3c-45d7-aee3-c642f64f3575</webElementGuid>
+   </webElementProperties>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:attributes</name>
+      <type>Main</type>
+      <value>//button[@id='btnSimpanSaw']</value>
+      <webElementGuid>596927bd-2e75-46c6-9005-4d8120cb6761</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:idRelative</name>
+      <type>Main</type>
+      <value>//form[@id='formKonfigurasiSaw']/div[2]/div[3]/button</value>
+      <webElementGuid>c6b3e503-f641-4f13-bc0c-8cb667f7c739</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='Benefit'])[4]/following::button[1]</value>
+      <webElementGuid>e0f1505a-6c0f-40c7-8a74-d8a9179eca40</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='-'])[6]/following::button[1]</value>
+      <webElementGuid>56da8911-30e2-4551-856c-c2682ef5800c</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='Daftar Riwayat Perubahan Parameter Penilaian Kelayakan Cuti'])[1]/preceding::button[1]</value>
+      <webElementGuid>c6e58de9-94a7-4cf0-ae02-48f779a66578</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:position</name>
+      <type>Main</type>
+      <value>//div[3]/button</value>
+      <webElementGuid>19c32895-f965-4be5-bcbf-5a5eaf8bcda8</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:customAttributes</name>
+      <type>Main</type>
+      <value>//button[@type = 'button' and @id = 'btnSimpanSaw' and (text() = '
+                            Simpan Perubahan Parameter →
+                        ' or . = '
+                            Simpan Perubahan Parameter →
+                        ')]</value>
+      <webElementGuid>a9197dea-6e8e-4346-8dfc-4d42e28424f3</webElementGuid>
+   </webElementXpaths>
+</WebElementEntity>

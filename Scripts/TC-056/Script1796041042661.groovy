@@ -1,0 +1,78 @@
+import static com.kms.katalon.core.checkpoint.CheckpointFactory.findCheckpoint
+import static com.kms.katalon.core.testcase.TestCaseFactory.findTestCase
+import static com.kms.katalon.core.testdata.TestDataFactory.findTestData
+import static com.kms.katalon.core.testobject.ObjectRepository.findTestObject
+import static com.kms.katalon.core.testobject.ObjectRepository.findWindowsObject
+import com.kms.katalon.core.checkpoint.Checkpoint as Checkpoint
+import com.kms.katalon.core.cucumber.keyword.CucumberBuiltinKeywords as CucumberKW
+import com.kms.katalon.core.llm.keyword.LlmKeywords as LLM
+import com.kms.katalon.core.mobile.keyword.MobileBuiltInKeywords as Mobile
+import com.kms.katalon.core.model.FailureHandling as FailureHandling
+import com.kms.katalon.core.testcase.TestCase as TestCase
+import com.kms.katalon.core.testdata.TestData as TestData
+import com.kms.katalon.core.testng.keyword.TestNGBuiltinKeywords as TestNGKW
+import com.kms.katalon.core.testobject.TestObject as TestObject
+import com.kms.katalon.core.webservice.keyword.WSBuiltInKeywords as WS
+import com.kms.katalon.core.webui.keyword.WebUiBuiltInKeywords as WebUI
+import com.kms.katalon.core.windows.keyword.WindowsBuiltinKeywords as Windows
+import internal.GlobalVariable as GlobalVariable
+import org.openqa.selenium.Keys as Keys
+
+WebUI.openBrowser('')
+
+WebUI.maximizeWindow()
+
+WebUI.navigateToUrl('https://simk-rsfatima.web.id')
+
+WebUI.setText(findTestObject('Page_SIM Kepegawaian/input_Username_login'), '00905')
+
+WebUI.setEncryptedText(findTestObject('Page_SIM Kepegawaian/input_Password_password'), '+C5EL/yJ/JU=')
+
+WebUI.click(findTestObject('Page_SIM Kepegawaian/button_Masuk'))
+
+WebUI.delay(3)
+
+WebUI.click(findTestObject('Page_Dashboard Kabag/a_Persetujuan Cuti'))
+
+WebUI.delay(2)
+
+WebUI.scrollToElement(findTestObject('Page_Persetujuan Cuti - SIMK RS Fatima/a_Tinjau_WaFeriFeronika'), 3)
+
+WebUI.click(findTestObject('Page_Persetujuan Cuti - SIMK RS Fatima/a_Tinjau_WaFeriFeronika'))
+
+WebUI.delay(2)
+
+WebUI.click(findTestObject('Page_Lembar Peninjauan Cuti - SIMK RS Fatima/button_Tolak'))
+
+WebUI.delay(2)
+
+WebUI.setText(findTestObject('Page_Lembar Peninjauan Cuti - SIMK RS Fatima/textarea__alasan_penolakan'), 'Jadwal ruangan penuh pada periode tersebut')
+
+WebUI.delay(2)
+
+WebUI.click(findTestObject('Page_Lembar Peninjauan Cuti - SIMK RS Fatima/button_Tolak Permohonan Cuti'))
+
+WebUI.delay(4)
+
+WebUI.click(findTestObject('Page_Dashboard Pegawai/button_Keluar Sistem'))
+
+WebUI.delay(2)
+
+WebUI.setText(findTestObject('Page_SIM Kepegawaian/input_Username_login'), '00625')
+
+WebUI.setEncryptedText(findTestObject('Page_SIM Kepegawaian/input_Password_password'), 'baBHPiQZG/Q=')
+
+WebUI.click(findTestObject('Page_SIM Kepegawaian/button_Masuk'))
+
+WebUI.delay(3)
+
+WebUI.click(findTestObject('Page_Dashboard Pegawai/a_Perizinan Cuti                           _0632fe'))
+
+WebUI.delay(3)
+
+WebUI.verifyTextPresent('Rejected', false)
+
+WebUI.delay(5)
+
+WebUI.closeBrowser()
+

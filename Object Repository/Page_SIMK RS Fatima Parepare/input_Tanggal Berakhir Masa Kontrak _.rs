@@ -1,0 +1,110 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>input_Tanggal Berakhir Masa Kontrak _</name>
+   <tag></tag>
+   <elementGuidId>d252adac-3ba7-4e2f-abbe-dd7b61be5fb2</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>BASIC</key>
+         <value>//*[@type = 'date' and @id = 'tanggal_berakhir_kontrak' and @name = 'tanggal_berakhir_kontrak']</value>
+      </entry>
+      <entry>
+         <key>XPATH</key>
+         <value>//*[@id = 'tanggal_berakhir_kontrak']</value>
+      </entry>
+      <entry>
+         <key>CSS</key>
+         <value>#tanggal_berakhir_kontrak</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <smartLocatorCollection>
+      <entry>
+         <key>SMART_LOCATOR</key>
+         <value>internal:label=&quot;Tanggal Berakhir Masa Kontrak *&quot;i</value>
+      </entry>
+   </smartLocatorCollection>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>true</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tag</name>
+      <type>Main</type>
+      <value>input</value>
+      <webElementGuid>041f641d-ed4b-4690-8242-8aa4aac20cad</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>type</name>
+      <type>Main</type>
+      <value>date</value>
+      <webElementGuid>68dc9407-f7bb-4cd4-8771-3ea1dcdde56b</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>id</name>
+      <type>Main</type>
+      <value>tanggal_berakhir_kontrak</value>
+      <webElementGuid>9a53b7c0-478d-4f9d-9e75-468cc3ec5f98</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>name</name>
+      <type>Main</type>
+      <value>tanggal_berakhir_kontrak</value>
+      <webElementGuid>62cdc191-d3f6-4265-ac6a-2dccdc3cc5ba</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>value</name>
+      <type>Main</type>
+      <value>2026-11-27</value>
+      <webElementGuid>2a68820f-ade1-4626-92b8-610ab6003285</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>class</name>
+      <type>Main</type>
+      <value>w-full px-3.5 py-2.5 text-sm rounded-lg border  border-slate-300 focus:ring-[#103B32]  focus:border-transparent transition</value>
+      <webElementGuid>bb8f9a05-047e-48b4-b6e2-a49953178fc4</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>parent</name>
+      <type>Main</type>
+      <value>md5.v1-b49d35c5bbe14163b3b4e4c61b30bf70</value>
+      <webElementGuid>e8155465-5dfb-4b5d-bce5-9991f36b244c</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>//*[@id = 'tanggal_berakhir_kontrak']</value>
+      <webElementGuid>22c4c69c-6c09-4d7e-b5e6-4b97cf5eaf00</webElementGuid>
+   </webElementProperties>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:attributes</name>
+      <type>Main</type>
+      <value>//*[@id = 'tanggal_berakhir_kontrak']</value>
+      <webElementGuid>9b9e8f00-f42d-47e8-b6c0-8a5e03a41e87</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:customAttributes</name>
+      <type>Main</type>
+      <value>//input[@type = 'date' and @id = 'tanggal_berakhir_kontrak' and @name = 'tanggal_berakhir_kontrak']</value>
+      <webElementGuid>ad2d51e0-1666-47df-b343-944335fb5ecc</webElementGuid>
+   </webElementXpaths>
+</WebElementEntity>

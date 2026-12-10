@@ -1,0 +1,146 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>button_Konfirmasi Simpan</name>
+   <tag></tag>
+   <elementGuidId>570de4d1-6656-4b26-ba8d-7b7a69a20fff</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>XPATH</key>
+         <value>//button[@id='btnKonfirmasiSimpanSaw']</value>
+      </entry>
+      <entry>
+         <key>CSS</key>
+         <value>#btnKonfirmasiSimpanSaw</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>true</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tag</name>
+      <type>Main</type>
+      <value>button</value>
+      <webElementGuid>1b75adbd-0b4d-4b7b-8e1d-2a937b8f365a</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>type</name>
+      <type>Main</type>
+      <value>button</value>
+      <webElementGuid>e0d18be3-b2b6-4b1e-847e-f284e51a1c8e</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>id</name>
+      <type>Main</type>
+      <value>btnKonfirmasiSimpanSaw</value>
+      <webElementGuid>71419025-c815-400c-bb03-d4f0006c2600</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>class</name>
+      <type>Main</type>
+      <value>px-5 py-2 rounded-xl bg-[#103B32] hover:bg-[#154D41] text-white text-xs font-bold transition shadow-xs cursor-pointer</value>
+      <webElementGuid>356070fd-e45c-4288-82a6-623509e15068</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>text</name>
+      <type>Main</type>
+      <value>
+                Konfirmasi Simpan
+            </value>
+      <webElementGuid>79ac49a0-314a-4856-b619-def440bd3eda</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>id(&quot;btnKonfirmasiSimpanSaw&quot;)</value>
+      <webElementGuid>136ebc65-19e2-48c0-893f-81d7ec21d580</webElementGuid>
+   </webElementProperties>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:attributes</name>
+      <type>Main</type>
+      <value>//button[@id='btnKonfirmasiSimpanSaw']</value>
+      <webElementGuid>edbb9dda-0cc2-4358-9597-a086332c782b</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:idRelative</name>
+      <type>Main</type>
+      <value>//div[@id='modalKonfirmasiSaw']/div/div[3]/button[2]</value>
+      <webElementGuid>ed0eadfa-c6b6-41b2-b599-6e75c650b6c1</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='Batal'])[1]/following::button[1]</value>
+      <webElementGuid>8eb1ad9f-8a12-4cba-94fa-9ed5f73096ff</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='Skala 5 → 0.200 (20.0%)'])[2]/following::button[2]</value>
+      <webElementGuid>70e91769-2027-4faa-abc3-7b767793723e</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='© 2026 SIMK RS Fatima Parepare. Sistem Informasi Manajemen Kepegawaian Rumah Sakit.'])[1]/preceding::button[1]</value>
+      <webElementGuid>fc39727a-8ded-45c1-8166-da64f4336984</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='Notifikasi Sistem'])[1]/preceding::button[1]</value>
+      <webElementGuid>068f384a-7320-417f-b251-9c27d045e13d</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>//*/text()[normalize-space(.)='Konfirmasi Simpan']/parent::*</value>
+      <webElementGuid>92422e36-ec04-41af-b798-476e4fe7aaca</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:position</name>
+      <type>Main</type>
+      <value>//div[3]/button[2]</value>
+      <webElementGuid>f55bc325-6825-475d-8975-bb4043553c1e</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:customAttributes</name>
+      <type>Main</type>
+      <value>//button[@type = 'button' and @id = 'btnKonfirmasiSimpanSaw' and (text() = '
+                Konfirmasi Simpan
+            ' or . = '
+                Konfirmasi Simpan
+            ')]</value>
+      <webElementGuid>733f1204-1667-44cc-8438-05afa1286c65</webElementGuid>
+   </webElementXpaths>
+</WebElementEntity>

@@ -1,0 +1,110 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>input_Contoh_ Workshop Penanganan Kasus Kegawatd</name>
+   <tag></tag>
+   <elementGuidId>cdc0444d-f5ba-477e-b4a6-d7d10eacc807</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>BASIC</key>
+         <value>//*[@type = 'text' and @id = 'nama_pelatihan' and @name = 'nama_pelatihan' and @placeholder = 'Contoh: Workshop Penanganan Kasus Kegawatdaruratan Maternal &amp; Neonatal']</value>
+      </entry>
+      <entry>
+         <key>XPATH</key>
+         <value>//*[@id = 'nama_pelatihan']</value>
+      </entry>
+      <entry>
+         <key>CSS</key>
+         <value>#nama_pelatihan</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <smartLocatorCollection>
+      <entry>
+         <key>SMART_LOCATOR</key>
+         <value>internal:attr=[placeholder=&quot;Contoh: Workshop Penanganan Kasus Kegawatdaruratan Maternal &amp; Neonatal&quot;i]</value>
+      </entry>
+   </smartLocatorCollection>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>true</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tag</name>
+      <type>Main</type>
+      <value>input</value>
+      <webElementGuid>da6ff3ae-7278-4b5c-be10-f2527f5cac52</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>type</name>
+      <type>Main</type>
+      <value>text</value>
+      <webElementGuid>3c079267-317e-4c42-bdd1-fccac85846e3</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>id</name>
+      <type>Main</type>
+      <value>nama_pelatihan</value>
+      <webElementGuid>fcc9b16b-20cb-403f-ac91-28fe1d092d8d</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>name</name>
+      <type>Main</type>
+      <value>nama_pelatihan</value>
+      <webElementGuid>720b55fd-49b3-49a3-9406-13edc6ec1d57</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>placeholder</name>
+      <type>Main</type>
+      <value>Contoh: Workshop Penanganan Kasus Kegawatdaruratan Maternal &amp; Neonatal</value>
+      <webElementGuid>87797f7a-045b-45be-9989-99f68746ba65</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>class</name>
+      <type>Main</type>
+      <value>w-full px-3.5 py-2.5 text-xs rounded-xl border  border-[#D5E5E0] focus:ring-[#103B32] focus:border-[#103B32]  transition</value>
+      <webElementGuid>80d7b7d3-5ea3-4ba7-adef-2a270f096232</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>parent</name>
+      <type>Main</type>
+      <value>md5.v1-981e31794343c5b1baa6f65f58435139</value>
+      <webElementGuid>9dd4ac57-1b0d-47a3-80c2-0cf1827a4662</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>//*[@id = 'nama_pelatihan']</value>
+      <webElementGuid>d5b698f5-8280-4f93-a4ce-270abd5285c4</webElementGuid>
+   </webElementProperties>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:attributes</name>
+      <type>Main</type>
+      <value>//*[@id = 'nama_pelatihan']</value>
+      <webElementGuid>cb62a73b-39d8-4495-aa4d-4d71e142173a</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:customAttributes</name>
+      <type>Main</type>
+      <value>//input[@type = 'text' and @id = 'nama_pelatihan' and @name = 'nama_pelatihan' and @placeholder = 'Contoh: Workshop Penanganan Kasus Kegawatdaruratan Maternal &amp; Neonatal']</value>
+      <webElementGuid>4f36859b-636b-439a-ba1c-94873ec7647c</webElementGuid>
+   </webElementXpaths>
+</WebElementEntity>

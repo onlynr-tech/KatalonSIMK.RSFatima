@@ -1,0 +1,110 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>button_simkModalBtnConfirm</name>
+   <tag></tag>
+   <elementGuidId>85a3dc47-e0c0-4a81-ae80-99bf3c90f6fe</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>CSS</key>
+         <value>#simkModalBtnConfirm</value>
+      </entry>
+      <entry>
+         <key>XPATH</key>
+         <value>//*[@id = 'simkModalBtnConfirm']</value>
+      </entry>
+      <entry>
+         <key>BASIC</key>
+         <value>//*[@type = 'button' and @id = 'simkModalBtnConfirm' and (text() = 'Mengerti' or . = 'Mengerti')]</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <smartLocatorCollection>
+      <entry>
+         <key>SMART_LOCATOR</key>
+         <value>internal:role=button[name=&quot;Mengerti&quot;i]</value>
+      </entry>
+   </smartLocatorCollection>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>true</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tag</name>
+      <type>Main</type>
+      <value>button</value>
+      <webElementGuid>e3655427-2ac8-42e0-98e8-b8707cd4c498</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>type</name>
+      <type>Main</type>
+      <value>button</value>
+      <webElementGuid>aec9f9dd-f2ce-4a6c-992e-ae6b5078939b</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>id</name>
+      <type>Main</type>
+      <value>simkModalBtnConfirm</value>
+      <webElementGuid>46973d6e-e202-4e71-b297-1fe0dd1886a7</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>class</name>
+      <type>Main</type>
+      <value>w-full px-5 py-2.5 rounded-xl bg-[#103B32] hover:bg-[#0B2822] text-white text-xs font-bold shadow-xs transition focus:ring-2 focus:ring-[#103B32]/20 cursor-pointer</value>
+      <webElementGuid>c5384f3f-9630-4fa6-b6e4-e500ad8c15be</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>text</name>
+      <type>Main</type>
+      <value>Mengerti</value>
+      <webElementGuid>5c1cbef0-5b8d-4a94-b323-3aee43297cb4</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>parent</name>
+      <type>Main</type>
+      <value>md5.v1-21052eb4e8bb6baf53731dfbbb7f3ab2</value>
+      <webElementGuid>aac929fd-2b43-468e-b220-477b785e3640</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>//*[@id = 'simkModalBtnConfirm']</value>
+      <webElementGuid>d1a35fde-2235-485a-8795-d9995c839535</webElementGuid>
+   </webElementProperties>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:attributes</name>
+      <type>Main</type>
+      <value>//*[@id = 'simkModalBtnConfirm']</value>
+      <webElementGuid>cd2988ae-49b0-45e9-88a7-e8a9fb109ce9</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:customAttributes</name>
+      <type>Main</type>
+      <value>//button[@type = 'button' and @id = 'simkModalBtnConfirm' and (text() = 'Mengerti' or . = 'Mengerti')]</value>
+      <webElementGuid>766eb872-df13-4a35-a309-6952884690b5</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:customAttributes</name>
+      <type>Main</type>
+      <value>//button[@type = 'button' and @id = 'simkModalBtnConfirm' and (text() = 'Ya, Lanjutkan' or . = 'Ya, Lanjutkan')]</value>
+      <webElementGuid>1a14a4cb-bc5a-477b-ab81-85c07f369932</webElementGuid>
+   </webElementXpaths>
+</WebElementEntity>

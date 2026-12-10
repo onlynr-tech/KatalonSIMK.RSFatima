@@ -1,0 +1,114 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>button_Masuk</name>
+   <tag></tag>
+   <elementGuidId>008c9999-3975-4230-a7f8-c89f87bcbcf8</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>CSS</key>
+         <value></value>
+      </entry>
+      <entry>
+         <key>XPATH</key>
+         <value>(//button[@type='submit'])[2]</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>true</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tag</name>
+      <type>Main</type>
+      <value>button</value>
+      <webElementGuid>cb77bd9c-c724-43af-a35c-e614bac8fbe3</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>type</name>
+      <type>Main</type>
+      <value>submit</value>
+      <webElementGuid>b3de328a-80be-4890-a8be-9788013f42b3</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>class</name>
+      <type>Main</type>
+      <value>w-full py-2.5 sm:py-3 px-6 rounded-full text-xs sm:text-[13px] font-bold text-white bg-[#157A5E] hover:bg-[#11634C] focus:outline-hidden focus:ring-3 focus:ring-[#157A5E]/35 transition duration-150 ease-in-out cursor-pointer active:scale-[0.99] shadow-sm</value>
+      <webElementGuid>ff0a649a-1b12-4ca0-8d97-a8d12ef2e0da</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>text</name>
+      <type>Main</type>
+      <value>
+                            Masuk
+                        </value>
+      <webElementGuid>c396bb54-7dbf-4dd5-a399-574efaa15406</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>/html[@class=&quot;h-full&quot;]/body[@class=&quot;login-split-body min-h-screen w-full overflow-x-hidden bg-[#0D3C2E] antialiased selection:bg-[#157A5E] selection:text-white&quot;]/div[@class=&quot;hidden md:flex relative min-h-screen w-full flex-row items-stretch justify-between overflow-hidden bg-[#0D3C2E]&quot;]/div[@class=&quot;relative z-10 w-[50%] bg-transparent flex flex-col items-center justify-center px-8 lg:px-12 py-8&quot;]/div[@class=&quot;relative z-10 w-full max-w-[360px] sm:max-w-[375px] bg-white rounded-[20px] shadow-[0_20px_50px_rgba(0,0,0,0.28)] px-6 py-6 sm:px-8 sm:py-7 border border-white/95 transition-all&quot;]/form[@class=&quot;space-y-3.5&quot;]/div[@class=&quot;pt-1&quot;]/button[@class=&quot;w-full py-2.5 sm:py-3 px-6 rounded-full text-xs sm:text-[13px] font-bold text-white bg-[#157A5E] hover:bg-[#11634C] focus:outline-hidden focus:ring-3 focus:ring-[#157A5E]/35 transition duration-150 ease-in-out cursor-pointer active:scale-[0.99] shadow-sm&quot;]</value>
+      <webElementGuid>173a544f-0657-4aae-ba4c-d43f2542fa2d</webElementGuid>
+   </webElementProperties>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:attributes</name>
+      <type>Main</type>
+      <value>(//button[@type='submit'])[2]</value>
+      <webElementGuid>e94f150e-c680-4ecb-bff3-9f778089dbf9</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='Hubungi HRD'])[2]/following::button[1]</value>
+      <webElementGuid>21268b8b-1e9b-4bcc-9119-e862eb36f2ea</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='Bantuan Lupa Password'])[1]/preceding::button[1]</value>
+      <webElementGuid>f00d4608-9986-4cc7-8637-4f79c8bb13ce</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='Mengerti'])[1]/preceding::button[1]</value>
+      <webElementGuid>373b91f4-d8e9-435a-93e2-4a06eb575c11</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:position</name>
+      <type>Main</type>
+      <value>//div[3]/div/form/div[3]/button</value>
+      <webElementGuid>0eda5e95-e749-49d0-8182-3af97cd9b4cc</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:customAttributes</name>
+      <type>Main</type>
+      <value>//button[@type = 'submit' and (text() = '
+                            Masuk
+                        ' or . = '
+                            Masuk
+                        ')]</value>
+      <webElementGuid>4b359974-f54b-4444-81ff-a3f95e6bf962</webElementGuid>
+   </webElementXpaths>
+</WebElementEntity>

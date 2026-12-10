@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>TC-051</name>
+   <tag></tag>
+   <integratedEntity>
+      <productName>TESTOPS</productName>
+      <properties>
+         <entry>
+            <key>lastModifiedByName</key>
+            <value>patricia lubis</value>
+         </entry>
+         <entry>
+            <key>lastModifiedByUuid</key>
+            <value>61e41f66-d164-498c-a6bd-b1046f741a36</value>
+         </entry>
+      </properties>
+      <type>TESTCASE</type>
+   </integratedEntity>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>1678f192-57fa-4290-bebc-1d469c65dae3</testCaseGuid>
+</TestCaseEntity>

@@ -1,0 +1,146 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>button_Ya, Lanjutkan</name>
+   <tag></tag>
+   <elementGuidId>1e621bd1-920b-4582-8fc2-c41f3bb56436</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>XPATH</key>
+         <value>//button[@id='btnYaLanjutkan']</value>
+      </entry>
+      <entry>
+         <key>CSS</key>
+         <value>#btnYaLanjutkan</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>true</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tag</name>
+      <type>Main</type>
+      <value>button</value>
+      <webElementGuid>c0e31236-0bbf-47f4-b40f-b7d24e77a443</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>type</name>
+      <type>Main</type>
+      <value>button</value>
+      <webElementGuid>3ebe0905-2119-494f-9334-500d2b603e3c</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>id</name>
+      <type>Main</type>
+      <value>btnYaLanjutkan</value>
+      <webElementGuid>28a7955b-3829-4bee-b417-88f33b90dfaf</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>class</name>
+      <type>Main</type>
+      <value>w-1/2 px-4 py-2.5 rounded-xl bg-[#103B32] hover:bg-[#0B2822] text-white text-xs font-bold shadow-xs transition focus:ring-2 focus:ring-[#103B32]/20 cursor-pointer</value>
+      <webElementGuid>e8853d25-a04b-47b5-adf4-30f8d23a2e27</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>text</name>
+      <type>Main</type>
+      <value>
+                Ya, Lanjutkan
+            </value>
+      <webElementGuid>32fc45a4-97f8-480c-923d-b2b8dee16448</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>id(&quot;btnYaLanjutkan&quot;)</value>
+      <webElementGuid>3b5b9cc8-8931-4b6e-b75c-0902320f8e9d</webElementGuid>
+   </webElementProperties>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:attributes</name>
+      <type>Main</type>
+      <value>//button[@id='btnYaLanjutkan']</value>
+      <webElementGuid>acde4d85-18a3-427e-9ed8-5889dabb2b14</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:idRelative</name>
+      <type>Main</type>
+      <value>//div[@id='modalKonfirmasiKirim']/div/div[3]/button[2]</value>
+      <webElementGuid>b3b53e80-515f-43d2-94d8-6a0b970b8e6b</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='Batal'])[4]/following::button[1]</value>
+      <webElementGuid>6f0831f8-c541-41d7-8268-fc441fdec067</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='Apakah Anda yakin ingin mengajukan cuti ini?'])[1]/following::button[2]</value>
+      <webElementGuid>3bbaa67b-8b5e-466d-807d-cec6a8da55e6</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='© 2026 SIMK RS Fatima Parepare. Sistem Informasi Manajemen Kepegawaian Rumah Sakit.'])[1]/preceding::button[1]</value>
+      <webElementGuid>2e813e7a-6754-4f8c-a656-1ded17a43626</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='Notifikasi Sistem'])[1]/preceding::button[1]</value>
+      <webElementGuid>7a8c5367-49e1-4057-85a8-be74539caab5</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>//*/text()[normalize-space(.)='Ya, Lanjutkan']/parent::*</value>
+      <webElementGuid>11ac4d98-9ba4-4dd0-aafd-5ad4be559025</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:position</name>
+      <type>Main</type>
+      <value>//div[4]/div/div[3]/button[2]</value>
+      <webElementGuid>765754c1-b49f-4c47-a39d-97a4c6d7d513</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:customAttributes</name>
+      <type>Main</type>
+      <value>//button[@type = 'button' and @id = 'btnYaLanjutkan' and (text() = '
+                Ya, Lanjutkan
+            ' or . = '
+                Ya, Lanjutkan
+            ')]</value>
+      <webElementGuid>3ac5f194-cb5c-4071-8f7b-7172b7b41053</webElementGuid>
+   </webElementXpaths>
+</WebElementEntity>

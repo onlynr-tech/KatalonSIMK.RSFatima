@@ -1,0 +1,154 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>button_Unggah File</name>
+   <tag></tag>
+   <elementGuidId>b56d01e9-fbc5-46ec-bcf5-c0ffde137854</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>XPATH</key>
+         <value>//button[@id='tabOpsiB']</value>
+      </entry>
+      <entry>
+         <key>CSS</key>
+         <value>#tabOpsiB</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>true</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tag</name>
+      <type>Main</type>
+      <value>button</value>
+      <webElementGuid>37573615-6cfd-4eaf-8c0b-48e49989c6a3</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>type</name>
+      <type>Main</type>
+      <value>button</value>
+      <webElementGuid>142fc2cf-6347-42c6-8802-df47416795d0</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>id</name>
+      <type>Main</type>
+      <value>tabOpsiB</value>
+      <webElementGuid>495696a5-e254-4447-a65b-7468cb113922</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>data-tab</name>
+      <type>Main</type>
+      <value>upload</value>
+      <webElementGuid>1d0ee7e6-98cf-47e7-927d-cba61a507420</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>class</name>
+      <type>Main</type>
+      <value>py-2 px-2.5 rounded-lg text-[11px] sm:text-xs font-bold transition bg-white text-[#103B32] shadow-2xs cursor-pointer text-center</value>
+      <webElementGuid>f2096eb9-dcc4-4bb9-a242-07feeced5ee0</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>text</name>
+      <type>Main</type>
+      <value>
+                    Unggah File
+                </value>
+      <webElementGuid>9e7060a5-1076-4464-a7e3-478170c1ac43</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>id(&quot;tabOpsiB&quot;)</value>
+      <webElementGuid>2a82b88a-be55-4d0e-a308-3de6e51b8cce</webElementGuid>
+   </webElementProperties>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:attributes</name>
+      <type>Main</type>
+      <value>//button[@id='tabOpsiB']</value>
+      <webElementGuid>427db3ab-06b2-4fbe-8d43-323106278dbb</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:idRelative</name>
+      <type>Main</type>
+      <value>//div[@id='modalPilihanTtd']/div/div[2]/div/button[2]</value>
+      <webElementGuid>2b590eda-c0c7-4a95-9e7d-0f8a85b69acd</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='TTD Tersimpan'])[1]/following::button[1]</value>
+      <webElementGuid>235cce14-1f88-4d05-821d-3a07ce486857</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='Pilih Metode Tanda Tangan Digital'])[1]/following::button[3]</value>
+      <webElementGuid>0e26b871-39b9-4714-abff-87bde1575db6</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='Gambar Kanvas'])[1]/preceding::button[1]</value>
+      <webElementGuid>ad59f337-4188-43cb-b8cf-6a59af5834db</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='Belum Ada Tanda Tangan Tersimpan di Profil'])[1]/preceding::button[2]</value>
+      <webElementGuid>f8b29656-dbfd-4e73-8951-c603ee839353</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>//*/text()[normalize-space(.)='Unggah File']/parent::*</value>
+      <webElementGuid>950eb183-28a5-4396-bfda-824a37e71a57</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:position</name>
+      <type>Main</type>
+      <value>//button[2]</value>
+      <webElementGuid>e1edb486-c4f0-40bd-b004-8773a8e6c2aa</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:customAttributes</name>
+      <type>Main</type>
+      <value>//button[@type = 'button' and @id = 'tabOpsiB' and (text() = '
+                    Unggah File
+                ' or . = '
+                    Unggah File
+                ')]</value>
+      <webElementGuid>2bc13c61-e498-495f-a6c1-ee7e127392ba</webElementGuid>
+   </webElementXpaths>
+</WebElementEntity>

@@ -1,0 +1,110 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>input_Ketik nama, NIP, atau jabatan</name>
+   <tag></tag>
+   <elementGuidId>b746dcd4-1448-419e-bebe-3ce246138cc0</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>XPATH</key>
+         <value>//*[@id = 'pegawaiSearch']</value>
+      </entry>
+      <entry>
+         <key>CSS</key>
+         <value>#pegawaiSearch</value>
+      </entry>
+      <entry>
+         <key>BASIC</key>
+         <value>//*[@type = 'text' and @id = 'pegawaiSearch' and @name = 'search' and @placeholder = 'Ketik nama, NIP, atau jabatan...']</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <smartLocatorCollection>
+      <entry>
+         <key>SMART_LOCATOR</key>
+         <value>internal:attr=[placeholder=&quot;Ketik nama, NIP, atau jabatan...&quot;i]</value>
+      </entry>
+   </smartLocatorCollection>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>true</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tag</name>
+      <type>Main</type>
+      <value>input</value>
+      <webElementGuid>0cb8770b-0c7c-4ae1-bac7-9df561a252f2</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>type</name>
+      <type>Main</type>
+      <value>text</value>
+      <webElementGuid>c71e32c8-1f44-45f4-b461-0caf0b02db9e</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>id</name>
+      <type>Main</type>
+      <value>pegawaiSearch</value>
+      <webElementGuid>2b7804c1-f779-4d84-bd96-5eaabfe60489</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>name</name>
+      <type>Main</type>
+      <value>search</value>
+      <webElementGuid>d8e81fd6-52c5-465c-bd5c-2400109ece9e</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>placeholder</name>
+      <type>Main</type>
+      <value>Ketik nama, NIP, atau jabatan...</value>
+      <webElementGuid>ee9d346e-48c5-4bec-9288-2e975241c3bb</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>class</name>
+      <type>Main</type>
+      <value>w-full h-[36px] pl-9 pr-8 py-1.5 text-xs rounded-xl border border-slate-300 focus:border-[#103B32] focus:ring-2 focus:ring-[#103B32]/20 focus:outline-hidden</value>
+      <webElementGuid>d49a66ed-b2c7-41ad-a6e6-73106d5c8c0d</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>parent</name>
+      <type>Main</type>
+      <value>md5.v1-535e6759a6e1ecc747a1e3d529f10f27</value>
+      <webElementGuid>fa1c39c7-e0ae-4881-919c-3c8ead3221a5</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>//*[@id = 'pegawaiSearch']</value>
+      <webElementGuid>dbb1b12f-2f93-46df-98f2-233b6a094edc</webElementGuid>
+   </webElementProperties>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:attributes</name>
+      <type>Main</type>
+      <value>//*[@id = 'pegawaiSearch']</value>
+      <webElementGuid>656c3d41-64c5-4d7c-9c57-699c5e7775eb</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:customAttributes</name>
+      <type>Main</type>
+      <value>//input[@type = 'text' and @id = 'pegawaiSearch' and @name = 'search' and @placeholder = 'Ketik nama, NIP, atau jabatan...']</value>
+      <webElementGuid>3375d02c-c438-4e8b-8999-8d1e74251a57</webElementGuid>
+   </webElementXpaths>
+</WebElementEntity>

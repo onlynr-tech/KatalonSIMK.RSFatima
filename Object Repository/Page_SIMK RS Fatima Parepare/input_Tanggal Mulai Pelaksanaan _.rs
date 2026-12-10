@@ -1,0 +1,110 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>input_Tanggal Mulai Pelaksanaan _</name>
+   <tag></tag>
+   <elementGuidId>0b57f10e-2649-4891-903a-1d59fbec033c</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>BASIC</key>
+         <value>//*[@type = 'date' and @id = 'tanggal_mulai' and @name = 'tanggal_mulai']</value>
+      </entry>
+      <entry>
+         <key>XPATH</key>
+         <value>//*[@id = 'tanggal_mulai']</value>
+      </entry>
+      <entry>
+         <key>CSS</key>
+         <value>#tanggal_mulai</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <smartLocatorCollection>
+      <entry>
+         <key>SMART_LOCATOR</key>
+         <value>internal:label=&quot;Tanggal Mulai Pelaksanaan *&quot;i</value>
+      </entry>
+   </smartLocatorCollection>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>true</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tag</name>
+      <type>Main</type>
+      <value>input</value>
+      <webElementGuid>0f47e882-7f45-4219-9b31-889965b60a8b</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>type</name>
+      <type>Main</type>
+      <value>date</value>
+      <webElementGuid>046491cf-5771-4b21-b32d-bef3f7d38af1</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>id</name>
+      <type>Main</type>
+      <value>tanggal_mulai</value>
+      <webElementGuid>b1179c4b-a960-485b-aec5-76afb44a777a</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>name</name>
+      <type>Main</type>
+      <value>tanggal_mulai</value>
+      <webElementGuid>372d987b-7eda-46ee-9acb-6bc36d9fd434</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>value</name>
+      <type>Main</type>
+      <value>2026-12-08</value>
+      <webElementGuid>d0a5c2a6-45e9-45e0-8631-8f7402654656</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>class</name>
+      <type>Main</type>
+      <value>w-full px-3.5 py-2.5 text-xs rounded-xl border  border-[#D5E5E0] focus:ring-[#103B32] focus:border-[#103B32]  transition</value>
+      <webElementGuid>461e1d91-9be6-4065-96fa-edd5fdb0534d</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>parent</name>
+      <type>Main</type>
+      <value>md5.v1-d2368cceca27e9410502f33c53f92e4b</value>
+      <webElementGuid>7a31866b-daf6-4ab1-936f-3841f30ea42a</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>//*[@id = 'tanggal_mulai']</value>
+      <webElementGuid>5ad166eb-2f7a-4e56-81df-dc173d6a4b7e</webElementGuid>
+   </webElementProperties>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:attributes</name>
+      <type>Main</type>
+      <value>//*[@id = 'tanggal_mulai']</value>
+      <webElementGuid>faeba466-dc80-4970-8473-d3ff6671cc59</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:customAttributes</name>
+      <type>Main</type>
+      <value>//input[@type = 'date' and @id = 'tanggal_mulai' and @name = 'tanggal_mulai']</value>
+      <webElementGuid>9f2f23db-424d-43d0-9520-f2c6d6244421</webElementGuid>
+   </webElementXpaths>
+</WebElementEntity>

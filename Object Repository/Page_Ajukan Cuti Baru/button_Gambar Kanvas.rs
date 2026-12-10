@@ -1,0 +1,154 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>button_Gambar Kanvas</name>
+   <tag></tag>
+   <elementGuidId>89aaaa60-6d98-45d4-b0d6-b2b5314e0331</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>XPATH</key>
+         <value>//button[@id='tabOpsiC']</value>
+      </entry>
+      <entry>
+         <key>CSS</key>
+         <value>#tabOpsiC</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>true</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tag</name>
+      <type>Main</type>
+      <value>button</value>
+      <webElementGuid>d622fff3-1c10-4f08-9f87-fb3caec16cc3</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>type</name>
+      <type>Main</type>
+      <value>button</value>
+      <webElementGuid>1f4d7b94-163a-4a6b-8451-348b5d65a250</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>id</name>
+      <type>Main</type>
+      <value>tabOpsiC</value>
+      <webElementGuid>9fe0ef51-47af-4e00-a645-0c2f7c74b2d8</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>data-tab</name>
+      <type>Main</type>
+      <value>canvas</value>
+      <webElementGuid>f1df0b98-c95e-4f7f-b21e-ed8f4f3f3515</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>class</name>
+      <type>Main</type>
+      <value>py-2 px-2.5 rounded-lg text-[11px] sm:text-xs font-bold transition bg-white text-[#103B32] shadow-2xs cursor-pointer text-center</value>
+      <webElementGuid>6a87be6b-fbd3-425a-bee2-d78cb45ac6f5</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>text</name>
+      <type>Main</type>
+      <value>
+                    Gambar Kanvas
+                </value>
+      <webElementGuid>cf459c72-f640-43f0-9ca4-9932c63f6e6f</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>id(&quot;tabOpsiC&quot;)</value>
+      <webElementGuid>c3f9b212-9ee2-4d3a-a79b-d10c62f4c0ba</webElementGuid>
+   </webElementProperties>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:attributes</name>
+      <type>Main</type>
+      <value>//button[@id='tabOpsiC']</value>
+      <webElementGuid>4c7d4338-2a88-483f-b5e5-443d9d59df45</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:idRelative</name>
+      <type>Main</type>
+      <value>//div[@id='modalPilihanTtd']/div/div[2]/div/button[3]</value>
+      <webElementGuid>d416c073-4dfb-4aa9-a77f-d707759332d8</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='Unggah File'])[1]/following::button[1]</value>
+      <webElementGuid>32d0694a-25c2-415a-ac17-a591fd957097</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='TTD Tersimpan'])[1]/following::button[2]</value>
+      <webElementGuid>cae0e802-6787-46a4-9282-2c2c8cde6e18</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='Belum Ada Tanda Tangan Tersimpan di Profil'])[1]/preceding::button[1]</value>
+      <webElementGuid>c8e5e673-c8c1-4152-bfa6-6701543af830</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='Unggah File'])[2]/preceding::button[1]</value>
+      <webElementGuid>2fadb627-a6e7-4673-8764-23b5b15031db</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>//*/text()[normalize-space(.)='Gambar Kanvas']/parent::*</value>
+      <webElementGuid>52f02b42-6126-42a2-9607-eee743b6d2ad</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:position</name>
+      <type>Main</type>
+      <value>//button[3]</value>
+      <webElementGuid>3021da87-844f-4db4-8a37-db15da6f5d7d</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:customAttributes</name>
+      <type>Main</type>
+      <value>//button[@type = 'button' and @id = 'tabOpsiC' and (text() = '
+                    Gambar Kanvas
+                ' or . = '
+                    Gambar Kanvas
+                ')]</value>
+      <webElementGuid>847aff41-90e8-42a4-acf6-60c1f5fcea4c</webElementGuid>
+   </webElementXpaths>
+</WebElementEntity>

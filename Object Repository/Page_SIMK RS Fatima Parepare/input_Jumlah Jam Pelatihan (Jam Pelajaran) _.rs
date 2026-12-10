@@ -1,0 +1,126 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>input_Jumlah Jam Pelatihan (Jam Pelajaran) _</name>
+   <tag></tag>
+   <elementGuidId>4993d53b-a456-4d54-b2fc-a4957a8c1cd3</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>BASIC</key>
+         <value>//*[@type = 'number' and @id = 'jumlah_jam' and @name = 'jumlah_jam']</value>
+      </entry>
+      <entry>
+         <key>XPATH</key>
+         <value>//*[@id = 'jumlah_jam']</value>
+      </entry>
+      <entry>
+         <key>CSS</key>
+         <value>#jumlah_jam</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <smartLocatorCollection>
+      <entry>
+         <key>SMART_LOCATOR</key>
+         <value>internal:label=&quot;Jumlah Jam Pelatihan (Jam Pelajaran) *&quot;i</value>
+      </entry>
+   </smartLocatorCollection>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>true</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tag</name>
+      <type>Main</type>
+      <value>input</value>
+      <webElementGuid>cf76bdea-de5e-4021-a327-d65c5a246409</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>type</name>
+      <type>Main</type>
+      <value>number</value>
+      <webElementGuid>7e3826d7-4e53-4279-a3c4-b341ca52169a</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>id</name>
+      <type>Main</type>
+      <value>jumlah_jam</value>
+      <webElementGuid>1ca4b32c-37e5-488d-b058-ad214f722ca6</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>name</name>
+      <type>Main</type>
+      <value>jumlah_jam</value>
+      <webElementGuid>16c65773-e388-4b45-82f7-bf33ed604e8a</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>value</name>
+      <type>Main</type>
+      <value>8</value>
+      <webElementGuid>042c2797-568c-4efd-872e-7c9b58a10ca2</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>min</name>
+      <type>Main</type>
+      <value>1</value>
+      <webElementGuid>01ec2a96-4a0f-4f27-8e3d-f6d5bc85a6f1</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>max</name>
+      <type>Main</type>
+      <value>40</value>
+      <webElementGuid>ebd9267b-ff93-4673-8aee-5ce0159be585</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>class</name>
+      <type>Main</type>
+      <value>w-full px-3.5 py-2.5 text-xs rounded-xl border  border-[#D5E5E0] focus:ring-[#103B32] focus:border-[#103B32]  transition</value>
+      <webElementGuid>c4936dc6-4d97-4696-b285-cd036abc7809</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>parent</name>
+      <type>Main</type>
+      <value>md5.v1-6a0a4cee2bf0ed1f085561a16182399d</value>
+      <webElementGuid>70c54486-c85a-4352-a292-feaf1a9e5b46</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>//*[@id = 'jumlah_jam']</value>
+      <webElementGuid>40a59c83-3a87-4252-ab6c-9824cfb375bf</webElementGuid>
+   </webElementProperties>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:attributes</name>
+      <type>Main</type>
+      <value>//*[@id = 'jumlah_jam']</value>
+      <webElementGuid>3921a323-723b-4263-8970-46f1b5bb8382</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:customAttributes</name>
+      <type>Main</type>
+      <value>//input[@type = 'number' and @id = 'jumlah_jam' and @name = 'jumlah_jam']</value>
+      <webElementGuid>ac077310-895c-488d-8f7b-b4c539c24efd</webElementGuid>
+   </webElementXpaths>
+</WebElementEntity>

@@ -1,0 +1,96 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>input_Nomor HP _ WhatsApp Aktif _</name>
+   <tag></tag>
+   <elementGuidId>dd7a563a-a741-4795-be17-c565e3c8ed8d</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>BASIC</key>
+         <value>//*[@type = 'text' and @id = 'no_hp' and @name = 'no_hp']</value>
+      </entry>
+      <entry>
+         <key>XPATH</key>
+         <value>//*[@id = 'no_hp']</value>
+      </entry>
+      <entry>
+         <key>CSS</key>
+         <value>#no_hp</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>true</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tag</name>
+      <type>Main</type>
+      <value>input</value>
+      <webElementGuid>8b12fa2b-8fe1-4665-b7b4-9d2b432fefab</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>type</name>
+      <type>Main</type>
+      <value>text</value>
+      <webElementGuid>10afc5f0-02ef-4dcf-836d-de07eddf55b9</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>id</name>
+      <type>Main</type>
+      <value>no_hp</value>
+      <webElementGuid>b4e53b27-e8ec-4550-ab09-509624d89b01</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>name</name>
+      <type>Main</type>
+      <value>no_hp</value>
+      <webElementGuid>5cc71ecf-a4bc-4744-b05a-32d9aef78b0b</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>class</name>
+      <type>Main</type>
+      <value>w-full px-3.5 py-2.5 text-sm rounded-lg border  border-slate-300 focus:ring-[#103B32]  focus:border-transparent transition</value>
+      <webElementGuid>77e6f75a-5d99-4a2b-9438-661e304619a2</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>parent</name>
+      <type>Main</type>
+      <value>md5.v1-089dcd48a723a4249d5459d03ce8bdce</value>
+      <webElementGuid>e50887e1-7f18-4714-9c03-07c4f2466299</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>//*[@id = 'no_hp']</value>
+      <webElementGuid>5427d01d-c9d8-4f50-94cf-bc7e23528fd1</webElementGuid>
+   </webElementProperties>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:attributes</name>
+      <type>Main</type>
+      <value>//*[@id = 'no_hp']</value>
+      <webElementGuid>50db0c1a-853f-4370-bd11-e8bbe54bf5cb</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:customAttributes</name>
+      <type>Main</type>
+      <value>//input[@type = 'text' and @id = 'no_hp' and @name = 'no_hp']</value>
+      <webElementGuid>09909c23-4a38-4de5-8a7c-dd6dc020c75f</webElementGuid>
+   </webElementXpaths>
+</WebElementEntity>

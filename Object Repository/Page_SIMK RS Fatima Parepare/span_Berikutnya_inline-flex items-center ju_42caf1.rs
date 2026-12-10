@@ -1,0 +1,108 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>span_Berikutnya_inline-flex items-center ju_42caf1</name>
+   <tag></tag>
+   <elementGuidId>5971ced7-08a7-468e-beed-236724cee7d3</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>XPATH</key>
+         <value>//div[@id='content-wrapper']/main/div/div[4]/nav/div[2]/div[2]/div/span</value>
+      </entry>
+      <entry>
+         <key>CSS</key>
+         <value></value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>true</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tag</name>
+      <type>Main</type>
+      <value>span</value>
+      <webElementGuid>697a01c9-16bd-4159-bcd4-2541cdbfca95</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>aria-disabled</name>
+      <type>Main</type>
+      <value>true</value>
+      <webElementGuid>b1f67da4-5dc4-40f2-8dbb-2cedd4f4a2d3</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>aria-label</name>
+      <type>Main</type>
+      <value>&amp;laquo; Previous</value>
+      <webElementGuid>db9b24a6-a3e9-4604-b70f-6c05038420f4</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>class</name>
+      <type>Main</type>
+      <value>inline-flex items-center justify-center w-9 h-9 rounded-lg border border-slate-200/80 bg-slate-50 text-slate-300 cursor-not-allowed select-none</value>
+      <webElementGuid>dd812aa2-130f-4120-8475-36f93d320385</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>id(&quot;content-wrapper&quot;)/main[@class=&quot;flex-1 p-4 sm:p-6 lg:p-8 max-w-7xl mx-auto w-full transition-all duration-300 ease-in-out&quot;]/div[@class=&quot;space-y-6 pt-4 sm:pt-5&quot;]/div[@class=&quot;bg-white rounded-2xl border border-slate-200/80 p-4 shadow-sm&quot;]/nav[@class=&quot;flex items-center justify-between w-full&quot;]/div[@class=&quot;hidden sm:flex sm:flex-1 sm:items-center sm:justify-between gap-4&quot;]/div[@class=&quot;flex items-center&quot;]/div[@class=&quot;inline-flex items-center gap-1.5&quot;]/span[@class=&quot;inline-flex items-center justify-center w-9 h-9 rounded-lg border border-slate-200/80 bg-slate-50 text-slate-300 cursor-not-allowed select-none&quot;]</value>
+      <webElementGuid>bcc2776e-9658-4c95-a319-1bbff0ad1437</webElementGuid>
+   </webElementProperties>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:idRelative</name>
+      <type>Main</type>
+      <value>//div[@id='content-wrapper']/main/div/div[4]/nav/div[2]/div[2]/div/span</value>
+      <webElementGuid>48206599-bb1e-4862-96d4-99a2f235f330</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='Berikutnya »'])[1]/following::span[4]</value>
+      <webElementGuid>6e0799ee-8542-48a8-b0ed-73fc114ad95e</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='Hal 1 / 4'])[1]/following::span[4]</value>
+      <webElementGuid>22cc4a67-e4a8-4daf-9531-a193ab2e8aad</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='© 2026 SIMK RS Fatima Parepare. Sistem Informasi Manajemen Kepegawaian Rumah Sakit.'])[1]/preceding::span[2]</value>
+      <webElementGuid>5af31b81-4cc5-4f61-9342-194bd6cf5359</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='Notifikasi Sistem'])[2]/preceding::span[2]</value>
+      <webElementGuid>2f81ce6a-733b-4777-a4bc-db15c7a1c7ea</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:position</name>
+      <type>Main</type>
+      <value>//div[2]/div[2]/div/span</value>
+      <webElementGuid>657e501b-8aea-45c9-a7f2-350237d1c54d</webElementGuid>
+   </webElementXpaths>
+</WebElementEntity>

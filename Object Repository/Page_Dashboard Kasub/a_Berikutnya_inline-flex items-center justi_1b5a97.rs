@@ -1,0 +1,132 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>a_Berikutnya_inline-flex items-center justi_1b5a97</name>
+   <tag></tag>
+   <elementGuidId>d461e627-a4b4-41aa-b0ea-1c03f48277a4</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>XPATH</key>
+         <value>//div[@id='content-wrapper']/main/div/div[4]/nav/div[2]/div[2]/div/a[4]</value>
+      </entry>
+      <entry>
+         <key>CSS</key>
+         <value></value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>true</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tag</name>
+      <type>Main</type>
+      <value>a</value>
+      <webElementGuid>efbbcec6-9b33-4917-9ddc-b3d8b7d7de0c</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>href</name>
+      <type>Main</type>
+      <value>https://simk-rsfatima.web.id/notifikasi?page=2</value>
+      <webElementGuid>08fe6f70-6b3e-4c60-98e1-0d52326a6af5</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>rel</name>
+      <type>Main</type>
+      <value>next</value>
+      <webElementGuid>c78a7406-3e14-4867-beb1-0ae253818ada</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>aria-label</name>
+      <type>Main</type>
+      <value>Next &amp;raquo;</value>
+      <webElementGuid>712e5e23-d20f-4ca6-8abb-a1da7319b10b</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>class</name>
+      <type>Main</type>
+      <value>inline-flex items-center justify-center w-9 h-9 rounded-lg border border-slate-200 bg-white text-slate-600 hover:bg-[#F1F6F4] hover:text-[#103B32] hover:border-[#103B32]/30 transition-all duration-150</value>
+      <webElementGuid>24957444-7bc4-4df5-98e1-ca289ce89f8e</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>id(&quot;content-wrapper&quot;)/main[@class=&quot;flex-1 p-4 sm:p-6 lg:p-8 max-w-7xl mx-auto w-full transition-all duration-300 ease-in-out&quot;]/div[@class=&quot;space-y-6 pt-4 sm:pt-5&quot;]/div[@class=&quot;bg-white rounded-2xl border border-slate-200/80 p-4 shadow-sm&quot;]/nav[@class=&quot;flex items-center justify-between w-full&quot;]/div[@class=&quot;hidden sm:flex sm:flex-1 sm:items-center sm:justify-between gap-4&quot;]/div[@class=&quot;flex items-center&quot;]/div[@class=&quot;inline-flex items-center gap-1.5&quot;]/a[@class=&quot;inline-flex items-center justify-center w-9 h-9 rounded-lg border border-slate-200 bg-white text-slate-600 hover:bg-[#F1F6F4] hover:text-[#103B32] hover:border-[#103B32]/30 transition-all duration-150&quot;]</value>
+      <webElementGuid>147d5266-5658-4878-a123-d285c8cc51ae</webElementGuid>
+   </webElementProperties>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:idRelative</name>
+      <type>Main</type>
+      <value>//div[@id='content-wrapper']/main/div/div[4]/nav/div[2]/div[2]/div/a[4]</value>
+      <webElementGuid>8c592b32-20a7-4da4-9c33-e075103514c8</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='Berikutnya »'])[1]/following::a[4]</value>
+      <webElementGuid>5a44de20-1a86-498f-8727-51a1457d6317</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='Hal 1 / 4'])[1]/following::a[5]</value>
+      <webElementGuid>5fbd2d30-268d-4684-b9cf-83f5b3481ae4</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='© 2026 SIMK RS Fatima Parepare. Sistem Informasi Manajemen Kepegawaian Rumah Sakit.'])[1]/preceding::a[1]</value>
+      <webElementGuid>9f9792d1-ecd8-45d8-a34c-030ab9165b4d</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='Notifikasi Sistem'])[2]/preceding::a[1]</value>
+      <webElementGuid>473f609d-8c0d-462d-9b90-9ac43e4f675c</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:href</name>
+      <type>Main</type>
+      <value>(//a[contains(@href, 'https://simk-rsfatima.web.id/notifikasi?page=2')])[3]</value>
+      <webElementGuid>66366207-47bc-401d-a419-f422aa8fc70e</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:position</name>
+      <type>Main</type>
+      <value>//div[2]/div/a[4]</value>
+      <webElementGuid>114c1015-f0c6-4870-8f51-0b4f69813172</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:customAttributes</name>
+      <type>Main</type>
+      <value>//a[@href = 'https://simk-rsfatima.web.id/notifikasi?page=2']</value>
+      <webElementGuid>da9cdf4e-25de-4e84-bf8b-905aec35a433</webElementGuid>
+   </webElementXpaths>
+</WebElementEntity>
