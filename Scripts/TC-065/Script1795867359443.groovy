@@ -22,29 +22,29 @@ WebUI.openBrowser('')
 
 WebUI.navigateToUrl('https://simk-rsfatima.web.id')
 
-WebUI.setText(findTestObject('Page_SIM Kepegawaian/input_Username_login'), '01149')
+WebUI.setText(findTestObject('01_Login/input_Username_login'), '01149')
 
-WebUI.setEncryptedText(findTestObject('Page_SIM Kepegawaian/input_Password_password'), 'l1j0uRz8Wyg=')
+WebUI.setEncryptedText(findTestObject('01_Login/input_Password_password'), 'l1j0uRz8Wyg=')
 
-WebUI.click(findTestObject('Page_SIM Kepegawaian/button_Masuk'))
-
-WebUI.delay(3)
-
-WebUI.click(findTestObject('Page_Dashboard Kabag/a_Persetujuan Cuti'))
+WebUI.click(findTestObject('01_Login/button_Masuk'))
 
 WebUI.delay(3)
 
-WebUI.click(findTestObject('Page_Dashboard HRD/a_Riwayat Telah Ditinjau'))
+WebUI.click(findTestObject('06_Dashboard_Kasub_Kabag/Kabag/a_Persetujuan Cuti'))
 
 WebUI.delay(3)
 
-WebUI.scrollToElement(findTestObject('Page_Persetujuan Cuti - SIMK RS Fatima/a_Tinjau_Sabarina'), 0)
-
-WebUI.click(findTestObject('Page_Persetujuan Cuti - SIMK RS Fatima/a_Tinjau_Sabarina'))
+WebUI.click(findTestObject('05_Dashboard_HRD/Menu_dan_Kartu/a_Riwayat Telah Ditinjau'))
 
 WebUI.delay(3)
 
-WebUI.click(findTestObject('Page_Dashboard HRD/a_Unduh PDF Final'))
+WebUI.scrollToElement(findTestObject('04_Cuti_dan_Persetujuan/Persetujuan_dan_Peninjauan/a_Tinjau_Sabarina'), 0)
+
+WebUI.click(findTestObject('04_Cuti_dan_Persetujuan/Persetujuan_dan_Peninjauan/a_Tinjau_Sabarina'))
+
+WebUI.delay(3)
+
+WebUI.click(findTestObject('05_Dashboard_HRD/Menu_dan_Kartu/a_Unduh PDF Final'))
 
 WebUI.delay(5)
 

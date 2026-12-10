@@ -22,11 +22,11 @@ WebUI.openBrowser('')
 
 WebUI.navigateToUrl('http://simk-rsfatima.web.id')
 
-WebUI.setText(findTestObject('LOGIN/Page_SIM Kepegawaian - SIMK RS Fatima Parepare/input_Username_login'), '00735')
+WebUI.setText(findTestObject('01_Login/Rekam_Baru/input_Username_login'), '00735')
 
-WebUI.setEncryptedText(findTestObject('LOGIN/Page_SIM Kepegawaian - SIMK RS Fatima Parepare/input_Password_password'), '/bmGRXnOmDU=')
+WebUI.setEncryptedText(findTestObject('01_Login/Rekam_Baru/input_Password_password'), '/bmGRXnOmDU=')
 
-WebUI.click(findTestObject('LOGIN/Page_SIM Kepegawaian - SIMK RS Fatima Parepare/button_Masuk'))
+WebUI.click(findTestObject('01_Login/Rekam_Baru/button_Masuk'))
 
 WebUI.delay(3)
 

@@ -24,79 +24,79 @@ WebUI.maximizeWindow()
 
 WebUI.navigateToUrl('https://simk-rsfatima.web.id')
 
-WebUI.setText(findTestObject('Page_SIM Kepegawaian/input_Username_login'), '00882')
+WebUI.setText(findTestObject('01_Login/input_Username_login'), '00882')
 
-WebUI.setEncryptedText(findTestObject('Page_SIM Kepegawaian/input_Password_password'), 'lotLSEXxX3Q=')
+WebUI.setEncryptedText(findTestObject('01_Login/input_Password_password'), 'lotLSEXxX3Q=')
 
-WebUI.click(findTestObject('Page_SIM Kepegawaian/button_Masuk'))
-
-WebUI.delay(3)
-
-WebUI.click(findTestObject('Page_Dashboard Kabag/a_Persetujuan Cuti'))
+WebUI.click(findTestObject('01_Login/button_Masuk'))
 
 WebUI.delay(3)
 
-WebUI.scrollToElement(findTestObject('Page_Persetujuan Cuti - SIMK RS Fatima/a_Tinjau_Syamsyam'), 3)
+WebUI.click(findTestObject('06_Dashboard_Kasub_Kabag/Kabag/a_Persetujuan Cuti'))
 
-WebUI.click(findTestObject('Page_Persetujuan Cuti - SIMK RS Fatima/a_Tinjau_Syamsyam'))
+WebUI.delay(3)
+
+WebUI.scrollToElement(findTestObject('04_Cuti_dan_Persetujuan/Persetujuan_dan_Peninjauan/a_Tinjau_Syamsyam'), 3)
+
+WebUI.click(findTestObject('04_Cuti_dan_Persetujuan/Persetujuan_dan_Peninjauan/a_Tinjau_Syamsyam'))
 
 WebUI.delay(2)
 
-WebUI.click(findTestObject('Page_Lembar Peninjauan Cuti - SIMK RS Fatima/button_Setuju'))
+WebUI.click(findTestObject('04_Cuti_dan_Persetujuan/Persetujuan_dan_Peninjauan/button_Setuju'))
 
 WebUI.delay(2)
 
-WebUI.click(findTestObject('Page_Lembar Peninjauan Cuti - SIMK RS Fatima/button_Gunakan  Setujui Permohonan'))
+WebUI.click(findTestObject('04_Cuti_dan_Persetujuan/Persetujuan_dan_Peninjauan/button_Gunakan  Setujui Permohonan'))
 
 WebUI.delay(4)
 
-WebUI.click(findTestObject('Page_Dashboard Pegawai/button_Keluar Sistem'))
+WebUI.click(findTestObject('02_Dashboard_Pegawai/button_Keluar Sistem'))
 
 WebUI.delay(2)
 
-WebUI.setText(findTestObject('Page_SIM Kepegawaian/input_Username_login'), '00648')
+WebUI.setText(findTestObject('01_Login/input_Username_login'), '00648')
 
-WebUI.setEncryptedText(findTestObject('Page_SIM Kepegawaian/input_Password_password'), 'HEMFPTdMY1o=')
+WebUI.setEncryptedText(findTestObject('01_Login/input_Password_password'), 'HEMFPTdMY1o=')
 
-WebUI.click(findTestObject('Page_SIM Kepegawaian/button_Masuk'))
+WebUI.click(findTestObject('01_Login/button_Masuk'))
 
 WebUI.delay(3)
 
-WebUI.click(findTestObject('Page_Dashboard Kabag/a_Persetujuan Cuti'))
+WebUI.click(findTestObject('06_Dashboard_Kasub_Kabag/Kabag/a_Persetujuan Cuti'))
 
 WebUI.delay(2)
 
-WebUI.scrollToElement(findTestObject('Page_Persetujuan Cuti - SIMK RS Fatima/a_Tinjau_Syamsyam'), 0)
+WebUI.scrollToElement(findTestObject('04_Cuti_dan_Persetujuan/Persetujuan_dan_Peninjauan/a_Tinjau_Syamsyam'), 0)
 
-WebUI.click(findTestObject('Page_Persetujuan Cuti - SIMK RS Fatima/a_Tinjau_Syamsyam'))
-
-WebUI.delay(2)
-
-WebUI.click(findTestObject('Page_Lembar Peninjauan Cuti - SIMK RS Fatima/button_Tolak'))
+WebUI.click(findTestObject('04_Cuti_dan_Persetujuan/Persetujuan_dan_Peninjauan/a_Tinjau_Syamsyam'))
 
 WebUI.delay(2)
 
-WebUI.setText(findTestObject('Page_Lembar Peninjauan Cuti - SIMK RS Fatima/textarea__alasan_penolakan'), 'Jadwal operasi padat pada periode tersebut')
+WebUI.click(findTestObject('04_Cuti_dan_Persetujuan/Persetujuan_dan_Peninjauan/button_Tolak'))
 
 WebUI.delay(2)
 
-WebUI.click(findTestObject('Page_Lembar Peninjauan Cuti - SIMK RS Fatima/button_Tolak Permohonan Cuti'))
+WebUI.setText(findTestObject('04_Cuti_dan_Persetujuan/Persetujuan_dan_Peninjauan/textarea__alasan_penolakan'), 'Jadwal operasi padat pada periode tersebut')
+
+WebUI.delay(2)
+
+WebUI.click(findTestObject('04_Cuti_dan_Persetujuan/Persetujuan_dan_Peninjauan/button_Tolak Permohonan Cuti'))
 
 WebUI.delay(4)
 
-WebUI.click(findTestObject('Page_Dashboard Pegawai/button_Keluar Sistem'))
+WebUI.click(findTestObject('02_Dashboard_Pegawai/button_Keluar Sistem'))
 
 WebUI.delay(3)
 
-WebUI.setText(findTestObject('Page_SIM Kepegawaian/input_Username_login'), '00764')
+WebUI.setText(findTestObject('01_Login/input_Username_login'), '00764')
 
-WebUI.setEncryptedText(findTestObject('Page_SIM Kepegawaian/input_Password_password'), 'ipqRO8lfUtQ=')
+WebUI.setEncryptedText(findTestObject('01_Login/input_Password_password'), 'ipqRO8lfUtQ=')
 
-WebUI.click(findTestObject('Page_SIM Kepegawaian/button_Masuk'))
+WebUI.click(findTestObject('01_Login/button_Masuk'))
 
 WebUI.delay(3)
 
-WebUI.click(findTestObject('Page_Dashboard Pegawai/a_Perizinan Cuti                           _0632fe'))
+WebUI.click(findTestObject('02_Dashboard_Pegawai/a_Perizinan Cuti                           _0632fe'))
 
 WebUI.delay(3)
 

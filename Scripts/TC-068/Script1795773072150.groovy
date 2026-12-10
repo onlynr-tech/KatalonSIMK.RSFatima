@@ -24,28 +24,28 @@ WebUI.maximizeWindow()
 
 WebUI.navigateToUrl('https://simk-rsfatima.web.id')
 
-WebUI.setText(findTestObject('Page_SIM Kepegawaian/input_Username_login'), '00648')
+WebUI.setText(findTestObject('01_Login/input_Username_login'), '00648')
 
-WebUI.setEncryptedText(findTestObject('Page_SIM Kepegawaian/input_Password_password'), 'HEMFPTdMY1o=')
+WebUI.setEncryptedText(findTestObject('01_Login/input_Password_password'), 'HEMFPTdMY1o=')
 
-WebUI.click(findTestObject('Page_SIM Kepegawaian/button_Masuk'))
-
-WebUI.delay(3)
-
-WebUI.click(findTestObject('Page_Dashboard Kabag/a_Konfigurasi Perizinan'))
+WebUI.click(findTestObject('01_Login/button_Masuk'))
 
 WebUI.delay(3)
 
-WebUI.scrollToElement(findTestObject('Page_Konfigurasi Penilaian Kelayakan Cuti/h3_Tingkat Kepentingan Aspek Penilaian'), 
+WebUI.click(findTestObject('06_Dashboard_Kasub_Kabag/Kabag/a_Konfigurasi Perizinan'))
+
+WebUI.delay(3)
+
+WebUI.scrollToElement(findTestObject('04_Cuti_dan_Persetujuan/Konfigurasi_SAW/h3_Tingkat Kepentingan Aspek Penilaian'), 
     0)
 
 WebUI.delay(3)
 
-WebUI.click(findTestObject('Page_Konfigurasi Penilaian Kelayakan Cuti/button_Riwayat Konfigurasi            1'))
+WebUI.click(findTestObject('04_Cuti_dan_Persetujuan/Konfigurasi_SAW/button_Riwayat Konfigurasi            1'))
 
 WebUI.delay(2)
 
-WebUI.click(findTestObject('Page_Konfigurasi Penilaian Kelayakan Cuti/button_Rincian Bobot'))
+WebUI.click(findTestObject('04_Cuti_dan_Persetujuan/Konfigurasi_SAW/button_Rincian Bobot'))
 
 WebUI.delay(3)
 

@@ -22,25 +22,25 @@ WebUI.openBrowser('')
 
 WebUI.navigateToUrl('https://simk-rsfatima.web.id')
 
-WebUI.setText(findTestObject('Page_SIM Kepegawaian/input_Username_login'), '01149')
+WebUI.setText(findTestObject('01_Login/input_Username_login'), '01149')
 
-WebUI.setEncryptedText(findTestObject('Page_SIM Kepegawaian/input_Password_password'), 'l1j0uRz8Wyg=')
+WebUI.setEncryptedText(findTestObject('01_Login/input_Password_password'), 'l1j0uRz8Wyg=')
 
-WebUI.click(findTestObject('Page_SIM Kepegawaian/button_Masuk'))
+WebUI.click(findTestObject('01_Login/button_Masuk'))
 
 WebUI.delay(3)
 
-WebUI.click(findTestObject('Page_Dashboard Kasub/a_1'))
+WebUI.click(findTestObject('06_Dashboard_Kasub_Kabag/Kasub/a_1'))
 
 WebUI.delay(2)
 
-WebUI.click(findTestObject('Page_Dashboard HRD/a_Monitoring  Kirim Ulang WA               _be5c98'))
+WebUI.click(findTestObject('05_Dashboard_HRD/Menu_dan_Kartu/a_Monitoring  Kirim Ulang WA               _be5c98'))
 
-WebUI.scrollToElement(findTestObject('Page_SIMK RS Fatima Parepare/button_Kirim Ulang WA_Sherly'), 3)
+WebUI.scrollToElement(findTestObject('08_Notifikasi_dan_Audit_Trail/Notifikasi/button_Kirim Ulang WA_Sherly'), 3)
 
 WebUI.delay(2)
 
-WebUI.click(findTestObject('Page_SIMK RS Fatima Parepare/button_Kirim Ulang WA_Sherly'))
+WebUI.click(findTestObject('08_Notifikasi_dan_Audit_Trail/Notifikasi/button_Kirim Ulang WA_Sherly'))
 
 WebUI.delay(4)
 
@@ -48,7 +48,7 @@ WebUI.verifyTextPresent('Notifikasi WhatsApp berhasil dikirim ulang ke penerima.
 
 WebUI.takeScreenshot()
 
-WebUI.click(findTestObject('Page_Dashboard HRD/a_Audit Trail'))
+WebUI.click(findTestObject('05_Dashboard_HRD/Menu_dan_Kartu/a_Audit Trail'))
 
 WebUI.delay(2)
 

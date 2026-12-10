@@ -22,31 +22,31 @@ WebUI.openBrowser(null)
 
 WebUI.navigateToUrl('https://simk-rsfatima.web.id')
 
-WebUI.setText(findTestObject('Page_SIM Kepegawaian - SIMK RS Fatima Parepare/input_Masukkan Username Anda'), '00735')
+WebUI.setText(findTestObject('01_Login/Rekam_Baru/input_Masukkan Username Anda'), '00735')
 
-WebUI.setEncryptedText(findTestObject('Page_SIM Kepegawaian - SIMK RS Fatima Parepare/input_Masukkan Password Anda'), '/bmGRXnOmDU=')
+WebUI.setEncryptedText(findTestObject('01_Login/Rekam_Baru/input_Masukkan Password Anda'), '/bmGRXnOmDU=')
 
-WebUI.click(findTestObject('Page_SIM Kepegawaian - SIMK RS Fatima Parepare/button_Masuk'))
+WebUI.click(findTestObject('01_Login/Rekam_Baru/button_Masuk_2'))
 
-WebUI.click(findTestObject('Page_Dashboard Pegawai - SIMK RS Fatima/a_Pelatihan'))
+WebUI.click(findTestObject('02_Dashboard_Pegawai/Rekam_Baru/a_Pelatihan'))
 
-WebUI.click(findTestObject('Page_SIMK RS Fatima Parepare/span_Catat Pelatihan Baru'))
+WebUI.click(findTestObject('03_Pelatihan/Form_Catat_Pelatihan/span_Catat Pelatihan Baru'))
 
-WebUI.click(findTestObject('Page_SIMK RS Fatima Parepare/label_Catat Mandiri _ Ketik Bebas'))
+WebUI.click(findTestObject('09_Komponen_Umum/label_Catat Mandiri _ Ketik Bebas'))
 
-WebUI.setText(findTestObject('Page_SIMK RS Fatima Parepare/input_Contoh_ Workshop Penanganan Kasus Kegawatd'), 'Pelatihan uji jam Teks')
+WebUI.setText(findTestObject('09_Komponen_Umum/input_Contoh_ Workshop Penanganan Kasus Kegawatd'), 'Pelatihan uji jam Teks')
 
-WebUI.setText(findTestObject('Page_SIMK RS Fatima Parepare/input_Jumlah Jam Pelatihan (Jam Pelajaran) _'), 'ABC')
+WebUI.setText(findTestObject('03_Pelatihan/Form_Catat_Pelatihan/input_Jumlah Jam Pelatihan (Jam Pelajaran) _'), 'ABC')
 
-WebUI.setText(findTestObject('Page_SIMK RS Fatima Parepare/input_Tanggal Mulai Pelaksanaan _'), '11-11-2026')
+WebUI.setText(findTestObject('09_Komponen_Umum/input_Tanggal Mulai Pelaksanaan _'), '11-11-2026')
 
-WebUI.setText(findTestObject('input__tanggal_selesai'), '11-11-2026')
+WebUI.setText(findTestObject('03_Pelatihan/Form_Catat_Pelatihan/input__tanggal_selesai'), '11-11-2026')
 
 WebUI.delay(3)
 
-WebUI.setText(findTestObject('Page_SIMK RS Fatima Parepare/input_Contoh_ Kemenkes RI _ IDI _ PPNI _ Diklat'), 'Komite mutu RS fatima')
+WebUI.setText(findTestObject('09_Komponen_Umum/input_Contoh_ Kemenkes RI _ IDI _ PPNI _ Diklat'), 'Komite mutu RS fatima')
 
-WebUI.click(findTestObject('Page_SIMK RS Fatima Parepare/span_Simpan Riwayat Pelatihan'))
+WebUI.click(findTestObject('03_Pelatihan/Form_Catat_Pelatihan/span_Simpan Riwayat Pelatihan'))
 
 WebUI.delay(3)
 

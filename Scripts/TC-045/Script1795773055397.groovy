@@ -24,44 +24,44 @@ WebUI.maximizeWindow()
 
 WebUI.navigateToUrl('https://simk-rsfatima.web.id')
 
-WebUI.setText(findTestObject('Page_SIM Kepegawaian/input_Username_login'), '01053')
+WebUI.setText(findTestObject('01_Login/input_Username_login'), '01053')
 
-WebUI.setEncryptedText(findTestObject('Page_SIM Kepegawaian/input_Password_password'), '1riYDyyOIxI=')
+WebUI.setEncryptedText(findTestObject('01_Login/input_Password_password'), '1riYDyyOIxI=')
 
-WebUI.click(findTestObject('Page_SIM Kepegawaian/button_Masuk'))
-
-WebUI.delay(3)
-
-WebUI.click(findTestObject('Page_Dashboard Pegawai/a_Perizinan Cuti                           _0632fe'))
+WebUI.click(findTestObject('01_Login/button_Masuk'))
 
 WebUI.delay(3)
 
-WebUI.click(findTestObject('Page_Perizinan Cuti/a_Ajukan Cuti Baru'))
+WebUI.click(findTestObject('02_Dashboard_Pegawai/a_Perizinan Cuti                           _0632fe'))
 
 WebUI.delay(3)
 
-WebUI.selectOptionByLabel(findTestObject('Page_Ajukan Cuti Baru/select_-- Pilih Kategori Cuti --'), 'Cuti Tahunan', false)
+WebUI.click(findTestObject('04_Cuti_dan_Persetujuan/Daftar_dan_Detail_Cuti/a_Ajukan Cuti Baru'))
 
 WebUI.delay(3)
 
-WebUI.setText(findTestObject('Page_Ajukan Cuti Baru/input__tanggal_mulai_display'), '04/01/27')
+WebUI.selectOptionByLabel(findTestObject('04_Cuti_dan_Persetujuan/Pengajuan_Cuti/select_-- Pilih Kategori Cuti --'), 'Cuti Tahunan', false)
+
+WebUI.delay(3)
+
+WebUI.setText(findTestObject('04_Cuti_dan_Persetujuan/Pengajuan_Cuti/input__tanggal_mulai_display'), '04/01/27')
 
 WebUI.delay(2)
 
-WebUI.setText(findTestObject('Page_Ajukan Cuti Baru/input__tanggal_selesai_display'), '18/01/27')
+WebUI.setText(findTestObject('04_Cuti_dan_Persetujuan/Pengajuan_Cuti/input__tanggal_selesai_display'), '18/01/27')
 
-WebUI.selectOptionByLabel(findTestObject('Page_Ajukan Cuti Baru/select_-- Pilih Kategori Alasan Cuti --    _6da494'), 'Keperluan Pribadi Terencana', 
+WebUI.selectOptionByLabel(findTestObject('04_Cuti_dan_Persetujuan/Pengajuan_Cuti/select_-- Pilih Kategori Alasan Cuti --    _6da494'), 'Keperluan Pribadi Terencana', 
     false)
 
 WebUI.delay(1)
 
-WebUI.scrollToElement(findTestObject('Page_Ajukan Cuti Baru/textarea__alasan'), 1)
+WebUI.scrollToElement(findTestObject('04_Cuti_dan_Persetujuan/Pengajuan_Cuti/textarea__alasan'), 1)
 
-WebUI.setText(findTestObject('Page_Ajukan Cuti Baru/textarea__alasan'), 'Liburan Keluarga')
+WebUI.setText(findTestObject('04_Cuti_dan_Persetujuan/Pengajuan_Cuti/textarea__alasan'), 'Liburan Keluarga')
 
 WebUI.delay(2)
 
-WebUI.click(findTestObject('Page_Ajukan Cuti Baru/button_Lanjutkan Pengajuan'), FailureHandling.STOP_ON_FAILURE)
+WebUI.click(findTestObject('04_Cuti_dan_Persetujuan/Pengajuan_Cuti/button_Lanjutkan Pengajuan'), FailureHandling.STOP_ON_FAILURE)
 
 WebUI.delay(4)
 

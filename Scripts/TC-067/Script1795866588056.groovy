@@ -22,23 +22,23 @@ WebUI.openBrowser('')
 
 WebUI.navigateToUrl('https://simk-rsfatima.web.id')
 
-WebUI.setText(findTestObject('Page_SIM Kepegawaian/input_Username_login'), '01149')
+WebUI.setText(findTestObject('01_Login/input_Username_login'), '01149')
 
-WebUI.setEncryptedText(findTestObject('Page_SIM Kepegawaian/input_Password_password'), 'l1j0uRz8Wyg=')
+WebUI.setEncryptedText(findTestObject('01_Login/input_Password_password'), 'l1j0uRz8Wyg=')
 
-WebUI.click(findTestObject('Page_SIM Kepegawaian/button_Masuk'))
+WebUI.click(findTestObject('01_Login/button_Masuk'))
 
 WebUI.delay(3)
 
-WebUI.click(findTestObject('Page_Dashboard HRD/a_Laporan'))
+WebUI.click(findTestObject('05_Dashboard_HRD/Menu_dan_Kartu/a_Laporan'))
 
-WebUI.setText(findTestObject('Page_SIMK RS Fatima Parepare/input_Tanggal Awal Periode_cuti_mulai'), '01/01/2020', FailureHandling.STOP_ON_FAILURE)
+WebUI.setText(findTestObject('05_Dashboard_HRD/Monitoring_Kontrak_dan_Laporan/input_Tanggal Awal Periode_cuti_mulai'), '01/01/2020', FailureHandling.STOP_ON_FAILURE)
 
-WebUI.setText(findTestObject('Page_SIMK RS Fatima Parepare/input_Tanggal Akhir Periode_cuti_selesai'), '30/01/2020')
+WebUI.setText(findTestObject('05_Dashboard_HRD/Monitoring_Kontrak_dan_Laporan/input_Tanggal Akhir Periode_cuti_selesai'), '30/01/2020')
 
 WebUI.delay(2)
 
-WebUI.click(findTestObject('Page_SIMK RS Fatima Parepare/button_Unduh Rekap Cuti (.pdf)'))
+WebUI.click(findTestObject('05_Dashboard_HRD/Monitoring_Kontrak_dan_Laporan/button_Unduh Rekap Cuti (.pdf)'))
 
 WebUI.delay(5)
 

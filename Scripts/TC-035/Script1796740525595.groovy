@@ -22,27 +22,27 @@ WebUI.openBrowser(null)
 
 WebUI.navigateToUrl('https://simk-rsfatima.web.id')
 
-WebUI.setText(findTestObject('Page_SIM Kepegawaian - SIMK RS Fatima Parepare/input_Masukkan Username Anda'), '00862')
+WebUI.setText(findTestObject('01_Login/Rekam_Baru/input_Masukkan Username Anda'), '00862')
 
-WebUI.setEncryptedText(findTestObject('Page_SIM Kepegawaian - SIMK RS Fatima Parepare/input_Masukkan Password Anda'), 'K+qfZudbNuU=')
+WebUI.setEncryptedText(findTestObject('01_Login/Rekam_Baru/input_Masukkan Password Anda'), 'K+qfZudbNuU=')
 
-WebUI.click(findTestObject('Page_SIM Kepegawaian - SIMK RS Fatima Parepare/button_Masuk'))
+WebUI.click(findTestObject('01_Login/Rekam_Baru/button_Masuk_2'))
 
-WebUI.click(findTestObject('Page_Dashboard Pegawai - SIMK RS Fatima/a_Perizinan Cuti'))
+WebUI.click(findTestObject('02_Dashboard_Pegawai/Rekam_Baru/a_Perizinan Cuti'))
 
-WebUI.click(findTestObject('Page_Perizinan Cuti - SIMK RS Fatima/span_Ajukan Cuti Baru'))
+WebUI.click(findTestObject('04_Cuti_dan_Persetujuan/Daftar_dan_Detail_Cuti/Rekam_Baru/span_Ajukan Cuti Baru'))
 
-WebUI.setText(findTestObject('Page_Ajukan Cuti Baru - SIMK RS Fatima/input_dd_mm_yy'), '17/01/26')
+WebUI.setText(findTestObject('04_Cuti_dan_Persetujuan/Pengajuan_Cuti/Rekam_Baru/input_dd_mm_yy'), '17/01/26')
 
-WebUI.setText(findTestObject('Page_Ajukan Cuti Baru - SIMK RS Fatima/input_dd_mm_yy_1'), '30/01/26')
+WebUI.setText(findTestObject('04_Cuti_dan_Persetujuan/Pengajuan_Cuti/Rekam_Baru/input_dd_mm_yy_1'), '30/01/26')
 
-WebUI.selectOptionByValue(findTestObject('Page_Ajukan Cuti Baru - SIMK RS Fatima/select_Jenis _ Kategori Cuti _'), '1', 
+WebUI.selectOptionByValue(findTestObject('04_Cuti_dan_Persetujuan/Pengajuan_Cuti/Rekam_Baru/select_Jenis _ Kategori Cuti _'), '1', 
     false)
 
-WebUI.setText(findTestObject('Page_Ajukan Cuti Baru - SIMK RS Fatima/textarea_Tuliskan keterangan detail mengenai per'), 
+WebUI.setText(findTestObject('04_Cuti_dan_Persetujuan/Pengajuan_Cuti/Rekam_Baru/textarea_Tuliskan keterangan detail mengenai per'), 
     'keperluan pribadi')
 
-WebUI.click(findTestObject('Page_Ajukan Cuti Baru - SIMK RS Fatima/span_Lanjutkan Pengajuan'))
+WebUI.click(findTestObject('04_Cuti_dan_Persetujuan/Pengajuan_Cuti/Rekam_Baru/span_Lanjutkan Pengajuan'))
 
 WebUI.delay(3)
 

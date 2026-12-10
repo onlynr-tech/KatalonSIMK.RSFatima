@@ -24,46 +24,46 @@ WebUI.maximizeWindow()
 
 WebUI.navigateToUrl('https://simk-rsfatima.web.id')
 
-WebUI.setText(findTestObject('Page_SIM Kepegawaian/input_Username_login'), '00648')
+WebUI.setText(findTestObject('01_Login/input_Username_login'), '00648')
 
-WebUI.setEncryptedText(findTestObject('Page_SIM Kepegawaian/input_Password_password'), 'HEMFPTdMY1o=')
+WebUI.setEncryptedText(findTestObject('01_Login/input_Password_password'), 'HEMFPTdMY1o=')
 
-WebUI.click(findTestObject('Page_SIM Kepegawaian/button_Masuk'))
+WebUI.click(findTestObject('01_Login/button_Masuk'))
 
 WebUI.delay(3)
 
-WebUI.click(findTestObject('Page_Dashboard Kabag/a_Konfigurasi Perizinan'))
+WebUI.click(findTestObject('06_Dashboard_Kasub_Kabag/Kabag/a_Konfigurasi Perizinan'))
 
 WebUI.delay(2)
 
-WebUI.setText(findTestObject('Page_Konfigurasi Penilaian Kelayakan Cuti/input__tanggal_berlaku'), '01/01/27')
+WebUI.setText(findTestObject('04_Cuti_dan_Persetujuan/Konfigurasi_SAW/input__tanggal_berlaku'), '01/01/27')
 
-WebUI.setText(findTestObject('Page_Konfigurasi Penilaian Kelayakan Cuti/input__batas_layak'), '0,70')
+WebUI.setText(findTestObject('04_Cuti_dan_Persetujuan/Konfigurasi_SAW/input__batas_layak'), '0,70')
 
-WebUI.setText(findTestObject('Page_Konfigurasi Penilaian Kelayakan Cuti/input__batas_dipertimbangkan'), '')
+WebUI.setText(findTestObject('04_Cuti_dan_Persetujuan/Konfigurasi_SAW/input__batas_dipertimbangkan'), '')
 
-WebUI.scrollToElement(findTestObject('Page_Konfigurasi Penilaian Kelayakan Cuti/div_Tingkat Kepentingan Aspek Penilaian    _a90c95'), 
+WebUI.scrollToElement(findTestObject('04_Cuti_dan_Persetujuan/Konfigurasi_SAW/div_Tingkat Kepentingan Aspek Penilaian    _a90c95'), 
     0)
 
 WebUI.delay(2)
 
-WebUI.setText(findTestObject('Page_Konfigurasi Penilaian Kelayakan Cuti/input_Benefit_skala_1'), '5')
+WebUI.setText(findTestObject('04_Cuti_dan_Persetujuan/Konfigurasi_SAW/input_Benefit_skala_1'), '5')
 
-WebUI.setText(findTestObject('Page_Konfigurasi Penilaian Kelayakan Cuti/input_Benefit_skala_2'), '4')
+WebUI.setText(findTestObject('04_Cuti_dan_Persetujuan/Konfigurasi_SAW/input_Benefit_skala_2'), '4')
 
-WebUI.setText(findTestObject('Page_Konfigurasi Penilaian Kelayakan Cuti/input_Cost_skala_3'), '')
+WebUI.setText(findTestObject('04_Cuti_dan_Persetujuan/Konfigurasi_SAW/input_Cost_skala_3'), '')
 
-WebUI.setText(findTestObject('Page_SIMK RS Fatima Parepare/Page_Konfigurasi Penilaian Kelayakan Cuti - SIMK RS Fatima/input_Benefit_skala_4'), 
+WebUI.setText(findTestObject('04_Cuti_dan_Persetujuan/Konfigurasi_SAW/input_Benefit_skala_4'), 
     '3')
 
-WebUI.setText(findTestObject('Page_Konfigurasi Penilaian Kelayakan Cuti/input_Cost_skala_5'), '4')
+WebUI.setText(findTestObject('04_Cuti_dan_Persetujuan/Konfigurasi_SAW/input_Cost_skala_5'), '4')
 
-WebUI.setText(findTestObject('Page_SIMK RS Fatima Parepare/Page_Konfigurasi Penilaian Kelayakan Cuti - SIMK RS Fatima/input_Benefit_skala_6'), 
+WebUI.setText(findTestObject('04_Cuti_dan_Persetujuan/Konfigurasi_SAW/input_Benefit_skala_6'), 
     '5')
 
 WebUI.delay(2)
 
-WebUI.click(findTestObject('Page_Konfigurasi Penilaian Kelayakan Cuti/button_Simpan Perubahan Parameter'))
+WebUI.click(findTestObject('04_Cuti_dan_Persetujuan/Konfigurasi_SAW/button_Simpan Perubahan Parameter'))
 
 WebUI.delay(4)
 

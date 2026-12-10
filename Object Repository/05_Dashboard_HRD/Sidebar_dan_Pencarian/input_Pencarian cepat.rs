@@ -1,0 +1,134 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>input_Pencarian cepat</name>
+   <tag></tag>
+   <elementGuidId>255efd83-e048-4a6c-8d65-305dcaaf83b5</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>XPATH</key>
+         <value>//*[@id = 'global-quick-search-input']</value>
+      </entry>
+      <entry>
+         <key>CSS</key>
+         <value>#global-quick-search-input</value>
+      </entry>
+      <entry>
+         <key>BASIC</key>
+         <value>//*[@type = 'text' and @id = 'global-quick-search-input' and @name = 'search' and @placeholder = 'Pencarian cepat...']</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <smartLocatorCollection>
+      <entry>
+         <key>SMART_LOCATOR</key>
+         <value>internal:attr=[placeholder=&quot;Pencarian cepat...&quot;i]</value>
+      </entry>
+   </smartLocatorCollection>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>true</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tag</name>
+      <type>Main</type>
+      <value>input</value>
+      <webElementGuid>e615cdd3-e8b1-4cd7-a890-77f94fc3b637</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>type</name>
+      <type>Main</type>
+      <value>text</value>
+      <webElementGuid>47e82c6f-ee7d-41d5-8eb3-e5fb617c94f0</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>id</name>
+      <type>Main</type>
+      <value>global-quick-search-input</value>
+      <webElementGuid>17f0952b-1c12-46de-a72e-513c7a9c07e0</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>name</name>
+      <type>Main</type>
+      <value>search</value>
+      <webElementGuid>7f99a024-0645-45ba-9825-a687b0c10228</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>autocomplete</name>
+      <type>Main</type>
+      <value>off</value>
+      <webElementGuid>f2b56144-f655-45d8-b358-4cceac960d9f</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>placeholder</name>
+      <type>Main</type>
+      <value>Pencarian cepat...</value>
+      <webElementGuid>5243c81e-c3ba-4a10-aa2e-03f54e644ea8</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>onfocus</name>
+      <type>Main</type>
+      <value>openQuickSearchDropdown()</value>
+      <webElementGuid>7e41cfd3-4e09-4b11-89f1-34d53ff1b225</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>oninput</name>
+      <type>Main</type>
+      <value>filterQuickSearch(this.value)</value>
+      <webElementGuid>00d67e8c-766c-476f-a091-d753cbc3ddc2</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>class</name>
+      <type>Main</type>
+      <value>w-full pl-9 pr-8 py-1.5 text-xs rounded-xl bg-slate-50/90 border border-slate-200/90 text-slate-800 placeholder-slate-400 focus:bg-white focus:outline-hidden focus:ring-2 focus:ring-[#103B32]/15 focus:border-[#103B32] transition</value>
+      <webElementGuid>249da520-edd3-434a-9e82-1aa6cc668fcf</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>parent</name>
+      <type>Main</type>
+      <value>md5.v1-da1fd83c06a34dcd858fb9d52cdd215e</value>
+      <webElementGuid>29a64762-9fe4-4d1b-a3ba-0964f0f6daf2</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>//*[@id = 'global-quick-search-input']</value>
+      <webElementGuid>94d41546-f432-4af1-8e71-822d6d80f8b7</webElementGuid>
+   </webElementProperties>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:attributes</name>
+      <type>Main</type>
+      <value>//*[@id = 'global-quick-search-input']</value>
+      <webElementGuid>e52b83f3-b77b-4117-8979-d81d15e72d12</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:customAttributes</name>
+      <type>Main</type>
+      <value>//input[@type = 'text' and @id = 'global-quick-search-input' and @name = 'search' and @placeholder = 'Pencarian cepat...']</value>
+      <webElementGuid>211d5345-6f37-4ea9-9f1e-020714273204</webElementGuid>
+   </webElementXpaths>
+</WebElementEntity>

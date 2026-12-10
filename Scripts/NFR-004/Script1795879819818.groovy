@@ -22,11 +22,11 @@ WebUI.openBrowser('')
 
 WebUI.navigateToUrl('https://simk-rsfatima.web.id')
 
-WebUI.setText(findTestObject('Page_SIM Kepegawaian/input_Username_login'), '00735')
+WebUI.setText(findTestObject('01_Login/input_Username_login'), '00735')
 
-WebUI.setEncryptedText(findTestObject('Page_SIM Kepegawaian/input_Password_password'), '/bmGRXnOmDU=')
+WebUI.setEncryptedText(findTestObject('01_Login/input_Password_password'), '/bmGRXnOmDU=')
 
-WebUI.click(findTestObject('Page_SIM Kepegawaian/button_Masuk'))
+WebUI.click(findTestObject('01_Login/button_Masuk'))
 
 WebUI.delay(2)
 
@@ -34,23 +34,23 @@ WebUI.navigateToUrl(' https://simk-rsfatima.web.id/hrd/pegawai')
 
 WebUI.delay(3)
 
-WebUI.click(findTestObject('Page_SIMK RS Fatima Parepare/a_Kembali ke Dashboard Pegawai'))
+WebUI.click(findTestObject('09_Komponen_Umum/a_Kembali ke Dashboard Pegawai'))
 
 WebUI.delay(2)
 
-WebUI.click(findTestObject('Page_Dashboard Pegawai/button_Keluar Sistem'))
+WebUI.click(findTestObject('02_Dashboard_Pegawai/button_Keluar Sistem'))
 
 WebUI.delay(2)
 
-WebUI.setText(findTestObject('Page_SIM Kepegawaian/input_Username_login'), '01149')
+WebUI.setText(findTestObject('01_Login/input_Username_login'), '01149')
 
-WebUI.setEncryptedText(findTestObject('Page_SIM Kepegawaian/input_Password_password'), 'l1j0uRz8Wyg=')
+WebUI.setEncryptedText(findTestObject('01_Login/input_Password_password'), 'l1j0uRz8Wyg=')
 
-WebUI.click(findTestObject('Page_SIM Kepegawaian/button_Masuk'))
+WebUI.click(findTestObject('01_Login/button_Masuk'))
 
 WebUI.delay(3)
 
-WebUI.click(findTestObject('Page_Dashboard HRD/a_Audit Trail'))
+WebUI.click(findTestObject('05_Dashboard_HRD/Menu_dan_Kartu/a_Audit Trail'))
 
 WebUI.delay(2)
 

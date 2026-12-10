@@ -22,41 +22,41 @@ WebUI.openBrowser('')
 
 WebUI.navigateToUrl('http://simk-rsfatima.web.id')
 
-WebUI.setText(findTestObject('LOGIN/Page_SIM Kepegawaian - SIMK RS Fatima Parepare/input_Username_login'), '00002')
+WebUI.setText(findTestObject('01_Login/Rekam_Baru/input_Username_login'), '00002')
 
-WebUI.setEncryptedText(findTestObject('LOGIN/Page_SIM Kepegawaian - SIMK RS Fatima Parepare/input_Password_password'), 'WQMDZD24gXvqsa5xu3kzsmew06ox2KJW')
+WebUI.setEncryptedText(findTestObject('01_Login/Rekam_Baru/input_Password_password'), 'WQMDZD24gXvqsa5xu3kzsmew06ox2KJW')
 
-WebUI.click(findTestObject('LOGIN/Page_SIM Kepegawaian - SIMK RS Fatima Parepare/button_Masuk'))
+WebUI.click(findTestObject('01_Login/Rekam_Baru/button_Masuk'))
 
-WebUI.setText(findTestObject('LOGIN/Page_SIM Kepegawaian - SIMK RS Fatima Parepare/input_Username_login'), '00002')
+WebUI.setText(findTestObject('01_Login/Rekam_Baru/input_Username_login'), '00002')
 
-WebUI.setEncryptedText(findTestObject('LOGIN/Page_SIM Kepegawaian - SIMK RS Fatima Parepare/input_Password_password'), 'WQMDZD24gXvqsa5xu3kzsmew06ox2KJW')
+WebUI.setEncryptedText(findTestObject('01_Login/Rekam_Baru/input_Password_password'), 'WQMDZD24gXvqsa5xu3kzsmew06ox2KJW')
 
-WebUI.click(findTestObject('LOGIN/Page_SIM Kepegawaian - SIMK RS Fatima Parepare/button_Masuk'))
+WebUI.click(findTestObject('01_Login/Rekam_Baru/button_Masuk'))
 
-WebUI.setText(findTestObject('LOGIN/Page_SIM Kepegawaian - SIMK RS Fatima Parepare/input_Username_login'), '00002')
+WebUI.setText(findTestObject('01_Login/Rekam_Baru/input_Username_login'), '00002')
 
-WebUI.setEncryptedText(findTestObject('LOGIN/Page_SIM Kepegawaian - SIMK RS Fatima Parepare/input_Password_password'), 'WQMDZD24gXvqsa5xu3kzsmew06ox2KJW')
+WebUI.setEncryptedText(findTestObject('01_Login/Rekam_Baru/input_Password_password'), 'WQMDZD24gXvqsa5xu3kzsmew06ox2KJW')
 
-WebUI.click(findTestObject('LOGIN/Page_SIM Kepegawaian - SIMK RS Fatima Parepare/button_Masuk'))
+WebUI.click(findTestObject('01_Login/Rekam_Baru/button_Masuk'))
 
-WebUI.setText(findTestObject('LOGIN/Page_SIM Kepegawaian - SIMK RS Fatima Parepare/input_Username_login'), '00002')
+WebUI.setText(findTestObject('01_Login/Rekam_Baru/input_Username_login'), '00002')
 
-WebUI.setEncryptedText(findTestObject('LOGIN/Page_SIM Kepegawaian - SIMK RS Fatima Parepare/input_Password_password'), 'WQMDZD24gXvqsa5xu3kzsmew06ox2KJW')
+WebUI.setEncryptedText(findTestObject('01_Login/Rekam_Baru/input_Password_password'), 'WQMDZD24gXvqsa5xu3kzsmew06ox2KJW')
 
-WebUI.click(findTestObject('LOGIN/Page_SIM Kepegawaian - SIMK RS Fatima Parepare/button_Masuk'))
+WebUI.click(findTestObject('01_Login/Rekam_Baru/button_Masuk'))
 
-WebUI.setText(findTestObject('LOGIN/Page_SIM Kepegawaian - SIMK RS Fatima Parepare/input_Username_login'), '00002')
+WebUI.setText(findTestObject('01_Login/Rekam_Baru/input_Username_login'), '00002')
 
-WebUI.setEncryptedText(findTestObject('LOGIN/Page_SIM Kepegawaian - SIMK RS Fatima Parepare/input_Password_password'), 'WQMDZD24gXvqsa5xu3kzsmew06ox2KJW')
+WebUI.setEncryptedText(findTestObject('01_Login/Rekam_Baru/input_Password_password'), 'WQMDZD24gXvqsa5xu3kzsmew06ox2KJW')
 
-WebUI.click(findTestObject('LOGIN/Page_SIM Kepegawaian - SIMK RS Fatima Parepare/button_Masuk'))
+WebUI.click(findTestObject('01_Login/Rekam_Baru/button_Masuk'))
 
-WebUI.setText(findTestObject('LOGIN/Page_SIM Kepegawaian - SIMK RS Fatima Parepare/input_Username_login'), '00002')
+WebUI.setText(findTestObject('01_Login/Rekam_Baru/input_Username_login'), '00002')
 
-WebUI.setEncryptedText(findTestObject('LOGIN/Page_SIM Kepegawaian - SIMK RS Fatima Parepare/input_Password_password'), 'KHpwYanhsTo=')
+WebUI.setEncryptedText(findTestObject('01_Login/Rekam_Baru/input_Password_password'), 'KHpwYanhsTo=')
 
-WebUI.click(findTestObject('LOGIN/Page_SIM Kepegawaian - SIMK RS Fatima Parepare/button_Masuk'))
+WebUI.click(findTestObject('01_Login/Rekam_Baru/button_Masuk'))
 
 WebUI.closeBrowser()
 

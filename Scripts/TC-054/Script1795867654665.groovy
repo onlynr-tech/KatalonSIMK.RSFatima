@@ -22,21 +22,21 @@ WebUI.openBrowser('')
 
 WebUI.navigateToUrl('https://simk-rsfatima.web.id')
 
-WebUI.setText(findTestObject('Page_SIM Kepegawaian/input_Username_login'), '00911')
+WebUI.setText(findTestObject('01_Login/input_Username_login'), '00911')
 
-WebUI.setEncryptedText(findTestObject('Page_SIM Kepegawaian/input_Password_password'), 'p5aa0xNoNLk=')
+WebUI.setEncryptedText(findTestObject('01_Login/input_Password_password'), 'p5aa0xNoNLk=')
 
-WebUI.click(findTestObject('Page_SIM Kepegawaian/button_Masuk'))
+WebUI.click(findTestObject('01_Login/button_Masuk'))
 
 WebUI.delay(3)
 
-WebUI.click(findTestObject('Page_Dashboard Pegawai/a_Perizinan Cuti                           _0632fe'))
+WebUI.click(findTestObject('02_Dashboard_Pegawai/a_Perizinan Cuti                           _0632fe'))
 
 WebUI.delay(0)
 
-WebUI.scrollToElement(findTestObject('Page_Persetujuan Cuti - SIMK RS Fatima/a_Detail_PendingKasub'), 0)
+WebUI.scrollToElement(findTestObject('04_Cuti_dan_Persetujuan/Persetujuan_dan_Peninjauan/a_Detail_PendingKasub'), 0)
 
-WebUI.click(findTestObject('Page_Persetujuan Cuti - SIMK RS Fatima/a_Detail_PendingKasub'))
+WebUI.click(findTestObject('04_Cuti_dan_Persetujuan/Persetujuan_dan_Peninjauan/a_Detail_PendingKasub'))
 
 WebUI.delay(3)
 

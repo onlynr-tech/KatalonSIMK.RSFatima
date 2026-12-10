@@ -24,31 +24,31 @@ WebUI.maximizeWindow()
 
 WebUI.navigateToUrl('https://simk-rsfatima.web.id')
 
-WebUI.setText(findTestObject('Page_SIM Kepegawaian/input_Username_login'), '00905')
+WebUI.setText(findTestObject('01_Login/input_Username_login'), '00905')
 
-WebUI.setEncryptedText(findTestObject('Page_SIM Kepegawaian/input_Password_password'), '+C5EL/yJ/JU=')
+WebUI.setEncryptedText(findTestObject('01_Login/input_Password_password'), '+C5EL/yJ/JU=')
 
-WebUI.click(findTestObject('Page_SIM Kepegawaian/button_Masuk'))
+WebUI.click(findTestObject('01_Login/button_Masuk'))
 
 WebUI.delay(3)
 
-WebUI.click(findTestObject('Page_Dashboard Kabag/a_Persetujuan Cuti'))
+WebUI.click(findTestObject('06_Dashboard_Kasub_Kabag/Kabag/a_Persetujuan Cuti'))
 
 WebUI.delay(2)
 
-WebUI.click(findTestObject('Page_Persetujuan Cuti - SIMK RS Fatima/a_Tinjau_WaFeriFeronika'))
+WebUI.click(findTestObject('04_Cuti_dan_Persetujuan/Persetujuan_dan_Peninjauan/a_Tinjau_WaFeriFeronika'))
 
 WebUI.delay(2)
 
-WebUI.click(findTestObject('Page_Lembar Peninjauan Cuti - SIMK RS Fatima/button_Tolak'))
+WebUI.click(findTestObject('04_Cuti_dan_Persetujuan/Persetujuan_dan_Peninjauan/button_Tolak'))
 
 WebUI.delay(2)
 
-WebUI.setText(findTestObject('Page_Lembar Peninjauan Cuti - SIMK RS Fatima/textarea__alasan_penolakan'), '')
+WebUI.setText(findTestObject('04_Cuti_dan_Persetujuan/Persetujuan_dan_Peninjauan/textarea__alasan_penolakan'), '')
 
 WebUI.delay(2)
 
-WebUI.click(findTestObject('Page_Lembar Peninjauan Cuti - SIMK RS Fatima/button_Tolak Permohonan Cuti'))
+WebUI.click(findTestObject('04_Cuti_dan_Persetujuan/Persetujuan_dan_Peninjauan/button_Tolak Permohonan Cuti'))
 
 WebUI.delay(3)
 

@@ -25,15 +25,15 @@ WebUI.maximizeWindow()
 
 WebUI.navigateToUrl('https://simk-rsfatima.web.id')
 
-WebUI.setText(findTestObject('LOGIN/Page_SIM Kepegawaian - SIMK RS Fatima Parepare/input_Username_login'), '01149')
+WebUI.setText(findTestObject('01_Login/Rekam_Baru/input_Username_login'), '01149')
 
-WebUI.setEncryptedText(findTestObject('LOGIN/Page_SIM Kepegawaian - SIMK RS Fatima Parepare/input_Password_password'), 'l1j0uRz8Wyg=')
+WebUI.setEncryptedText(findTestObject('01_Login/Rekam_Baru/input_Password_password'), 'l1j0uRz8Wyg=')
 
-WebUI.click(findTestObject('LOGIN/Page_SIM Kepegawaian - SIMK RS Fatima Parepare/button_Masuk'))
+WebUI.click(findTestObject('01_Login/Rekam_Baru/button_Masuk'))
 
-WebUI.waitForElementClickable(findTestObject('HAK AKSES/Page_Dashboard HRD - SIMK RS Fatima/a_Master Data Pegawai'), 15)
+WebUI.waitForElementClickable(findTestObject('05_Dashboard_HRD/Menu_dan_Kartu/a_Master Data Pegawai'), 15)
 
-WebUI.click(findTestObject('HAK AKSES/Page_Dashboard HRD - SIMK RS Fatima/a_Master Data Pegawai'))
+WebUI.click(findTestObject('05_Dashboard_HRD/Menu_dan_Kartu/a_Master Data Pegawai'))
 
 WebUI.waitForElementVisible(findTestObject('DATA PEGAWAI/Page_Manajemen Data Pegawai - SIMK RS Fatima/input_Tambah Pegawai_pegawaiSearch'), 
     15)
@@ -61,7 +61,7 @@ WebUI.waitForElementVisible(kasub, 10)
 WebUI.executeJavaScript('\n    var radio = document.querySelector("#modal-ubah-role input[type=\'radio\']");\n    radio.value = \'SuperAdmin\';\n    radio.checked = true;\n    radio.dispatchEvent(new Event(\'change\', { bubbles: true }));\n', 
     null)
 
-WebUI.click(findTestObject('DATA PEGAWAI/Page_SIMK RS Fatima Parepare/button_Simpan Peran Akses'))
+WebUI.click(findTestObject('07_Manajemen_Data_Pegawai/button_Simpan Peran Akses'))
 
 WebUI.delay(2)
 

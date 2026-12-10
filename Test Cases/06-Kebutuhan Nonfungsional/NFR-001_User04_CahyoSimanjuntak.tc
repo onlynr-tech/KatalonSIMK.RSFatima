@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>NFR-001_User04_CahyoSimanjuntak</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>a114872d-b4c5-4175-9356-3ec0007553dc</testCaseGuid>
+</TestCaseEntity>

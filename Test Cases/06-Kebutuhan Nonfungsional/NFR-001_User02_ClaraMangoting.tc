@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>NFR-001_User02_ClaraMangoting</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>e99410ca-ba59-4a15-9e4f-292f96b8fafa</testCaseGuid>
+</TestCaseEntity>

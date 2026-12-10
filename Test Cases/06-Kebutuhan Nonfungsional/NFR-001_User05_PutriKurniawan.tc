@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>NFR-001_User05_PutriKurniawan</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>05218b62-9e1f-489c-9766-abd764163c32</testCaseGuid>
+</TestCaseEntity>

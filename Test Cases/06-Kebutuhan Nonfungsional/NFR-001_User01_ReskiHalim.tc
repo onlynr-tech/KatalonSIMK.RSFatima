@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>NFR-001_User01_ReskiHalim</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>5b28a224-0512-49fb-80c3-15d9a59165c4</testCaseGuid>
+</TestCaseEntity>

@@ -22,17 +22,17 @@ WebUI.openBrowser(null)
 
 WebUI.navigateToUrl('https://simk-rsfatima.web.id')
 
-WebUI.setText(findTestObject('Page_SIM Kepegawaian - SIMK RS Fatima Parepare/input_Masukkan Username Anda'), '01149')
+WebUI.setText(findTestObject('01_Login/Rekam_Baru/input_Masukkan Username Anda'), '01149')
 
-WebUI.setEncryptedText(findTestObject('Page_SIM Kepegawaian - SIMK RS Fatima Parepare/input_Masukkan Password Anda'), 'l1j0uRz8Wyg=')
+WebUI.setEncryptedText(findTestObject('01_Login/Rekam_Baru/input_Masukkan Password Anda'), 'l1j0uRz8Wyg=')
 
-WebUI.click(findTestObject('Page_SIM Kepegawaian - SIMK RS Fatima Parepare/button_Masuk'))
+WebUI.click(findTestObject('01_Login/Rekam_Baru/button_Masuk_2'))
 
-WebUI.click(findTestObject('Page_Dashboard HRD - SIMK RS Fatima/a_Master Data Pegawai'))
+WebUI.click(findTestObject('05_Dashboard_HRD/Sidebar_dan_Pencarian/a_Master Data Pegawai'))
 
-WebUI.setText(findTestObject('Page_Manajemen Data Pegawai - SIMK RS Fatima/input_Pencarian cepat'), 'johanna')
+WebUI.setText(findTestObject('07_Manajemen_Data_Pegawai/input_Pencarian cepat'), 'johanna')
 
-WebUI.click(findTestObject('Page_Manajemen Data Pegawai - SIMK RS Fatima/span_Cari'))
+WebUI.click(findTestObject('07_Manajemen_Data_Pegawai/span_Cari'))
 
 WebUI.closeBrowser()
 

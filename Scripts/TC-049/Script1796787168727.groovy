@@ -22,27 +22,27 @@ WebUI.openBrowser('')
 
 WebUI.navigateToUrl('http://simk-rsfatima.web.id')
 
-WebUI.setText(findTestObject('LOGIN/Page_SIM Kepegawaian - SIMK RS Fatima Parepare/input_Username_login'), '00735')
+WebUI.setText(findTestObject('01_Login/Rekam_Baru/input_Username_login'), '00735')
 
-WebUI.setEncryptedText(findTestObject('LOGIN/Page_SIM Kepegawaian - SIMK RS Fatima Parepare/input_Password_password'), '/bmGRXnOmDU=')
+WebUI.setEncryptedText(findTestObject('01_Login/Rekam_Baru/input_Password_password'), '/bmGRXnOmDU=')
 
-WebUI.click(findTestObject('LOGIN/Page_SIM Kepegawaian - SIMK RS Fatima Parepare/button_Masuk'))
-
-WebUI.delay(3)
-
-WebUI.click(findTestObject('HAK AKSES/Page_Dashboard Pegawai - SIMK RS Fatima/a_Data Saya'))
+WebUI.click(findTestObject('01_Login/Rekam_Baru/button_Masuk'))
 
 WebUI.delay(3)
 
-WebUI.click(findTestObject('HAK AKSES/Page_Dashboard Pegawai - SIMK RS Fatima/a_Kontrak Saya'))
+WebUI.click(findTestObject('02_Dashboard_Pegawai/a_Data Saya'))
 
 WebUI.delay(3)
 
-WebUI.click(findTestObject('HAK AKSES/Page_Dashboard Pegawai - SIMK RS Fatima/a_Perizinan Cuti'))
+WebUI.click(findTestObject('02_Dashboard_Pegawai/a_Kontrak Saya'))
 
 WebUI.delay(3)
 
-WebUI.click(findTestObject('HAK AKSES/Page_Perizinan Cuti - SIMK RS Fatima/a_Detail'))
+WebUI.click(findTestObject('02_Dashboard_Pegawai/Rekam_Baru/a_Perizinan Cuti'))
+
+WebUI.delay(3)
+
+WebUI.click(findTestObject('04_Cuti_dan_Persetujuan/Daftar_dan_Detail_Cuti/a_Detail'))
 
 WebUI.delay(5)
 

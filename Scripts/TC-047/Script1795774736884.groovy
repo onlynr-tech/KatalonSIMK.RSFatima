@@ -24,15 +24,15 @@ WebUI.maximizeWindow()
 
 WebUI.navigateToUrl('https://simk-rsfatima.web.id')
 
-WebUI.setText(findTestObject('Page_SIM Kepegawaian/input_Username_login'), '00905')
+WebUI.setText(findTestObject('01_Login/input_Username_login'), '00905')
 
-WebUI.setEncryptedText(findTestObject('Page_SIM Kepegawaian/input_Password_password'), '+C5EL/yJ/JU=')
+WebUI.setEncryptedText(findTestObject('01_Login/input_Password_password'), '+C5EL/yJ/JU=')
 
-WebUI.click(findTestObject('Page_SIM Kepegawaian/button_Masuk'))
+WebUI.click(findTestObject('01_Login/button_Masuk'))
 
 WebUI.delay(3)
 
-WebUI.click(findTestObject('Page_Dashboard Kasub/a_1'))
+WebUI.click(findTestObject('06_Dashboard_Kasub_Kabag/Kasub/a_1'))
 
 WebUI.delay(3)
 
@@ -45,14 +45,14 @@ for (int hal = 1; hal <= 10; hal++) {
         break
     }
     
-    boolean adaNext = WebUI.verifyElementPresent(findTestObject('Page_Dashboard Kasub/a_Berikutnya_inline-flex items-center justi_1b5a97'), 
+    boolean adaNext = WebUI.verifyElementPresent(findTestObject('06_Dashboard_Kasub_Kabag/Kasub/a_Berikutnya_inline-flex items-center justi_1b5a97'), 
         2, FailureHandling.OPTIONAL)
 
     if (!(adaNext)) {
         break
     }
     
-    WebUI.click(findTestObject('Page_Dashboard Kasub/a_Berikutnya_inline-flex items-center justi_1b5a97'))
+    WebUI.click(findTestObject('06_Dashboard_Kasub_Kabag/Kasub/a_Berikutnya_inline-flex items-center justi_1b5a97'))
 
     WebUI.delay(2)
 }
