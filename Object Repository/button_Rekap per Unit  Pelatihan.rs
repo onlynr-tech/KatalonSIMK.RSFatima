@@ -1,0 +1,154 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>button_Rekap per Unit  Pelatihan</name>
+   <tag></tag>
+   <elementGuidId>d782d98c-db92-43aa-ab29-ddcd4042d5ea</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>XPATH</key>
+         <value>//button[@id='tabBtnRekap']</value>
+      </entry>
+      <entry>
+         <key>CSS</key>
+         <value>#tabBtnRekap</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>true</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tag</name>
+      <type>Main</type>
+      <value>button</value>
+      <webElementGuid>ba44eef3-86cd-4e7a-8cac-7620105778a2</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>type</name>
+      <type>Main</type>
+      <value>button</value>
+      <webElementGuid>77cfd519-ad54-459b-a01f-308ab9ea28a7</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>id</name>
+      <type>Main</type>
+      <value>tabBtnRekap</value>
+      <webElementGuid>18748982-4f1b-4adb-b18e-5e8304b123b8</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>data-tab-target</name>
+      <type>Main</type>
+      <value>rekap</value>
+      <webElementGuid>e85619b2-edb2-462c-a907-0c3f091972fb</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>class</name>
+      <type>Main</type>
+      <value>pb-3 -mb-px text-sm border-b-2 transition whitespace-nowrap cursor-pointer border-transparent text-slate-500 hover:text-slate-800 hover:border-slate-300 font-medium</value>
+      <webElementGuid>cd9e8c0c-9a38-4aec-b6b3-6481d6b074e4</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>text</name>
+      <type>Main</type>
+      <value>
+                Rekap per Unit &amp; Pelatihan
+            </value>
+      <webElementGuid>c16fe657-4a17-433d-a1ff-4bbdbf9d9517</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>id(&quot;tabBtnRekap&quot;)</value>
+      <webElementGuid>6147c3d4-c073-4062-8850-c1386a44759e</webElementGuid>
+   </webElementProperties>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:attributes</name>
+      <type>Main</type>
+      <value>//button[@id='tabBtnRekap']</value>
+      <webElementGuid>9b27ce1d-ce8e-4878-b3f8-5d7f719a8876</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:idRelative</name>
+      <type>Main</type>
+      <value>//div[@id='content-wrapper']/main/div/div[4]/div/button[2]</value>
+      <webElementGuid>68fbd4c2-4243-4449-a96d-c3e602d84529</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='Pemantauan Pegawai'])[1]/following::button[1]</value>
+      <webElementGuid>f6b63fd9-f559-456e-8660-c87c4e37cc1f</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='Status Target'])[1]/following::button[3]</value>
+      <webElementGuid>b9aae3f6-62f4-46c3-8781-5706a4a52873</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='Pegawai'])[2]/preceding::button[1]</value>
+      <webElementGuid>55cfb51a-042b-4bc7-835b-9ea55a21c3a1</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='Unit Kerja &amp; Jabatan'])[1]/preceding::button[1]</value>
+      <webElementGuid>90cb28b3-aa3e-4c94-8384-bb0b01780e17</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>//*/text()[normalize-space(.)='Rekap per Unit &amp; Pelatihan']/parent::*</value>
+      <webElementGuid>e047aa71-6dba-4569-8a78-caf99f54bd47</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:position</name>
+      <type>Main</type>
+      <value>//button[2]</value>
+      <webElementGuid>ba7a9c65-6489-4f17-8a68-5095f74dbf28</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:customAttributes</name>
+      <type>Main</type>
+      <value>//button[@type = 'button' and @id = 'tabBtnRekap' and (text() = '
+                Rekap per Unit &amp; Pelatihan
+            ' or . = '
+                Rekap per Unit &amp; Pelatihan
+            ')]</value>
+      <webElementGuid>e1fc6d4b-0d42-4223-bc23-78c183f88fba</webElementGuid>
+   </webElementXpaths>
+</WebElementEntity>
