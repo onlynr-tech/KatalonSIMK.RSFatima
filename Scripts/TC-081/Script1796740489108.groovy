@@ -26,13 +26,23 @@ WebUI.setText(findTestObject('01_Login/Rekam_Baru/input_Masukkan Username Anda')
 
 WebUI.setEncryptedText(findTestObject('01_Login/Rekam_Baru/input_Masukkan Password Anda'), 'l1j0uRz8Wyg=')
 
+WebUI.delay(2)
+
 WebUI.click(findTestObject('01_Login/Rekam_Baru/button_Masuk_2'))
+
+WebUI.delay(2)
 
 WebUI.click(findTestObject('05_Dashboard_HRD/Sidebar_dan_Pencarian/a_Master Data Pegawai'))
 
-WebUI.setText(findTestObject('07_Manajemen_Data_Pegawai/input_Pencarian cepat'), 'johanna')
+WebUI.delay(2)
 
-WebUI.click(findTestObject('07_Manajemen_Data_Pegawai/span_Cari'))
+WebUI.setText(findTestObject('05_Dashboard_HRD/Monitoring_Kontrak/New Kontrak/input_Tambah Pegawai_pegawaiSearch'), 'Johanna')
+
+WebUI.delay(2)
+
+WebUI.click(findTestObject('05_Dashboard_HRD/Monitoring_Kontrak/svg_Aktif_w-4 h-4'))
+
+WebUI.delay(10)
 
 WebUI.closeBrowser()
 

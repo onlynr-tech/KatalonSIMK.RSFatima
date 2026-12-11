@@ -71,11 +71,11 @@ WebUI.selectOptionByLabel(findTestObject('05_Dashboard_HRD/Monitoring_Kontrak/Ne
 
 WebUI.delay(2)
 
-WebUI.setText(findTestObject('05_Dashboard_HRD/Monitoring_Kontrak/New Kontrak/input__tanggal_mulai'), '28-11-26')
+WebUI.setText(findTestObject('05_Dashboard_HRD/Monitoring_Kontrak/New Kontrak/input__tanggal_mulai'), '28/11/2026')
 
 WebUI.delay(2)
 
-WebUI.setText(findTestObject('05_Dashboard_HRD/Monitoring_Kontrak/New Kontrak/input__tanggal_berakhir'), '28-12-27')
+WebUI.setText(findTestObject('05_Dashboard_HRD/Monitoring_Kontrak/New Kontrak/input__tanggal_berakhir'), '28/12/2027')
 
 WebUI.delay(2)
 
@@ -83,17 +83,23 @@ WebUI.click(findTestObject('09_Komponen_Umum/button_Simpan Perubahan'))
 
 WebUI.delay(2)
 
-WebUI.click(findTestObject('07_Manajemen_Data_Pegawai/span_Aktifkan Kembali Akun'))
+WebUI.click(findTestObject('05_Dashboard_HRD/Menu_dan_Kartu/a_Master Data Pegawai'))
 
 WebUI.delay(2)
 
-WebUI.click(findTestObject('09_Komponen_Umum/a_Kembali'))
+WebUI.setText(findTestObject('05_Dashboard_HRD/Monitoring_Kontrak/New Kontrak/input_Tambah Pegawai_pegawaiSearch'), 'Selpi Tabita')
 
 WebUI.delay(2)
 
-WebUI.click(findTestObject('07_Manajemen_Data_Pegawai/button_Keluar Sistem'))
+WebUI.click(findTestObject('05_Dashboard_HRD/Monitoring_Kontrak/svg_Aktif_w-4 h-4'))
 
 WebUI.delay(2)
+
+WebUI.click(findTestObject('05_Dashboard_HRD/Monitoring_Kontrak/New Kontrak/button_Aktifkan Kembali Akun'))
+
+WebUI.delay(2)
+
+WebUI.click(findTestObject('01_Login/Rekam_Baru/button_Keluar Sistem'))
 
 WebUI.setText(findTestObject('01_Login/Rekam_Baru/input_Masukkan Username Anda'), '00005')
 

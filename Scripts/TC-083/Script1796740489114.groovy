@@ -26,11 +26,21 @@ WebUI.setText(findTestObject('01_Login/Rekam_Baru/input_Masukkan Username Anda')
 
 WebUI.setEncryptedText(findTestObject('01_Login/Rekam_Baru/input_Masukkan Password Anda'), 'l1j0uRz8Wyg=')
 
+WebUI.delay(2)
+
 WebUI.click(findTestObject('01_Login/Rekam_Baru/button_Masuk_2'))
+
+WebUI.delay(2)
 
 WebUI.setText(findTestObject('05_Dashboard_HRD/Sidebar_dan_Pencarian/input_Pencarian cepat'), 'Sherly, Amk')
 
+WebUI.delay(2)
+
 WebUI.click(findTestObject('05_Dashboard_HRD/Sidebar_dan_Pencarian/span_Cari'))
+
+WebUI.delay(2)
+
+WebUI.click(findTestObject('05_Dashboard_HRD/Monitoring_Kontrak/svg_Aktif_w-4 h-4'))
 
 WebUI.delay(5)
 

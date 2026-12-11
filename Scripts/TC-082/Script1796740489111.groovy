@@ -26,17 +26,31 @@ WebUI.setText(findTestObject('01_Login/Rekam_Baru/input_Masukkan Username Anda')
 
 WebUI.setEncryptedText(findTestObject('01_Login/Rekam_Baru/input_Masukkan Password Anda'), 'l1j0uRz8Wyg=')
 
+WebUI.delay(2)
+
 WebUI.click(findTestObject('01_Login/Rekam_Baru/button_Masuk_2'))
+
+WebUI.delay(2)
 
 WebUI.click(findTestObject('05_Dashboard_HRD/Sidebar_dan_Pencarian/a_Master Data Pegawai'))
 
+WebUI.delay(2)
+
 WebUI.click(findTestObject('07_Manajemen_Data_Pegawai/div_Johanna Epa, SE.Ak'))
+
+WebUI.delay(2)
 
 WebUI.click(findTestObject('07_Manajemen_Data_Pegawai/a_Edit Pegawai'))
 
-WebUI.setText(findTestObject('05_Dashboard_HRD/Monitoring_Kontrak_dan_Laporan/input_Tanggal Berakhir Masa Kontrak _'), '02/12/2027')
+WebUI.delay(2)
+
+WebUI.setText(findTestObject('05_Dashboard_HRD/Monitoring_Kontrak/New Kontrak/input__tanggal_berakhir_kontrak'), '02/12/2027')
+
+WebUI.delay(2)
 
 WebUI.click(findTestObject('09_Komponen_Umum/button_Simpan Perubahan'))
+
+WebUI.delay(2)
 
 WebUI.closeBrowser()
 
