@@ -45,11 +45,11 @@ WebUI.selectOptionByLabel(findTestObject('04_Cuti_dan_Persetujuan/Pengajuan_Cuti
 
 WebUI.delay(2)
 
-WebUI.setText(findTestObject('04_Cuti_dan_Persetujuan/Pengajuan_Cuti/Rekam_Baru/input_dd_mm_yy'), '14/01/27')
+WebUI.setText(findTestObject('04_Cuti_dan_Persetujuan/Pengajuan_Cuti/input__tanggal_mulai_display'), '14/01/27')
 
 WebUI.delay(2)
 
-WebUI.setText(findTestObject('04_Cuti_dan_Persetujuan/Pengajuan_Cuti/Rekam_Baru/input_dd_mm_yy_1'), '21/01/27')
+WebUI.setText(findTestObject('04_Cuti_dan_Persetujuan/Pengajuan_Cuti/input__tanggal_selesai_display'), '21/01/27')
 
 WebUI.delay(2)
 
@@ -71,10 +71,6 @@ WebUI.click(findTestObject('04_Cuti_dan_Persetujuan/Pengajuan_Cuti/Rekam_Baru/sp
 
 WebUI.delay(2)
 
-WebUI.click(findTestObject('04_Cuti_dan_Persetujuan/Daftar_dan_Detail_Cuti/Rekam_Baru/button_Ya, Lanjutkan'))
-
-WebUI.delay(2)
-
 WebUI.click(findTestObject('04_Cuti_dan_Persetujuan/Pengajuan_Cuti/Rekam_Baru/span_Gunakan Tanda Tangan Tersimpan'))
 
 WebUI.delay(2)
@@ -83,7 +79,13 @@ WebUI.click(findTestObject('04_Cuti_dan_Persetujuan/Pengajuan_Cuti/Rekam_Baru/sp
 
 WebUI.delay(2)
 
+WebUI.click(findTestObject('04_Cuti_dan_Persetujuan/Pengajuan_Cuti/button_Ya, Lanjutkan'))
+
+WebUI.delay(2)
+
 WebUI.click(findTestObject('04_Cuti_dan_Persetujuan/Pengajuan_Cuti/Rekam_Baru/button_Keluar Sistem'))
+
+WebUI.delay(2)
 
 WebUI.setText(findTestObject('01_Login/Rekam_Baru/input_Masukkan Username Anda'), '00756')
 
@@ -103,7 +105,13 @@ WebUI.click(findTestObject('04_Cuti_dan_Persetujuan/Daftar_dan_Detail_Cuti/Rekam
 
 WebUI.delay(2)
 
-WebUI.click(findTestObject(null))
+WebUI.click(findTestObject('04_Cuti_dan_Persetujuan/Persetujuan_dan_Peninjauan/a_TinjauWandaErna'))
+
+WebUI.delay(2)
+
+WebUI.verifyTextPresent('Belum Terverifikasi', false)
+
+WebUI.delay(2)
 
 WebUI.closeBrowser()
 

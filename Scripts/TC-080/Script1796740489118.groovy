@@ -71,11 +71,11 @@ WebUI.selectOptionByLabel(findTestObject('05_Dashboard_HRD/Monitoring_Kontrak/Ne
 
 WebUI.delay(2)
 
-WebUI.setText(findTestObject('05_Dashboard_HRD/Monitoring_Kontrak/New Kontrak/input__tanggal_mulai'), '28-11-26')
+WebUI.setText(findTestObject('05_Dashboard_HRD/Monitoring_Kontrak/New Kontrak/input__tanggal_mulai'), '28/11/2026')
 
 WebUI.delay(2)
 
-WebUI.setText(findTestObject('05_Dashboard_HRD/Monitoring_Kontrak/New Kontrak/input__tanggal_berakhir'), '28-12-27')
+WebUI.setText(findTestObject('05_Dashboard_HRD/Monitoring_Kontrak/New Kontrak/input__tanggal_berakhir'), '28/12/2027')
 
 WebUI.delay(2)
 

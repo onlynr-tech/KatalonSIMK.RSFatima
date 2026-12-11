@@ -102,9 +102,7 @@ WebUI.delay(2)
 
 WebUI.click(findTestObject('05_Dashboard_HRD/Monitoring_Kontrak_dan_Laporan/a_Tinjau Persetujuan Cuti'))
 
-WebUI.delay(2)
-
-WebUI.acceptAlert()
+WebUI.delay(5)
 
 WebUI.closeBrowser()
 
