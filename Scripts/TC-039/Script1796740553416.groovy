@@ -26,49 +26,84 @@ WebUI.setText(findTestObject('01_Login/Rekam_Baru/input_Masukkan Username Anda')
 
 WebUI.setEncryptedText(findTestObject('01_Login/Rekam_Baru/input_Masukkan Password Anda'), 'p5aa0xNoNLk=')
 
+WebUI.delay(2)
+
 WebUI.click(findTestObject('01_Login/Rekam_Baru/button_Masuk_2'))
+
+WebUI.delay(2)
 
 WebUI.click(findTestObject('02_Dashboard_Pegawai/Rekam_Baru/a_Perizinan Cuti'))
 
+WebUI.delay(2)
+
 WebUI.click(findTestObject('04_Cuti_dan_Persetujuan/Daftar_dan_Detail_Cuti/Rekam_Baru/span_Ajukan Cuti Baru'))
 
-WebUI.selectOptionByValue(findTestObject('04_Cuti_dan_Persetujuan/Pengajuan_Cuti/Rekam_Baru/select_Jenis _ Kategori Cuti _'), '7', 
-    false)
+WebUI.delay(2)
+
+WebUI.selectOptionByLabel(findTestObject('04_Cuti_dan_Persetujuan/Pengajuan_Cuti/Rekam_Baru/select_Jenis _ Kategori Cuti _'), 
+    'Cuti Alasan Penting', false)
+
+WebUI.delay(2)
 
 WebUI.setText(findTestObject('04_Cuti_dan_Persetujuan/Pengajuan_Cuti/Rekam_Baru/input_dd_mm_yy'), '14/01/27')
 
-WebUI.setText(findTestObject('04_Cuti_dan_Persetujuan/Pengajuan_Cuti/Rekam_Baru/input_dd_mm_yy_1'), '28/01/27')
+WebUI.delay(2)
 
-WebUI.selectOptionByValue(findTestObject('04_Cuti_dan_Persetujuan/Pengajuan_Cuti/Rekam_Baru/select_Kategori Alasan Cuti _'), 'Kondisi darurat atau Kebutuhan mendesak', 
-    false)
+WebUI.setText(findTestObject('04_Cuti_dan_Persetujuan/Pengajuan_Cuti/Rekam_Baru/input_dd_mm_yy_1'), '21/01/27')
+
+WebUI.delay(2)
+
+WebUI.selectOptionByLabel(findTestObject('04_Cuti_dan_Persetujuan/Pengajuan_Cuti/Rekam_Baru/select_Kategori Alasan Cuti _'), 
+    'Kondisi Darurat / Mendesak (Wajib Bukti)', false)
+
+WebUI.delay(2)
 
 WebUI.setText(findTestObject('04_Cuti_dan_Persetujuan/Pengajuan_Cuti/Rekam_Baru/textarea_Tuliskan keterangan detail mengenai per'), 
     'URUSAN PENTING')
 
+WebUI.delay(2)
+
 WebUI.click(findTestObject('04_Cuti_dan_Persetujuan/Pengajuan_Cuti/Rekam_Baru/label_Surat Pernyataan Sementara'))
 
-WebUI.setText(findTestObject('04_Cuti_dan_Persetujuan/Pengajuan_Cuti/Rekam_Baru/input_Unggah Berkas (Format_ PDF, JPG, JPEG, PNG'), 
-    'surat keterangan dokter.pdf')
+WebUI.delay(2)
 
 WebUI.click(findTestObject('04_Cuti_dan_Persetujuan/Pengajuan_Cuti/Rekam_Baru/span_Lanjutkan Pengajuan'))
 
+WebUI.delay(2)
+
+WebUI.click(findTestObject('04_Cuti_dan_Persetujuan/Daftar_dan_Detail_Cuti/Rekam_Baru/button_Ya, Lanjutkan'))
+
+WebUI.delay(2)
+
 WebUI.click(findTestObject('04_Cuti_dan_Persetujuan/Pengajuan_Cuti/Rekam_Baru/span_Gunakan Tanda Tangan Tersimpan'))
+
+WebUI.delay(2)
 
 WebUI.click(findTestObject('04_Cuti_dan_Persetujuan/Pengajuan_Cuti/Rekam_Baru/span_Kirim Pengajuan'))
 
-WebUI.click(findTestObject('04_Cuti_dan_Persetujuan/Pengajuan_Cuti/Rekam_Baru/button_btnYaLanjutkan'))
+WebUI.delay(2)
 
 WebUI.click(findTestObject('04_Cuti_dan_Persetujuan/Pengajuan_Cuti/Rekam_Baru/button_Keluar Sistem'))
 
-WebUI.setText(findTestObject('01_Login/Rekam_Baru/input_Masukkan Username Anda'), '200104252023011011')
+WebUI.setText(findTestObject('01_Login/Rekam_Baru/input_Masukkan Username Anda'), '00756')
 
-WebUI.setText(findTestObject('01_Login/Rekam_Baru/input_Masukkan Password Anda'), '200104252023011011')
+WebUI.setText(findTestObject('01_Login/Rekam_Baru/input_Masukkan Password Anda'), '00756')
+
+WebUI.delay(2)
 
 WebUI.click(findTestObject('01_Login/Rekam_Baru/button_Masuk_2'))
 
+WebUI.delay(2)
+
 WebUI.click(findTestObject('06_Dashboard_Kasub_Kabag/Kasub_Rekam_Baru/span_Perizinan Cuti'))
 
+WebUI.delay(2)
+
 WebUI.click(findTestObject('04_Cuti_dan_Persetujuan/Daftar_dan_Detail_Cuti/Rekam_Baru/a_Persetujuan Cuti'))
+
+WebUI.delay(2)
+
+WebUI.click(findTestObject(null))
 
 WebUI.closeBrowser()
 

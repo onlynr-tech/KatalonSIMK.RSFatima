@@ -26,28 +26,50 @@ WebUI.setText(findTestObject('01_Login/Rekam_Baru/input_Masukkan Username Anda')
 
 WebUI.setEncryptedText(findTestObject('01_Login/Rekam_Baru/input_Masukkan Password Anda'), '0rX0k5NLZQs=')
 
+WebUI.delay(2)
+
 WebUI.click(findTestObject('01_Login/Rekam_Baru/button_Masuk_2'))
+
+WebUI.delay(2)
 
 WebUI.click(findTestObject('02_Dashboard_Pegawai/Rekam_Baru/a_Perizinan Cuti'))
 
+WebUI.delay(2)
+
 WebUI.click(findTestObject('04_Cuti_dan_Persetujuan/Daftar_dan_Detail_Cuti/Rekam_Baru/div_Dashboard'))
+
+WebUI.delay(2)
 
 WebUI.click(findTestObject('04_Cuti_dan_Persetujuan/Daftar_dan_Detail_Cuti/Rekam_Baru/span_Ajukan Cuti Baru'))
 
-WebUI.selectOptionByValue(findTestObject('04_Cuti_dan_Persetujuan/Pengajuan_Cuti/Rekam_Baru/select_Jenis _ Kategori Cuti _'), '7', 
-    false)
+WebUI.delay(2)
+
+WebUI.selectOptionByLabel(findTestObject('04_Cuti_dan_Persetujuan/Pengajuan_Cuti/Rekam_Baru/select_Jenis _ Kategori Cuti _'), 
+    'Cuti Alasan Penting', false)
+
+WebUI.delay(2)
 
 WebUI.setText(findTestObject('04_Cuti_dan_Persetujuan/Pengajuan_Cuti/Rekam_Baru/input_tanggal_mulai_picker'), '12/01/27')
 
+WebUI.delay(2)
+
 WebUI.setText(findTestObject('04_Cuti_dan_Persetujuan/Pengajuan_Cuti/Rekam_Baru/input_tanggal_selesai_picker'), '18/01/27')
 
-WebUI.selectOptionByValue(findTestObject('04_Cuti_dan_Persetujuan/Pengajuan_Cuti/Rekam_Baru/select_Kategori Alasan Cuti _'), 'Urusan penting dengan batas waktu resmi', 
-    false)
+WebUI.delay(2)
+
+WebUI.selectOptionByLabel(findTestObject('04_Cuti_dan_Persetujuan/Pengajuan_Cuti/Rekam_Baru/select_Kategori Alasan Cuti _'), 
+    'Urusan Resmi / Kedinasan (Wajib Bukti)', false)
+
+WebUI.delay(2)
 
 WebUI.setText(findTestObject('04_Cuti_dan_Persetujuan/Pengajuan_Cuti/Rekam_Baru/textarea_Tuliskan keterangan detail mengenai per'), 
     'Tugas dinas')
 
-WebUI.click(findTestObject('04_Cuti_dan_Persetujuan/Pengajuan_Cuti/Rekam_Baru/button_btnLanjutkanPengajuan'))
+WebUI.delay(2)
+
+WebUI.click(findTestObject('04_Cuti_dan_Persetujuan/Pengajuan_Cuti/button_Lanjutkan Pengajuan'))
+
+WebUI.delay(2)
 
 WebUI.closeBrowser()
 

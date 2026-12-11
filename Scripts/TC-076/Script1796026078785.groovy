@@ -26,7 +26,11 @@ WebUI.setText(findTestObject('01_Login/Rekam_Baru/input_Username_login'), '00003
 
 WebUI.setEncryptedText(findTestObject('01_Login/Rekam_Baru/input_Password_password'), '8BKEUdMdLmU=')
 
+WebUI.delay(3)
+
 WebUI.click(findTestObject('01_Login/Rekam_Baru/button_Masuk'))
+
+WebUI.delay(3)
 
 WebUI.click(findTestObject('08_Notifikasi_dan_Audit_Trail/Notifikasi/a_7'))
 
@@ -38,7 +42,11 @@ WebUI.setText(findTestObject('01_Login/Rekam_Baru/input_Username_login'), '01149
 
 WebUI.setEncryptedText(findTestObject('01_Login/Rekam_Baru/input_Password_password'), 'l1j0uRz8Wyg=')
 
+WebUI.delay(3)
+
 WebUI.click(findTestObject('01_Login/Rekam_Baru/button_Masuk'))
+
+WebUI.delay(3)
 
 WebUI.click(findTestObject('08_Notifikasi_dan_Audit_Trail/Notifikasi/a_7'))
 

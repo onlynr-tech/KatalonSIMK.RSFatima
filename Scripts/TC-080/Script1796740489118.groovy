@@ -26,39 +26,86 @@ WebUI.setText(findTestObject('01_Login/Rekam_Baru/input_Masukkan Username Anda')
 
 WebUI.setEncryptedText(findTestObject('01_Login/Rekam_Baru/input_Masukkan Password Anda'), 'A2r7hvYg7dQ=')
 
+WebUI.delay(2)
+
 WebUI.click(findTestObject('01_Login/Rekam_Baru/button_Masuk_2'))
 
-WebUI.delay(6)
+WebUI.delay(2)
 
 WebUI.setText(findTestObject('01_Login/Rekam_Baru/input_Masukkan Username Anda'), '01149')
 
 WebUI.setEncryptedText(findTestObject('01_Login/Rekam_Baru/input_Masukkan Password Anda'), 'l1j0uRz8Wyg=')
 
+WebUI.delay(2)
+
 WebUI.click(findTestObject('01_Login/Rekam_Baru/button_Masuk_2'))
 
-WebUI.setText(findTestObject('05_Dashboard_HRD/Sidebar_dan_Pencarian/input_Pencarian cepat'), 'selpi tabita')
+WebUI.delay(2)
 
-WebUI.click(findTestObject('05_Dashboard_HRD/Sidebar_dan_Pencarian/span_Cari'))
+WebUI.click(findTestObject('05_Dashboard_HRD/Menu_dan_Kartu/a_Monitoring Kontrak                       _5a750f'))
 
-WebUI.setText(findTestObject('05_Dashboard_HRD/Monitoring_Kontrak_dan_Laporan/input_Tanggal Berakhir Masa Kontrak _'), '10/12/2027')
+WebUI.delay(2)
+
+WebUI.setText(findTestObject('05_Dashboard_HRD/Monitoring_Kontrak/New Kontrak/input_Cari Kontrak  Pegawai_search'), 'Selpi Tabita')
+
+WebUI.delay(2)
+
+WebUI.click(findTestObject('07_Manajemen_Data_Pegawai/a_Lihat Detail'))
+
+WebUI.delay(2)
+
+WebUI.click(findTestObject('05_Dashboard_HRD/Monitoring_Kontrak/New Kontrak/a_Ubah Kontrak'))
+
+WebUI.delay(2)
+
+WebUI.click(findTestObject('05_Dashboard_HRD/Monitoring_Kontrak/New Kontrak/label_Rumah Sakit Fatima                   _8721e5'))
+
+WebUI.delay(2)
+
+WebUI.setText(findTestObject('05_Dashboard_HRD/Monitoring_Kontrak/New Kontrak/input__nomor_kontrak'), '0275/PKWT/RSF/2026')
+
+WebUI.delay(2)
+
+WebUI.selectOptionByLabel(findTestObject('05_Dashboard_HRD/Monitoring_Kontrak/New Kontrak/select_Aktif                        Selesai_eb3655'), 
+    'Aktif', false)
+
+WebUI.delay(2)
+
+WebUI.setText(findTestObject('05_Dashboard_HRD/Monitoring_Kontrak/New Kontrak/input__tanggal_mulai'), '28-11-26')
+
+WebUI.delay(2)
+
+WebUI.setText(findTestObject('05_Dashboard_HRD/Monitoring_Kontrak/New Kontrak/input__tanggal_berakhir'), '28-12-27')
+
+WebUI.delay(2)
 
 WebUI.click(findTestObject('09_Komponen_Umum/button_Simpan Perubahan'))
 
-WebUI.setText(findTestObject('09_Komponen_Umum/input_Nomor HP _ WhatsApp Aktif _'), '0898768899')
-
-WebUI.click(findTestObject('09_Komponen_Umum/button_Simpan Perubahan'))
+WebUI.delay(2)
 
 WebUI.click(findTestObject('07_Manajemen_Data_Pegawai/span_Aktifkan Kembali Akun'))
 
+WebUI.delay(2)
+
 WebUI.click(findTestObject('09_Komponen_Umum/a_Kembali'))
+
+WebUI.delay(2)
 
 WebUI.click(findTestObject('07_Manajemen_Data_Pegawai/button_Keluar Sistem'))
 
+WebUI.delay(2)
+
 WebUI.setText(findTestObject('01_Login/Rekam_Baru/input_Masukkan Username Anda'), '00005')
+
+WebUI.delay(2)
 
 WebUI.setEncryptedText(findTestObject('01_Login/Rekam_Baru/input_Masukkan Password Anda'), 'A2r7hvYg7dQ=')
 
+WebUI.delay(2)
+
 WebUI.click(findTestObject('01_Login/Rekam_Baru/button_Masuk_2'))
+
+WebUI.delay(2)
 
 WebUI.closeBrowser()
 

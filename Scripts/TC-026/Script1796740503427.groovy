@@ -28,23 +28,63 @@ WebUI.setEncryptedText(findTestObject('01_Login/Rekam_Baru/input_Masukkan Passwo
 
 WebUI.click(findTestObject('01_Login/Rekam_Baru/button_Masuk_2'))
 
+WebUI.delay(2)
+
 WebUI.click(findTestObject('02_Dashboard_Pegawai/Rekam_Baru/a_Pelatihan'))
+
+WebUI.delay(2)
 
 WebUI.click(findTestObject('03_Pelatihan/Form_Catat_Pelatihan/span_Catat Pelatihan Baru'))
 
+WebUI.delay(2)
+
 WebUI.click(findTestObject('09_Komponen_Umum/label_Catat Mandiri _ Ketik Bebas'))
+
+WebUI.delay(2)
 
 WebUI.setText(findTestObject('09_Komponen_Umum/input_Contoh_ Workshop Penanganan Kasus Kegawatd'), 'Pelatihan uji jam kosong')
 
+WebUI.delay(2)
+
 WebUI.setText(findTestObject('03_Pelatihan/Form_Catat_Pelatihan/input_Jumlah Jam Pelatihan (Jam Pelajaran) _'), '')
 
-WebUI.setText(findTestObject('09_Komponen_Umum/input_Tanggal Mulai Pelaksanaan _'), '11-11-2026')
+WebUI.delay(2)
 
-WebUI.setText(findTestObject('03_Pelatihan/Form_Catat_Pelatihan/input__tanggal_selesai'), '11-11-2026')
+WebUI.setText(findTestObject('09_Komponen_Umum/input_Tanggal Mulai Pelaksanaan _'), '11112026')
+
+WebUI.delay(2)
+
+WebUI.setText(findTestObject('03_Pelatihan/Form_Catat_Pelatihan/input__tanggal_selesai'), '11112026')
+
+WebUI.delay(2)
 
 WebUI.setText(findTestObject('09_Komponen_Umum/input_Contoh_ Kemenkes RI _ IDI _ PPNI _ Diklat'), 'Komite mutu RS fatima')
 
+WebUI.delay(2)
+
 WebUI.click(findTestObject('03_Pelatihan/Form_Catat_Pelatihan/span_Simpan Riwayat Pelatihan'))
+
+WebUI.delay(3)
+
+WebUI.click(findTestObject('01_Login/Rekam_Baru/button_Keluar Sistem'))
+
+WebUI.setText(findTestObject('01_Login/input_Username_login'), '01149')
+
+WebUI.setEncryptedText(findTestObject('01_Login/input_Password_password'), 'l1j0uRz8Wyg=')
+
+WebUI.click(findTestObject('01_Login/button_Masuk'))
+
+WebUI.delay(2)
+
+WebUI.click(findTestObject('05_Dashboard_HRD/Menu_dan_Kartu/a_Monitoring Pelatihan'))
+
+WebUI.delay(2)
+
+WebUI.setText(findTestObject('03_Pelatihan/Monitoring_Pelatihan_HRD/input_Cari Pegawai_search'), 'Sabarina')
+
+WebUI.delay(2)
+
+WebUI.click(findTestObject('03_Pelatihan/Monitoring_Pelatihan_HRD/Rincian_Pegawai/a_RincianSabarina'))
 
 WebUI.delay(3)
 
