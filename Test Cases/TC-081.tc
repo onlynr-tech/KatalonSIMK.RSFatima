@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 <?xml version="1.0" encoding="UTF-8"?>
 <TestCaseEntity>
    <description></description>
@@ -21,3 +22,36 @@
    <recordOption>OTHER</recordOption>
    <testCaseGuid>11d907f0-0143-4fe2-a1c7-6a0bed51128d</testCaseGuid>
 </TestCaseEntity>
+=======
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>TC-081</name>
+   <tag></tag>
+   <integratedEntity>
+      <productName>TESTOPS</productName>
+      <properties>
+         <entry>
+            <key>createdByName</key>
+            <value>Abc Dor</value>
+         </entry>
+         <entry>
+            <key>lastModifiedByName</key>
+            <value>patricia lubis</value>
+         </entry>
+         <entry>
+            <key>createdByUuid</key>
+            <value>bd190afe-8798-4685-87c8-223e119b71c6</value>
+         </entry>
+         <entry>
+            <key>lastModifiedByUuid</key>
+            <value>61e41f66-d164-498c-a6bd-b1046f741a36</value>
+         </entry>
+      </properties>
+      <type>TESTCASE</type>
+   </integratedEntity>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>e068a6e3-0a59-4df3-81df-cfc4e1a0bc37</testCaseGuid>
+</TestCaseEntity>
+>>>>>>> branch 'main' of https://github.com/onlynr-tech/KatalonSIMK.RSFatima.git
