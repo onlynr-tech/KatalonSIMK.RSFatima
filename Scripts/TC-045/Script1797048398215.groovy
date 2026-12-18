@@ -24,9 +24,9 @@ WebUI.maximizeWindow()
 
 WebUI.navigateToUrl('https://simk-rsfatima.web.id')
 
-WebUI.setText(findTestObject('01_Login/input_Username_login'), '00625')
+WebUI.setText(findTestObject('01_Login/input_Username_login'), '00755')
 
-WebUI.setEncryptedText(findTestObject('01_Login/input_Password_password'), 'baBHPiQZG/Q=')
+WebUI.setEncryptedText(findTestObject('01_Login/input_Password_password'), 'QhzUaTNJAmY=')
 
 WebUI.click(findTestObject('01_Login/button_Masuk'))
 
@@ -40,18 +40,19 @@ WebUI.click(findTestObject('04_Cuti_dan_Persetujuan/Daftar_dan_Detail_Cuti/a_Aju
 
 WebUI.delay(3)
 
-WebUI.selectOptionByLabel(findTestObject('04_Cuti_dan_Persetujuan/Pengajuan_Cuti/select_-- Pilih Kategori Cuti --'), 'Cuti Tahunan', false)
+WebUI.selectOptionByLabel(findTestObject('04_Cuti_dan_Persetujuan/Pengajuan_Cuti/select_-- Pilih Kategori Cuti --'), 'Cuti Tahunan', 
+    false)
 
 WebUI.delay(3)
 
-WebUI.setText(findTestObject('04_Cuti_dan_Persetujuan/Pengajuan_Cuti/input__tanggal_mulai_display'), '30/12/26')
+WebUI.setText(findTestObject('04_Cuti_dan_Persetujuan/Pengajuan_Cuti/input__tanggal_mulai_display'), '04/01/27')
 
 WebUI.delay(2)
 
-WebUI.setText(findTestObject('04_Cuti_dan_Persetujuan/Pengajuan_Cuti/input__tanggal_selesai_display'), '04/01/27')
+WebUI.setText(findTestObject('04_Cuti_dan_Persetujuan/Pengajuan_Cuti/input__tanggal_selesai_display'), '16/01/27')
 
-WebUI.selectOptionByLabel(findTestObject('04_Cuti_dan_Persetujuan/Pengajuan_Cuti/select_-- Pilih Kategori Alasan Cuti --    _6da494'), 'Keperluan Pribadi Terencana', 
-    false)
+WebUI.selectOptionByLabel(findTestObject('04_Cuti_dan_Persetujuan/Pengajuan_Cuti/select_-- Pilih Kategori Alasan Cuti --    _6da494'), 
+    'Keperluan Pribadi Terencana', false)
 
 WebUI.delay(1)
 
@@ -62,18 +63,6 @@ WebUI.setText(findTestObject('04_Cuti_dan_Persetujuan/Pengajuan_Cuti/textarea__a
 WebUI.delay(2)
 
 WebUI.click(findTestObject('04_Cuti_dan_Persetujuan/Pengajuan_Cuti/button_Lanjutkan Pengajuan'), FailureHandling.STOP_ON_FAILURE)
-
-WebUI.delay(3)
-
-WebUI.click(findTestObject('04_Cuti_dan_Persetujuan/Pengajuan_Cuti/button_Gunakan Tanda Tangan Tersimpan'), FailureHandling.STOP_ON_FAILURE)
-
-WebUI.delay(2)
-
-WebUI.click(findTestObject('04_Cuti_dan_Persetujuan/Pengajuan_Cuti/button_Kirim Pengajuan'))
-
-WebUI.delay(3)
-
-WebUI.click(findTestObject('04_Cuti_dan_Persetujuan/Pengajuan_Cuti/button_Ya, Lanjutkan'))
 
 WebUI.delay(4)
 

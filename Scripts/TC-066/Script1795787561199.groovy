@@ -20,6 +20,8 @@ import org.openqa.selenium.Keys as Keys
 
 WebUI.openBrowser('')
 
+WebUI.maximizeWindow()
+
 WebUI.navigateToUrl('https://simk-rsfatima.web.id')
 
 WebUI.setText(findTestObject('01_Login/input_Username_login'), '01149')
@@ -32,11 +34,13 @@ WebUI.delay(3)
 
 WebUI.click(findTestObject('05_Dashboard_HRD/Menu_dan_Kartu/a_Laporan'))
 
-WebUI.setText(findTestObject('05_Dashboard_HRD/Monitoring_Kontrak_dan_Laporan/input_Tanggal Awal Periode_kontrak_mulai'), '01/01/2026')
+WebUI.setText(findTestObject('05_Dashboard_HRD/Monitoring_Kontrak_dan_Laporan/input_Tanggal Awal Periode_kontrak_mulai'), 
+    '01/01/2026')
 
 WebUI.delay(1)
 
-WebUI.setText(findTestObject('05_Dashboard_HRD/Monitoring_Kontrak_dan_Laporan/input_Tanggal Akhir Periode_kontrak_selesai'), '31/12/2026')
+WebUI.setText(findTestObject('05_Dashboard_HRD/Monitoring_Kontrak_dan_Laporan/input_Tanggal Akhir Periode_kontrak_selesai'), 
+    '31/12/2026')
 
 WebUI.delay(2)
 
@@ -44,8 +48,8 @@ WebUI.click(findTestObject('05_Dashboard_HRD/Monitoring_Kontrak_dan_Laporan/butt
 
 WebUI.delay(4)
 
-WebUI.selectOptionByLabel(findTestObject('05_Dashboard_HRD/Monitoring_Kontrak_dan_Laporan/select_Tahun 2026 (Target 20 Jam  Thn)'), 'Tahun 2026 (Target: 20 Jam / Thn)', 
-    false)
+WebUI.selectOptionByLabel(findTestObject('05_Dashboard_HRD/Monitoring_Kontrak_dan_Laporan/select_Tahun 2026 (Target 20 Jam  Thn)'), 
+    'Tahun 2026 (Target: 20 Jam / Thn)', false)
 
 WebUI.delay(2)
 
@@ -53,17 +57,19 @@ WebUI.click(findTestObject('05_Dashboard_HRD/Menu_dan_Kartu/button_Unduh Rekap P
 
 WebUI.delay(4)
 
-WebUI.setText(findTestObject('05_Dashboard_HRD/Monitoring_Kontrak_dan_Laporan/input_Tanggal Awal Periode_cuti_mulai'), '01/11/2026', FailureHandling.STOP_ON_FAILURE)
+WebUI.setText(findTestObject('05_Dashboard_HRD/Monitoring_Kontrak_dan_Laporan/input_Tanggal Awal Periode_cuti_mulai'), '01/11/2026', 
+    FailureHandling.STOP_ON_FAILURE)
 
 WebUI.delay(1)
 
-WebUI.setText(findTestObject('05_Dashboard_HRD/Monitoring_Kontrak_dan_Laporan/input_Tanggal Akhir Periode_cuti_selesai'), '31/01/2027')
+WebUI.setText(findTestObject('05_Dashboard_HRD/Monitoring_Kontrak_dan_Laporan/input_Tanggal Akhir Periode_cuti_selesai'), 
+    '31/01/2027')
 
 WebUI.delay(2)
 
 WebUI.click(findTestObject('05_Dashboard_HRD/Monitoring_Kontrak_dan_Laporan/button_Unduh Rekap Cuti (.pdf)'))
 
-WebUI.delay(5)
+WebUI.delay(6)
 
 WebUI.closeBrowser()
 

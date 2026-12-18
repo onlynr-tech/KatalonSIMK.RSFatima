@@ -29,26 +29,22 @@ WebUI.setText(findTestObject('01_Login/Rekam_Baru/input_Username_login'), '01149
 
 WebUI.setEncryptedText(findTestObject('01_Login/Rekam_Baru/input_Password_password'), 'l1j0uRz8Wyg=')
 
+WebUI.delay(2)
+
 WebUI.click(findTestObject('01_Login/Rekam_Baru/button_Masuk'))
-
-WebUI.waitForElementClickable(findTestObject('05_Dashboard_HRD/Menu_dan_Kartu/a_Master Data Pegawai'), 15)
-
-WebUI.click(findTestObject('05_Dashboard_HRD/Menu_dan_Kartu/a_Master Data Pegawai'))
-
-WebUI.waitForElementVisible(findTestObject('DATA PEGAWAI/Page_Manajemen Data Pegawai - SIMK RS Fatima/input_Tambah Pegawai_pegawaiSearch'), 
-    15)
-
-WebUI.setText(findTestObject('DATA PEGAWAI/Page_Manajemen Data Pegawai - SIMK RS Fatima/input_Tambah Pegawai_pegawaiSearch'), 
-    'Sabarina, S.Kep, Ns')
 
 WebUI.delay(2)
 
-WebUI.waitForElementClickable(findTestObject('DATA PEGAWAI/Page_Manajemen Data Pegawai - SIMK RS Fatima/svg_Aktif_w-4 h-4'), 
-    10)
+WebUI.click(findTestObject('05_Dashboard_HRD/Menu_dan_Kartu/a_Master Data Pegawai'))
+
+WebUI.setText(findTestObject('DATA PEGAWAI/Page_Manajemen Data Pegawai - SIMK RS Fatima/input_Tambah Pegawai_pegawaiSearch'), 
+    'Sabarina')
+
+WebUI.delay(2)
 
 WebUI.click(findTestObject('DATA PEGAWAI/Page_Manajemen Data Pegawai - SIMK RS Fatima/svg_Aktif_w-4 h-4'))
 
-WebUI.waitForElementClickable(findTestObject('DATA PEGAWAI/Page_SIMK RS Fatima Parepare/button_Ubah Peran'), 10)
+WebUI.delay(2)
 
 WebUI.click(findTestObject('DATA PEGAWAI/Page_SIMK RS Fatima Parepare/button_Ubah Peran'))
 

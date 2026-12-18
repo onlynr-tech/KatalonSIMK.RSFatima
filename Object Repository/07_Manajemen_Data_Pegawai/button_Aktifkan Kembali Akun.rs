@@ -6,12 +6,12 @@
    <elementGuidId>822cd68c-39bf-4e67-86e6-7324417f6a25</elementGuidId>
    <selectorCollection>
       <entry>
-         <key>XPATH</key>
-         <value>//button[@class and contains(concat(' ', normalize-space(@class), ' '), ' justify-center ') and contains(concat(' ', normalize-space(@class), ' '), ' rounded-xl ') and contains(concat(' ', normalize-space(@class), ' '), ' font-semibold ') and (@type = 'submit')]</value>
+         <key>CSS</key>
+         <value></value>
       </entry>
       <entry>
-         <key>CSS</key>
-         <value>button.justify-center.rounded-xl.font-semibold[type=&quot;submit&quot;]</value>
+         <key>XPATH</key>
+         <value>(//button[@type='submit'])[2]</value>
       </entry>
    </selectorCollection>
    <selectorMethod>XPATH</selectorMethod>
@@ -29,7 +29,7 @@
       <name>tag</name>
       <type>Main</type>
       <value>button</value>
-      <webElementGuid>8f5c9bd3-3e15-4b0f-8a16-bc8882831840</webElementGuid>
+      <webElementGuid>8decda8d-65d6-45c6-ae87-e26d4ab83f8a</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>true</isSelected>
@@ -37,7 +37,7 @@
       <name>type</name>
       <type>Main</type>
       <value>submit</value>
-      <webElementGuid>e0e3d846-2144-4dbe-9f88-fc7352130f55</webElementGuid>
+      <webElementGuid>36f68aae-823b-4daa-b73f-5caef0119a0f</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>false</isSelected>
@@ -45,7 +45,7 @@
       <name>class</name>
       <type>Main</type>
       <value>w-full inline-flex items-center justify-center gap-2 px-4 py-2 text-xs font-semibold rounded-xl transition shadow-2xs cursor-pointer text-emerald-700 bg-emerald-50 hover:bg-emerald-100 border border-emerald-200</value>
-      <webElementGuid>39bd3e62-6ebf-41da-a65c-4bab3fce765d</webElementGuid>
+      <webElementGuid>b1bd0c4c-c194-49de-8ddb-59fb352b053d</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>true</isSelected>
@@ -58,31 +58,55 @@
                                 
                                 Aktifkan Kembali Akun
                             </value>
-      <webElementGuid>458ab87a-b39d-4a23-be21-5e9079d975b3</webElementGuid>
-   </webElementProperties>
-   <webElementProperties>
-      <isSelected>false</isSelected>
-      <matchCondition>equals</matchCondition>
-      <name>parent</name>
-      <type>Main</type>
-      <value>md5.v1-a34bf60a09c105f0f2421bc202a90b85</value>
-      <webElementGuid>10ac6d9c-43be-45f4-a9a9-f755fac4fcc9</webElementGuid>
+      <webElementGuid>5d66990a-9b0c-4c0d-b8b2-bfc032dd161e</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>false</isSelected>
       <matchCondition>equals</matchCondition>
       <name>xpath</name>
       <type>Main</type>
-      <value>//button[@class and contains(concat(' ', normalize-space(@class), ' '), ' justify-center ') and contains(concat(' ', normalize-space(@class), ' '), ' rounded-xl ') and contains(concat(' ', normalize-space(@class), ' '), ' font-semibold ') and (@type = 'submit')]</value>
-      <webElementGuid>2c6303c7-4af8-4803-a68a-fdf3716d4614</webElementGuid>
+      <value>id(&quot;card-akun-akses&quot;)/div[@class=&quot;pt-3 border-t border-slate-100 grid grid-cols-1 gap-2&quot;]/form[1]/button[@class=&quot;w-full inline-flex items-center justify-center gap-2 px-4 py-2 text-xs font-semibold rounded-xl transition shadow-2xs cursor-pointer text-emerald-700 bg-emerald-50 hover:bg-emerald-100 border border-emerald-200&quot;]</value>
+      <webElementGuid>790c7c5b-ace1-49ab-9155-37f74b29d350</webElementGuid>
    </webElementProperties>
    <webElementXpaths>
       <isSelected>false</isSelected>
       <matchCondition>equals</matchCondition>
       <name>xpath:attributes</name>
       <type>Main</type>
-      <value>//button[@class and contains(concat(' ', normalize-space(@class), ' '), ' justify-center ') and contains(concat(' ', normalize-space(@class), ' '), ' rounded-xl ') and contains(concat(' ', normalize-space(@class), ' '), ' font-semibold ') and (@type = 'submit')]</value>
-      <webElementGuid>86bcedc2-d2ef-4b27-be7e-91e442ff0cb6</webElementGuid>
+      <value>(//button[@type='submit'])[2]</value>
+      <webElementGuid>ffa0b2be-0519-4b44-a232-46b2ed59311b</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:idRelative</name>
+      <type>Main</type>
+      <value>//div[@id='card-akun-akses']/div[3]/form/button</value>
+      <webElementGuid>ac3eeec5-699f-4129-9bc6-a8945ecce260</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='Status Akun'])[1]/following::button[1]</value>
+      <webElementGuid>1568a114-b1a7-4621-b33b-44dd5939e117</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='Reset Kata Sandi Akun'])[1]/preceding::button[1]</value>
+      <webElementGuid>55695e89-cc76-4a3f-aa5e-f613a84a28be</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:position</name>
+      <type>Main</type>
+      <value>//div[3]/form/button</value>
+      <webElementGuid>fe65a629-d790-474b-acc1-88baeeb1d370</webElementGuid>
    </webElementXpaths>
    <webElementXpaths>
       <isSelected>false</isSelected>
@@ -100,6 +124,6 @@
                                 
                                 Aktifkan Kembali Akun
                             ')]</value>
-      <webElementGuid>e8426869-2fab-43a0-8bee-a6f380a76045</webElementGuid>
+      <webElementGuid>1c7a0b32-da63-40d5-ad97-99af18e0b1b1</webElementGuid>
    </webElementXpaths>
 </WebElementEntity>

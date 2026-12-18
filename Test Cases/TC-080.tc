@@ -12,7 +12,7 @@
          </entry>
          <entry>
             <key>lastModifiedByName</key>
-            <value>patricia lubis</value>
+            <value>Nurfaida</value>
          </entry>
          <entry>
             <key>createdByUuid</key>
@@ -20,12 +20,12 @@
          </entry>
          <entry>
             <key>lastModifiedByUuid</key>
-            <value>61e41f66-d164-498c-a6bd-b1046f741a36</value>
+            <value>eb83f8ca-b2a3-4ad1-babb-0e1bb378209f</value>
          </entry>
       </properties>
       <type>TESTCASE</type>
    </integratedEntity>
    <comment></comment>
    <recordOption>OTHER</recordOption>
-   <testCaseGuid>526564e1-5a7d-477e-a59e-008dd7dcec3e</testCaseGuid>
+   <testCaseGuid>c4578c74-1e57-42e1-a98d-6e2540fc5805</testCaseGuid>
 </TestCaseEntity>

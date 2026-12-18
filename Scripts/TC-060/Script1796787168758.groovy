@@ -20,7 +20,9 @@ import org.openqa.selenium.Keys as Keys
 
 WebUI.openBrowser('')
 
-WebUI.navigateToUrl('http://simk-rsfatima.web.id')
+WebUI.maximizeWindow()
+
+WebUI.navigateToUrl('https://simk-rsfatima.web.id')
 
 WebUI.setText(findTestObject('01_Login/Rekam_Baru/input_Username_login'), '01149')
 
@@ -33,6 +35,13 @@ WebUI.delay(3)
 WebUI.click(findTestObject('06_Dashboard_Kasub_Kabag/Kabag/a_Persetujuan Cuti'))
 
 WebUI.delay(3)
+
+WebUI.scrollToElement(findTestObject('04_Cuti_dan_Persetujuan/Daftar_dan_Detail_Cuti/Rekam_Baru/div_Prioritas Pegawai Pemohon'), 
+    3)
+
+WebUI.verifyTextPresent('Tidak ada antrean berkas cuti dalam daftar ini.', false)
+
+WebUI.delay(5)
 
 WebUI.closeBrowser()
 

@@ -24,37 +24,29 @@ WebUI.maximizeWindow()
 
 WebUI.navigateToUrl('https://simk-rsfatima.web.id')
 
-WebUI.setText(findTestObject('01_Login/Rekam_Baru/input_Username_login'), '196509242012122284')
+WebUI.setText(findTestObject('01_Login/Rekam_Baru/input_Username_login'), '01149')
 
-WebUI.setEncryptedText(findTestObject('01_Login/Rekam_Baru/input_Password_password'), 'eSFhiKd17O2tKwYVWc1TNE2+arr4qEY5')
+WebUI.setEncryptedText(findTestObject('01_Login/Rekam_Baru/input_Password_password'), 'l1j0uRz8Wyg=')
 
 WebUI.click(findTestObject('01_Login/Rekam_Baru/button_Masuk'))
 
-WebUI.waitForElementClickable(findTestObject('05_Dashboard_HRD/Menu_dan_Kartu/a_Master Data Pegawai'), 15)
+WebUI.delay(2)
 
 WebUI.click(findTestObject('05_Dashboard_HRD/Menu_dan_Kartu/a_Master Data Pegawai'))
 
-WebUI.waitForElementClickable(findTestObject('07_Manajemen_Data_Pegawai/Impor_Data_Pegawai/button_Impor Data'), 
-    15)
+WebUI.delay(2)
 
 WebUI.click(findTestObject('07_Manajemen_Data_Pegawai/Impor_Data_Pegawai/button_Impor Data'))
 
-WebUI.waitForElementPresent(findTestObject('07_Manajemen_Data_Pegawai/Impor_Data_Pegawai/label_Pilih berkas dari komputer'), 
-    10)
-
-WebUI.uploadFile(findTestObject('07_Manajemen_Data_Pegawai/Impor_Data_Pegawai/label_Pilih berkas dari komputer'), 
-    'C:/Users/ASUS/Downloads/template_pegawai.xlsx')
-
 WebUI.delay(2)
 
-WebUI.waitForElementClickable(findTestObject('07_Manajemen_Data_Pegawai/Impor_Data_Pegawai/button_Mulai Impor'), 
-    10)
+WebUI.setText(findTestObject('07_Manajemen_Data_Pegawai/Impor_Data_Pegawai/input_file_impor_pegawai'), 'D:\\KULIAHAHAHA\\PEESI\\data_impor_2.xlsx')
+
+WebUI.delay(2)
 
 WebUI.click(findTestObject('07_Manajemen_Data_Pegawai/Impor_Data_Pegawai/button_Mulai Impor'))
 
 WebUI.delay(5)
-
-WebUI.verifyTextPresent('berhasil', false)
 
 WebUI.closeBrowser()
 

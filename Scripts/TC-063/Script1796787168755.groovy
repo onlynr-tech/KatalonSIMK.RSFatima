@@ -20,6 +20,8 @@ import org.openqa.selenium.Keys as Keys
 
 WebUI.openBrowser('')
 
+WebUI.maximizeWindow()
+
 WebUI.navigateToUrl('http://simk-rsfatima.web.id')
 
 WebUI.setText(findTestObject('01_Login/Rekam_Baru/input_Username_login'), '01149')
@@ -30,13 +32,21 @@ WebUI.click(findTestObject('01_Login/Rekam_Baru/button_Masuk'))
 
 WebUI.delay(3)
 
-WebUI.navigateToUrl('https://simk-rsfatima.web.id/approver/cuti/1')
+WebUI.navigateToUrl('https://simk-rsfatima.web.id/approver/cuti/6')
+
+WebUI.verifyTextPresent('403', false)
+
+WebUI.delay(3)
 
 WebUI.click(findTestObject('HAK AKSES/Page_403 - Akses Ditolak  SIMK RS Fatima/a_Kembali ke Dashboard HRD'))
 
 WebUI.delay(5)
 
-WebUI.navigateToUrl('https://simk-rsfatima.web.id/approver/cuti/6')
+WebUI.navigateToUrl('https://simk-rsfatima.web.id/approver/cuti/3')
+
+WebUI.delay(2)
+
+WebUI.verifyTextPresent('403', false)
 
 WebUI.delay(5)
 

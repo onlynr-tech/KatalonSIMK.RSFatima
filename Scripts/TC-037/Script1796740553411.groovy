@@ -20,6 +20,8 @@ import org.openqa.selenium.Keys as Keys
 
 WebUI.openBrowser(null)
 
+WebUI.maximizeWindow()
+
 WebUI.navigateToUrl('https://simk-rsfatima.web.id')
 
 WebUI.setText(findTestObject('01_Login/Rekam_Baru/input_Masukkan Username Anda'), '00911')
@@ -45,11 +47,11 @@ WebUI.selectOptionByLabel(findTestObject('04_Cuti_dan_Persetujuan/Pengajuan_Cuti
 
 WebUI.delay(2)
 
-WebUI.setText(findTestObject('04_Cuti_dan_Persetujuan/Pengajuan_Cuti/Rekam_Baru/input_dd_mm_yy'), '02/01/27')
+WebUI.setText(findTestObject('04_Cuti_dan_Persetujuan/Pengajuan_Cuti/input__tanggal_mulai_display'), '02/01/27')
 
 WebUI.delay(2)
 
-WebUI.setText(findTestObject('04_Cuti_dan_Persetujuan/Pengajuan_Cuti/Rekam_Baru/input_dd_mm_yy_1'), '05/01/27')
+WebUI.setText(findTestObject('04_Cuti_dan_Persetujuan/Pengajuan_Cuti/Rekam_Baru/input__tanggal_selesai_display'), '05/01/27')
 
 WebUI.delay(2)
 
@@ -63,8 +65,12 @@ WebUI.setText(findTestObject('04_Cuti_dan_Persetujuan/Pengajuan_Cuti/Rekam_Baru/
 
 WebUI.delay(2)
 
+WebUI.click(findTestObject('04_Cuti_dan_Persetujuan/Pengajuan_Cuti/label_Dokumen Resmi Lengkap                _1692a3'))
+
+WebUI.delay(2)
+
 WebUI.setText(findTestObject('04_Cuti_dan_Persetujuan/Pengajuan_Cuti/Rekam_Baru/input_Unggah Berkas (Format_ PDF, JPG, JPEG, PNG'), 
-    'C:\\Users\\ASUS\\OneDrive\\Documents\\SEMESTER 5\\PSI\\FATIMA\\surat keterangan dokter.pdf')
+    'D:\\KULIAHAHAHA\\PEESI\\surat_keterangan_dokter.pdf')
 
 WebUI.delay(2)
 
@@ -82,29 +88,9 @@ WebUI.delay(2)
 
 WebUI.click(findTestObject('04_Cuti_dan_Persetujuan/Pengajuan_Cuti/Rekam_Baru/button_btnYaLanjutkan'))
 
-WebUI.delay(2)
+WebUI.verifyTextPresent('Terverifikasi', false)
 
-WebUI.click(findTestObject('01_Login/Rekam_Baru/button_Keluar Sistem'))
-
-WebUI.setText(findTestObject('01_Login/Rekam_Baru/input_Masukkan Username Anda'), '00756')
-
-WebUI.setEncryptedText(findTestObject('01_Login/Rekam_Baru/input_Masukkan Password Anda'), 'MjIEL5kLcK4=')
-
-WebUI.delay(2)
-
-WebUI.click(findTestObject('01_Login/Rekam_Baru/button_Masuk'))
-
-WebUI.delay(2)
-
-WebUI.click(findTestObject('06_Dashboard_Kasub_Kabag/Kabag/a_Persetujuan Cuti'))
-
-WebUI.delay(2)
-
-WebUI.click(findTestObject('05_Dashboard_HRD/Monitoring_Kontrak_dan_Laporan/a_Tinjau Persetujuan Cuti'))
-
-WebUI.delay(2)
-
-WebUI.acceptAlert()
+WebUI.delay(5)
 
 WebUI.closeBrowser()
 

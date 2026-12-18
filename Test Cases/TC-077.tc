@@ -7,8 +7,16 @@
       <productName>TESTOPS</productName>
       <properties>
          <entry>
+            <key>createdByName</key>
+            <value>Abc Dor</value>
+         </entry>
+         <entry>
             <key>lastModifiedByName</key>
             <value>Nurfaida</value>
+         </entry>
+         <entry>
+            <key>createdByUuid</key>
+            <value>bd190afe-8798-4685-87c8-223e119b71c6</value>
          </entry>
          <entry>
             <key>lastModifiedByUuid</key>
@@ -19,5 +27,5 @@
    </integratedEntity>
    <comment></comment>
    <recordOption>OTHER</recordOption>
-   <testCaseGuid>c17e6f28-36d8-4d80-894a-e8273cbf5673</testCaseGuid>
+   <testCaseGuid>62ece687-3e4f-4be1-ad26-c727c1992418</testCaseGuid>
 </TestCaseEntity>

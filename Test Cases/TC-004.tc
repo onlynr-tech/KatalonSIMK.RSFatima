@@ -3,6 +3,20 @@
    <description></description>
    <name>TC-004</name>
    <tag></tag>
+   <integratedEntity>
+      <productName>TESTOPS</productName>
+      <properties>
+         <entry>
+            <key>lastModifiedByName</key>
+            <value>Nurfaida</value>
+         </entry>
+         <entry>
+            <key>lastModifiedByUuid</key>
+            <value>eb83f8ca-b2a3-4ad1-babb-0e1bb378209f</value>
+         </entry>
+      </properties>
+      <type>TESTCASE</type>
+   </integratedEntity>
    <comment></comment>
    <recordOption>OTHER</recordOption>
    <testCaseGuid>e331a13b-63ab-4d20-97b9-b546256a0e33</testCaseGuid>

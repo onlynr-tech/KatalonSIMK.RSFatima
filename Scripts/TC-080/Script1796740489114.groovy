@@ -20,35 +20,55 @@ import org.openqa.selenium.Keys as Keys
 
 WebUI.openBrowser('')
 
+WebUI.maximizeWindow()
+
 WebUI.navigateToUrl('https://simk-rsfatima.web.id')
 
-WebUI.setText(findTestObject('01_Login/Rekam_Baru/input_Username_login'), '00002')
+// 1. Login sebagai HRD (01149) untuk cek status akun Sherly, Amk di Master Data Pegawai
+WebUI.setText(findTestObject('01_Login/input_Username_login'), '01149')
 
-WebUI.setEncryptedText(findTestObject('01_Login/Rekam_Baru/input_Password_password'), 'KHpwYanhsTo=')
+WebUI.setEncryptedText(findTestObject('01_Login/input_Password_password'), 'l1j0uRz8Wyg=')
 
-WebUI.delay(3)
-
-WebUI.click(findTestObject('01_Login/Rekam_Baru/button_Masuk'))
-
-WebUI.delay(3)
-
-WebUI.click(findTestObject('08_Notifikasi_dan_Audit_Trail/Notifikasi/a_7'))
+WebUI.click(findTestObject('01_Login/button_Masuk'))
 
 WebUI.delay(3)
 
-WebUI.click(findTestObject('08_Notifikasi_dan_Audit_Trail/Notifikasi/button_Keluar Sistem'))
+WebUI.click(findTestObject('05_Dashboard_HRD/a_Master Data Pegawai'))
 
-WebUI.setText(findTestObject('01_Login/Rekam_Baru/input_Username_login'), '01149')
+WebUI.delay(2)
 
-WebUI.setEncryptedText(findTestObject('01_Login/Rekam_Baru/input_Password_password'), 'l1j0uRz8Wyg=')
+WebUI.setText(findTestObject('07_Manajemen_Data_Pegawai/input_Ketik nama, NIP, atau jabatan'), 'Sherly')
+
+WebUI.delay(2)
+
+WebUI.click(findTestObject('07_Manajemen_Data_Pegawai/a_Lihat Detail'))
+
+WebUI.delay(2)
+
+WebUI.scrollToElement(findTestObject('07_Manajemen_Data_Pegawai/div_Akun Akses Sistem'), 3)
+
+WebUI.verifyTextPresent('Pegawai Tetap', false)
+
+WebUI.delay(2)
+
+WebUI.verifyTextPresent('Aktif', false)
+
+WebUI.delay(2)
+
+WebUI.click(findTestObject('07_Manajemen_Data_Pegawai/button_Keluar Sistem'))
+
+WebUI.delay(2)
+
+// 2. Uji login langsung menggunakan akun Pegawai Tetap (00905 - Sherly, Amk)
+WebUI.setText(findTestObject('01_Login/input_Username_login'), '00905')
+
+WebUI.setText(findTestObject('01_Login/input_Password_password'), '00905')
+
+WebUI.click(findTestObject('01_Login/button_Masuk'))
 
 WebUI.delay(3)
 
-WebUI.click(findTestObject('01_Login/Rekam_Baru/button_Masuk'))
-
-WebUI.delay(3)
-
-WebUI.click(findTestObject('08_Notifikasi_dan_Audit_Trail/Notifikasi/a_7'))
+WebUI.verifyTextPresent('Sherly', false)
 
 WebUI.delay(3)
 

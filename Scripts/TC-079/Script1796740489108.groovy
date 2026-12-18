@@ -18,31 +18,37 @@ import com.kms.katalon.core.windows.keyword.WindowsBuiltinKeywords as Windows
 import internal.GlobalVariable as GlobalVariable
 import org.openqa.selenium.Keys as Keys
 
-WebUI.openBrowser('')
+WebUI.openBrowser(null)
+
+WebUI.maximizeWindow()
 
 WebUI.navigateToUrl('https://simk-rsfatima.web.id')
 
-WebUI.setText(findTestObject('01_Login/Rekam_Baru/input_Username_login'), '00820')
+WebUI.setText(findTestObject('01_Login/Rekam_Baru/input_Masukkan Username Anda'), '01149')
 
-WebUI.setEncryptedText(findTestObject('01_Login/Rekam_Baru/input_Password_password'), 'aXTLGAGGncg=')
+WebUI.setEncryptedText(findTestObject('01_Login/Rekam_Baru/input_Masukkan Password Anda'), 'l1j0uRz8Wyg=')
 
-WebUI.click(findTestObject('01_Login/Rekam_Baru/button_Masuk'))
-
-WebUI.click(findTestObject('08_Notifikasi_dan_Audit_Trail/Notifikasi/a_7'))
+WebUI.click(findTestObject('01_Login/Rekam_Baru/button_Masuk_2'))
 
 WebUI.delay(3)
 
-WebUI.click(findTestObject('08_Notifikasi_dan_Audit_Trail/Notifikasi/button_Keluar Sistem'))
-
-WebUI.setText(findTestObject('01_Login/Rekam_Baru/input_Username_login'), '01149')
-
-WebUI.setEncryptedText(findTestObject('01_Login/Rekam_Baru/input_Password_password'), 'l1j0uRz8Wyg=')
-
-WebUI.click(findTestObject('01_Login/Rekam_Baru/button_Masuk'))
-
-WebUI.click(findTestObject('08_Notifikasi_dan_Audit_Trail/Notifikasi/a_7'))
+WebUI.click(findTestObject('05_Dashboard_HRD/Sidebar_dan_Pencarian/a_Master Data Pegawai'))
 
 WebUI.delay(3)
+
+WebUI.setText(findTestObject('05_Dashboard_HRD/input_Tambah Pegawai_pegawaiSearch'), 'Johanna')
+
+WebUI.delay(2)
+
+WebUI.click(findTestObject('07_Manajemen_Data_Pegawai/a_Lihat Detail'))
+
+WebUI.delay(4)
+
+WebUI.scrollToElement(findTestObject('07_Manajemen_Data_Pegawai/div_Akun Akses Sistem'), 3)
+
+WebUI.verifyTextPresent('Aktif & Siap Digunakan', false)
+
+WebUI.delay(5)
 
 WebUI.closeBrowser()
 

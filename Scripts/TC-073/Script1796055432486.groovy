@@ -45,19 +45,29 @@ WebUI.setText(findTestObject('04_Cuti_dan_Persetujuan/Konfigurasi_SAW/input__bat
 
 WebUI.setText(findTestObject('04_Cuti_dan_Persetujuan/Konfigurasi_SAW/input__batas_dipertimbangkan'), '0,55')
 
+WebUI.delay(2)
+
 WebUI.setText(findTestObject('04_Cuti_dan_Persetujuan/Konfigurasi_SAW/input_Benefit_skala_1'), '4')
+
+WebUI.delay(2)
 
 WebUI.setText(findTestObject('04_Cuti_dan_Persetujuan/Konfigurasi_SAW/input_Benefit_skala_2'), '4')
 
+WebUI.delay(2)
+
 WebUI.setText(findTestObject('04_Cuti_dan_Persetujuan/Konfigurasi_SAW/input_Cost_skala_3'), '3')
 
-WebUI.setText(findTestObject('04_Cuti_dan_Persetujuan/Konfigurasi_SAW/input_Benefit_skala_4'), 
-    '3')
+WebUI.delay(2)
+
+WebUI.setText(findTestObject('04_Cuti_dan_Persetujuan/Konfigurasi_SAW/input_Benefit_skala_4'), '3')
+
+WebUI.delay(2)
 
 WebUI.setText(findTestObject('04_Cuti_dan_Persetujuan/Konfigurasi_SAW/input_Cost_skala_5'), '3')
 
-WebUI.setText(findTestObject('04_Cuti_dan_Persetujuan/Konfigurasi_SAW/input_Benefit_skala_6'), 
-    '3')
+WebUI.delay(2)
+
+WebUI.setText(findTestObject('04_Cuti_dan_Persetujuan/Konfigurasi_SAW/input_Benefit_skala_6'), '3')
 
 WebUI.delay(2)
 

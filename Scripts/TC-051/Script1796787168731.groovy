@@ -32,6 +32,13 @@ WebUI.delay(3)
 
 WebUI.click(findTestObject('06_Dashboard_Kasub_Kabag/Kabag/a_Persetujuan Cuti'))
 
+WebUI.delay(3)
+
+WebUI.scrollToElement(findTestObject('04_Cuti_dan_Persetujuan/Daftar_dan_Detail_Cuti/Rekam_Baru/div_Prioritas Pegawai Pemohon'), 
+    3)
+
+WebUI.verifyTextPresent('Bangsal Bernadeth', false)
+
 WebUI.delay(5)
 
 WebUI.closeBrowser()
