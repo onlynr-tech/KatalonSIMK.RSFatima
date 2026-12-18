@@ -30,7 +30,7 @@ WebUI.click(findTestObject('01_Login/Rekam_Baru/button_Masuk'))
 
 WebUI.delay(3)
 
-WebUI.navigateToUrl('https://simk-rsfatima.web.id/approver/cuti/6')
+WebUI.navigateToUrl('https://simk-rsfatima.web.id/approver/cuti/4')
 
 WebUI.delay(5)
 
