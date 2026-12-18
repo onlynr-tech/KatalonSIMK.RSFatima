@@ -1,0 +1,124 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>a_Aktif_Selpi</name>
+   <tag></tag>
+   <elementGuidId>73797ff3-15c8-48d7-a54c-467eae32c3c7</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>CSS</key>
+         <value></value>
+      </entry>
+      <entry>
+         <key>XPATH</key>
+         <value>//div[@id='pegawai-table-container']/div/table/tbody/tr/td[7]/div/a</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>true</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tag</name>
+      <type>Main</type>
+      <value>a</value>
+      <webElementGuid>035fdc6e-12a7-4849-80f7-ea979211b8b2</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>href</name>
+      <type>Main</type>
+      <value>https://simk-rsfatima.web.id/hrd/pegawai/273</value>
+      <webElementGuid>522f46ae-8499-4784-b545-e8b139d99a6a</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>class</name>
+      <type>Main</type>
+      <value>p-1.5 rounded-lg text-slate-600 hover:text-[#103B32] hover:bg-slate-100 transition</value>
+      <webElementGuid>a2af547b-8ecf-4921-b48d-5dfbaf4b6355</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>title</name>
+      <type>Main</type>
+      <value>Lihat Detail</value>
+      <webElementGuid>2d060b99-225a-4241-b9f8-f2d28286710b</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>id(&quot;pegawai-table-container&quot;)/div[@class=&quot;overflow-x-auto&quot;]/table[@class=&quot;w-full min-w-[780px] text-left text-xs&quot;]/tbody[@class=&quot;divide-y divide-slate-100 text-slate-700&quot;]/tr[@class=&quot;hover:bg-slate-50/70 transition&quot;]/td[@class=&quot;py-3.5 px-4 text-center whitespace-nowrap&quot;]/div[@class=&quot;inline-flex items-center space-x-1.5&quot;]/a[@class=&quot;p-1.5 rounded-lg text-slate-600 hover:text-[#103B32] hover:bg-slate-100 transition&quot;]</value>
+      <webElementGuid>8718fe5e-f68e-4649-be10-08ddd4242aed</webElementGuid>
+   </webElementProperties>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:idRelative</name>
+      <type>Main</type>
+      <value>//div[@id='pegawai-table-container']/div/table/tbody/tr/td[7]/div/a</value>
+      <webElementGuid>d1ba2f2d-4825-41c6-ab0f-086d0886ca41</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='Aktif'])[2]/following::a[1]</value>
+      <webElementGuid>df46a534-3347-46f0-bc12-6d38719a296d</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='s/d 04/12/2026'])[1]/following::a[1]</value>
+      <webElementGuid>cda6acfb-217b-43b5-afcb-7770a4e38cf6</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='Johanna Epa, SE.Ak'])[1]/preceding::a[2]</value>
+      <webElementGuid>f6a11887-5976-47eb-ae09-c6f2fdf49913</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='Keuangan'])[2]/preceding::a[2]</value>
+      <webElementGuid>d66bb8ae-4c5a-48c9-98b8-62455b8d12a0</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:href</name>
+      <type>Main</type>
+      <value>//a[contains(@href, 'https://simk-rsfatima.web.id/hrd/pegawai/273')]</value>
+      <webElementGuid>3d4b52c9-6ea0-49a4-a609-70e03155073a</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:position</name>
+      <type>Main</type>
+      <value>//td[7]/div/a</value>
+      <webElementGuid>44812a61-5aae-4bab-9ddb-9821f814f8a5</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:customAttributes</name>
+      <type>Main</type>
+      <value>//a[@href = 'https://simk-rsfatima.web.id/hrd/pegawai/273' and @title = 'Lihat Detail']</value>
+      <webElementGuid>53049946-f8b2-421d-8f8f-c9332ede99ef</webElementGuid>
+   </webElementXpaths>
+</WebElementEntity>

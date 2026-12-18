@@ -20,6 +20,8 @@ import org.openqa.selenium.Keys as Keys
 
 WebUI.openBrowser(null)
 
+WebUI.maximizeWindow()
+
 WebUI.navigateToUrl('https://simk-rsfatima.web.id')
 
 WebUI.setText(findTestObject('01_Login/Rekam_Baru/input_Masukkan Username Anda'), '00911')
@@ -67,6 +69,15 @@ WebUI.click(findTestObject('04_Cuti_dan_Persetujuan/Pengajuan_Cuti/Rekam_Baru/la
 
 WebUI.delay(2)
 
+WebUI.setText(findTestObject('04_Cuti_dan_Persetujuan/Pengajuan_Cuti/input_Unggah Berkas (Format PDF, JPG, JPEG,_fb021b'), 
+    'D:\\KULIAHAHAHA\\PEESI\\surat_pernyataan_sementara.pdf')
+
+WebUI.delay(2)
+
+WebUI.verifyTextPresent('Batas Waktu Susulan Berkas Resmi', false)
+
+WebUI.delay(2)
+
 WebUI.click(findTestObject('04_Cuti_dan_Persetujuan/Pengajuan_Cuti/Rekam_Baru/span_Lanjutkan Pengajuan'))
 
 WebUI.delay(2)
@@ -81,37 +92,11 @@ WebUI.delay(2)
 
 WebUI.click(findTestObject('04_Cuti_dan_Persetujuan/Pengajuan_Cuti/button_Ya, Lanjutkan'))
 
-WebUI.delay(2)
-
-WebUI.click(findTestObject('04_Cuti_dan_Persetujuan/Pengajuan_Cuti/Rekam_Baru/button_Keluar Sistem'))
-
-WebUI.delay(2)
-
-WebUI.setText(findTestObject('01_Login/Rekam_Baru/input_Masukkan Username Anda'), '00756')
-
-WebUI.setText(findTestObject('01_Login/Rekam_Baru/input_Masukkan Password Anda'), '00756')
-
-WebUI.delay(2)
-
-WebUI.click(findTestObject('01_Login/Rekam_Baru/button_Masuk_2'))
-
-WebUI.delay(2)
-
-WebUI.click(findTestObject('06_Dashboard_Kasub_Kabag/Kasub_Rekam_Baru/span_Perizinan Cuti'))
-
-WebUI.delay(2)
-
-WebUI.click(findTestObject('04_Cuti_dan_Persetujuan/Daftar_dan_Detail_Cuti/Rekam_Baru/a_Persetujuan Cuti'))
-
-WebUI.delay(2)
-
-WebUI.click(findTestObject('04_Cuti_dan_Persetujuan/Persetujuan_dan_Peninjauan/a_TinjauWandaErna'))
-
-WebUI.delay(2)
+WebUI.verifyTextPresent('Pending Kasub', false)
 
 WebUI.verifyTextPresent('Belum Terverifikasi', false)
 
-WebUI.delay(2)
+WebUI.delay(5)
 
 WebUI.closeBrowser()
 

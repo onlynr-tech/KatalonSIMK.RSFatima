@@ -20,9 +20,13 @@ import org.openqa.selenium.Keys as Keys
 
 WebUI.openBrowser('')
 
-WebUI.navigateToUrl('http://simk-rsfatima.web.id')
+WebUI.maximizeWindow()
+
+WebUI.navigateToUrl('https://simk-rsfatima.web.id')
 
 WebUI.setText(findTestObject('01_Login/Rekam_Baru/input_Username_login'), '00002')
+
+WebUI.delay(2)
 
 WebUI.setEncryptedText(findTestObject('01_Login/Rekam_Baru/input_Password_password'), 'WQMDZD24gXvqsa5xu3kzsmew06ox2KJW')
 
@@ -30,11 +34,7 @@ WebUI.click(findTestObject('01_Login/Rekam_Baru/button_Masuk'))
 
 WebUI.setText(findTestObject('01_Login/Rekam_Baru/input_Username_login'), '00002')
 
-WebUI.setEncryptedText(findTestObject('01_Login/Rekam_Baru/input_Password_password'), 'WQMDZD24gXvqsa5xu3kzsmew06ox2KJW')
-
-WebUI.click(findTestObject('01_Login/Rekam_Baru/button_Masuk'))
-
-WebUI.setText(findTestObject('01_Login/Rekam_Baru/input_Username_login'), '00002')
+WebUI.delay(2)
 
 WebUI.setEncryptedText(findTestObject('01_Login/Rekam_Baru/input_Password_password'), 'WQMDZD24gXvqsa5xu3kzsmew06ox2KJW')
 
@@ -42,21 +42,37 @@ WebUI.click(findTestObject('01_Login/Rekam_Baru/button_Masuk'))
 
 WebUI.setText(findTestObject('01_Login/Rekam_Baru/input_Username_login'), '00002')
 
-WebUI.setEncryptedText(findTestObject('01_Login/Rekam_Baru/input_Password_password'), 'WQMDZD24gXvqsa5xu3kzsmew06ox2KJW')
-
-WebUI.click(findTestObject('01_Login/Rekam_Baru/button_Masuk'))
-
-WebUI.setText(findTestObject('01_Login/Rekam_Baru/input_Username_login'), '00002')
+WebUI.delay(2)
 
 WebUI.setEncryptedText(findTestObject('01_Login/Rekam_Baru/input_Password_password'), 'WQMDZD24gXvqsa5xu3kzsmew06ox2KJW')
 
 WebUI.click(findTestObject('01_Login/Rekam_Baru/button_Masuk'))
 
 WebUI.setText(findTestObject('01_Login/Rekam_Baru/input_Username_login'), '00002')
+
+WebUI.delay(2)
+
+WebUI.setEncryptedText(findTestObject('01_Login/Rekam_Baru/input_Password_password'), 'WQMDZD24gXvqsa5xu3kzsmew06ox2KJW')
+
+WebUI.click(findTestObject('01_Login/Rekam_Baru/button_Masuk'))
+
+WebUI.setText(findTestObject('01_Login/Rekam_Baru/input_Username_login'), '00002')
+
+WebUI.delay(2)
+
+WebUI.setEncryptedText(findTestObject('01_Login/Rekam_Baru/input_Password_password'), 'WQMDZD24gXvqsa5xu3kzsmew06ox2KJW')
+
+WebUI.click(findTestObject('01_Login/Rekam_Baru/button_Masuk'))
+
+WebUI.setText(findTestObject('01_Login/Rekam_Baru/input_Username_login'), '00002')
+
+WebUI.delay(2)
 
 WebUI.setEncryptedText(findTestObject('01_Login/Rekam_Baru/input_Password_password'), 'KHpwYanhsTo=')
 
 WebUI.click(findTestObject('01_Login/Rekam_Baru/button_Masuk'))
+
+WebUI.delay(5)
 
 WebUI.closeBrowser()
 

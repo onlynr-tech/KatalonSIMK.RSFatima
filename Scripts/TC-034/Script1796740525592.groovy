@@ -43,9 +43,9 @@ WebUI.selectOptionByLabel(findTestObject('04_Cuti_dan_Persetujuan/Pengajuan_Cuti
 
 WebUI.delay(2)
 
-WebUI.setText(findTestObject('04_Cuti_dan_Persetujuan/Pengajuan_Cuti/input__tanggal_mulai_display'), '17/01/27')
+WebUI.setText(findTestObject('04_Cuti_dan_Persetujuan/Pengajuan_Cuti/input__tanggal_mulai_display'), '17/12/26')
 
-WebUI.setText(findTestObject('04_Cuti_dan_Persetujuan/Pengajuan_Cuti/input__tanggal_selesai_display'), '23/01/27')
+WebUI.setText(findTestObject('04_Cuti_dan_Persetujuan/Pengajuan_Cuti/input__tanggal_selesai_display'), '23/12/26')
 
 WebUI.delay(2)
 
@@ -60,7 +60,7 @@ WebUI.delay(2)
 
 WebUI.click(findTestObject('04_Cuti_dan_Persetujuan/Pengajuan_Cuti/button_Lanjutkan Pengajuan'))
 
-WebUI.delay(4)
+WebUI.delay(5)
 
 WebUI.closeBrowser()
 

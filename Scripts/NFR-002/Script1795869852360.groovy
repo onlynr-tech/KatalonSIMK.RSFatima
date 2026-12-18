@@ -22,6 +22,8 @@ import org.openqa.selenium.Dimension as Dimension
 
 WebUI.openBrowser('')
 
+WebUI.maximizeWindow()
+
 WebUI.navigateToUrl('https://simk-rsfatima.web.id')
 
 WebUI.delay(2)

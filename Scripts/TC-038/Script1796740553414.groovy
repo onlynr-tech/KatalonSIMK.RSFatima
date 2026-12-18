@@ -20,6 +20,8 @@ import org.openqa.selenium.Keys as Keys
 
 WebUI.openBrowser(null)
 
+WebUI.maximizeWindow()
+
 WebUI.navigateToUrl('https://simk-rsfatima.web.id')
 
 WebUI.setText(findTestObject('01_Login/Rekam_Baru/input_Masukkan Username Anda'), '00638')
@@ -61,30 +63,19 @@ WebUI.setText(findTestObject('04_Cuti_dan_Persetujuan/Pengajuan_Cuti/Rekam_Baru/
 
 WebUI.delay(2)
 
-WebUI.setText(findTestObject('04_Cuti_dan_Persetujuan/Pengajuan_Cuti/Rekam_Baru/input_Unggah Berkas (Format_ PDF, JPG, JPEG, PNG'), 
-    'C:\\Users\\ASUS\\OneDrive\\Documents\\SEMESTER 5\\PSI\\FATIMA\\Test_Case_BULOG_Format_Gambar.xlsx')
+WebUI.click(findTestObject('04_Cuti_dan_Persetujuan/Pengajuan_Cuti/label_Dokumen Resmi Lengkap                _1692a3'))
 
 WebUI.delay(2)
 
-WebUI.click(findTestObject('04_Cuti_dan_Persetujuan/Pengajuan_Cuti/Rekam_Baru/button_Mengerti'))
+WebUI.executeJavaScript('document.querySelectorAll(\'input[type="file"]\').forEach(function(el){ el.removeAttribute(\'accept\'); });', 
+    [])
+
+WebUI.uploadFile(findTestObject('04_Cuti_dan_Persetujuan/Pengajuan_Cuti/Rekam_Baru/input_Unggah Berkas (Format_ PDF, JPG, JPEG, PNG'), 
+    'D:/KULIAHAHAHA/PEESI/bukti.xlsx')
 
 WebUI.delay(2)
 
-WebUI.click(findTestObject('04_Cuti_dan_Persetujuan/Daftar_dan_Detail_Cuti/span_Keluar Sistem'))
-
-WebUI.delay(2)
-
-WebUI.setText(findTestObject('01_Login/Rekam_Baru/input_Masukkan Username Anda'), '00756')
-
-WebUI.setEncryptedText(findTestObject('01_Login/Rekam_Baru/input_Masukkan Password Anda'), 'MjIEL5kLcK4=')
-
-WebUI.delay(2)
-
-WebUI.click(findTestObject('01_Login/Rekam_Baru/button_Masuk_2'))
-
-WebUI.delay(2)
-
-WebUI.click(findTestObject('06_Dashboard_Kasub_Kabag/Kasub_Rekam_Baru/span_Persetujuan Cuti'))
+WebUI.verifyTextPresent('Format Berkas Tidak Diizinkan', false)
 
 WebUI.delay(5)
 

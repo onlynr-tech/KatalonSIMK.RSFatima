@@ -1,0 +1,100 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>span_Pilih berkas dari komputer</name>
+   <tag></tag>
+   <elementGuidId>762cc288-3550-4453-b7cf-31476ac8ae4d</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>CSS</key>
+         <value></value>
+      </entry>
+      <entry>
+         <key>XPATH</key>
+         <value>//div[@id='modal-impor-pegawai']/div[2]/div/form/div/div/div/div/div/label/span</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>true</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tag</name>
+      <type>Main</type>
+      <value>span</value>
+      <webElementGuid>9ab3e752-ee39-4928-b814-ad076bb8f3a7</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>text</name>
+      <type>Main</type>
+      <value>Pilih berkas dari komputer</value>
+      <webElementGuid>691ba555-bf22-4f63-a50a-cf31e153a05f</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>id(&quot;modal-impor-pegawai&quot;)/div[@class=&quot;flex min-h-full items-center justify-center p-4 text-center sm:p-0&quot;]/div[@class=&quot;relative w-full max-w-lg transform overflow-hidden rounded-2xl bg-white text-left shadow-xl transition-all sm:my-8 border border-slate-200/80&quot;]/form[1]/div[@class=&quot;p-6 space-y-4&quot;]/div[1]/div[@class=&quot;flex justify-center px-6 pt-5 pb-6 border-2 border-slate-300 border-dashed rounded-xl hover:border-[#103B32] transition bg-slate-50/70&quot;]/div[@class=&quot;space-y-2 text-center&quot;]/div[@class=&quot;flex text-xs text-slate-600 justify-center&quot;]/label[@class=&quot;relative cursor-pointer bg-white px-3 py-1.5 rounded-lg border border-slate-300 font-semibold text-[#103B32] hover:bg-slate-50 transition shadow-2xs&quot;]/span[1]</value>
+      <webElementGuid>5b2ecea8-d71a-4936-8e74-406e56739549</webElementGuid>
+   </webElementProperties>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:idRelative</name>
+      <type>Main</type>
+      <value>//div[@id='modal-impor-pegawai']/div[2]/div/form/div/div/div/div/div/label/span</value>
+      <webElementGuid>4a835624-40f6-4ac7-8c02-8a38a8742ade</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='*'])[1]/following::span[1]</value>
+      <webElementGuid>85d6d36f-3483-4c2c-b8d0-8a33890a191e</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='.csv, .xlsx, .xls'])[1]/following::span[2]</value>
+      <webElementGuid>69b96c30-8c23-4d87-99f1-a2e728775438</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='Format Template Kolom:'])[1]/preceding::span[1]</value>
+      <webElementGuid>8b58447e-aa08-453c-ab6f-37e7ecb8708e</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>//*/text()[normalize-space(.)='Pilih berkas dari komputer']/parent::*</value>
+      <webElementGuid>433cb648-245b-427c-8263-39d55c1146f2</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:position</name>
+      <type>Main</type>
+      <value>//div/div/div/label/span</value>
+      <webElementGuid>955b68b2-73f0-4687-ac8a-27723ef9061f</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:customAttributes</name>
+      <type>Main</type>
+      <value>//span[(text() = 'Pilih berkas dari komputer' or . = 'Pilih berkas dari komputer')]</value>
+      <webElementGuid>668d4ac2-5152-4dbb-bc3f-b130d4630569</webElementGuid>
+   </webElementXpaths>
+</WebElementEntity>

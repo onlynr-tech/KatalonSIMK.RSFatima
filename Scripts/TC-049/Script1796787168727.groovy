@@ -20,6 +20,8 @@ import org.openqa.selenium.Keys as Keys
 
 WebUI.openBrowser('')
 
+WebUI.maximizeWindow()
+
 WebUI.navigateToUrl('http://simk-rsfatima.web.id')
 
 WebUI.setText(findTestObject('01_Login/Rekam_Baru/input_Username_login'), '00735')
@@ -42,7 +44,7 @@ WebUI.click(findTestObject('02_Dashboard_Pegawai/Rekam_Baru/a_Perizinan Cuti'))
 
 WebUI.delay(3)
 
-WebUI.click(findTestObject('04_Cuti_dan_Persetujuan/Daftar_dan_Detail_Cuti/a_Detail'))
+WebUI.click(findTestObject('04_Cuti_dan_Persetujuan/Pengajuan_Cuti/a_Detail'))
 
 WebUI.delay(5)
 

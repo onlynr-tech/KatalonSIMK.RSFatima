@@ -20,36 +20,62 @@ import org.openqa.selenium.Keys as Keys
 
 WebUI.openBrowser('')
 
+WebUI.maximizeWindow()
+
 WebUI.navigateToUrl('https://simk-rsfatima.web.id')
 
 WebUI.setText(findTestObject('01_Login/Rekam_Baru/input_Username_login'), '01149')
 
 WebUI.setEncryptedText(findTestObject('01_Login/Rekam_Baru/input_Password_password'), 'l1j0uRz8Wyg=')
 
+WebUI.delay(2)
+
 WebUI.click(findTestObject('01_Login/Rekam_Baru/button_Masuk'))
+
+WebUI.delay(2)
 
 WebUI.click(findTestObject('05_Dashboard_HRD/Menu_dan_Kartu/a_Master Data Pegawai'))
 
+WebUI.delay(2)
+
 WebUI.click(findTestObject('DATA PEGAWAI/Page_Manajemen Data Pegawai - SIMK RS Fatima/a_Tambah Pegawai'), FailureHandling.STOP_ON_FAILURE)
+
+WebUI.delay(2)
 
 WebUI.setText(findTestObject('DATA PEGAWAI/Page_SIMK RS Fatima Parepare/input__nip'), '00735')
 
+WebUI.delay(2)
+
 WebUI.setText(findTestObject('DATA PEGAWAI/Page_SIMK RS Fatima Parepare/input__nama'), 'Sabarina, S.Kep.Ns')
+
+WebUI.delay(2)
 
 WebUI.selectOptionByLabel(findTestObject('DATA PEGAWAI/Page_SIMK RS Fatima Parepare/select_-- Pilih Unit Kerja --              _58630b'), 
     'Bangsal Bernadeth (Umum)', false)
 
+WebUI.delay(2)
+
 WebUI.setText(findTestObject('DATA PEGAWAI/Page_SIMK RS Fatima Parepare/input__jabatan'), 'Perawat Pelaksana')
+
+WebUI.delay(2)
 
 WebUI.selectOptionByLabel(findTestObject('DATA PEGAWAI/Page_SIMK RS Fatima Parepare/select_Pegawai Kontrak (PKWT)              _159cd6'), 
     'Pegawai Tetap', false)
 
+WebUI.delay(2)
+
 WebUI.setText(findTestObject('DATA PEGAWAI/Page_SIMK RS Fatima Parepare/input__tanggal_masuk'), '03-10-2023')
+
+WebUI.delay(2)
 
 WebUI.setText(findTestObject('DATA PEGAWAI/Page_SIMK RS Fatima Parepare/input__no_hp'), '085340168432')
 
+WebUI.delay(2)
+
 WebUI.selectOptionByLabel(findTestObject('DATA PEGAWAI/Page_SIMK RS Fatima Parepare/select_Aktif Bekerja                       _a69635'), 
     'Aktif Bekerja', false)
+
+WebUI.delay(2)
 
 WebUI.click(findTestObject('DATA PEGAWAI/Page_SIMK RS Fatima Parepare/button_Simpan Data Pegawai'))
 

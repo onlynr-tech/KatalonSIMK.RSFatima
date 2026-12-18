@@ -54,9 +54,9 @@ WebUI.click(findTestObject('02_Dashboard_Pegawai/button_Keluar Sistem'))
 
 WebUI.delay(2)
 
-WebUI.setText(findTestObject('01_Login/input_Username_login'), '00648')
+WebUI.setText(findTestObject('01_Login/input_Username_login'), '00474')
 
-WebUI.setEncryptedText(findTestObject('01_Login/input_Password_password'), 'HEMFPTdMY1o=')
+WebUI.setEncryptedText(findTestObject('01_Login/input_Password_password'), 'eCYsmfz0btc=')
 
 WebUI.click(findTestObject('01_Login/button_Masuk'))
 
@@ -66,11 +66,13 @@ WebUI.click(findTestObject('06_Dashboard_Kasub_Kabag/Kabag/a_Persetujuan Cuti'))
 
 WebUI.delay(2)
 
-WebUI.scrollToElement(findTestObject('04_Cuti_dan_Persetujuan/Persetujuan_dan_Peninjauan/a_Tinjau_Syamsyam'), 0)
+WebUI.scrollToElement(findTestObject('04_Cuti_dan_Persetujuan/Persetujuan_dan_Peninjauan/a_Tinjau_Syamsyam'), 3)
 
 WebUI.click(findTestObject('04_Cuti_dan_Persetujuan/Persetujuan_dan_Peninjauan/a_Tinjau_Syamsyam'))
 
 WebUI.delay(2)
+
+WebUI.scrollToElement(findTestObject('04_Cuti_dan_Persetujuan/Persetujuan_dan_Peninjauan/button_Tolak'), 3)
 
 WebUI.click(findTestObject('04_Cuti_dan_Persetujuan/Persetujuan_dan_Peninjauan/button_Tolak'))
 
@@ -100,7 +102,28 @@ WebUI.click(findTestObject('02_Dashboard_Pegawai/a_Perizinan Cuti               
 
 WebUI.delay(3)
 
+WebUI.scrollToElement(findTestObject('04_Cuti_dan_Persetujuan/Daftar_dan_Detail_Cuti/div_Riwayat Permohonan Cuti Anda'), 
+    3)
+
+WebUI.delay(2)
+
 WebUI.verifyTextPresent('Rejected', false)
+
+WebUI.click(findTestObject('02_Dashboard_Pegawai/button_Keluar Sistem'))
+
+WebUI.setText(findTestObject('01_Login/input_Username_login'), '01149')
+
+WebUI.setEncryptedText(findTestObject('01_Login/input_Password_password'), 'l1j0uRz8Wyg=')
+
+WebUI.click(findTestObject('01_Login/button_Masuk'))
+
+WebUI.delay(3)
+
+WebUI.click(findTestObject('06_Dashboard_Kasub_Kabag/Kabag/a_Persetujuan Cuti'))
+
+WebUI.delay(2)
+
+WebUI.verifyTextNotPresent('Syamsyam', false)
 
 WebUI.delay(5)
 

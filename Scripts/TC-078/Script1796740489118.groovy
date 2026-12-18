@@ -20,6 +20,8 @@ import org.openqa.selenium.Keys as Keys
 
 WebUI.openBrowser(null)
 
+WebUI.maximizeWindow()
+
 WebUI.navigateToUrl('https://simk-rsfatima.web.id')
 
 WebUI.setText(findTestObject('01_Login/Rekam_Baru/input_Masukkan Username Anda'), '00005')
@@ -71,7 +73,7 @@ WebUI.selectOptionByLabel(findTestObject('05_Dashboard_HRD/Monitoring_Kontrak/Ne
 
 WebUI.delay(2)
 
-WebUI.setText(findTestObject('05_Dashboard_HRD/Monitoring_Kontrak/New Kontrak/input__tanggal_mulai'), '28/11/2026')
+WebUI.setText(findTestObject('05_Dashboard_HRD/Monitoring_Kontrak/New Kontrak/input__tanggal_mulai'), '07/12/2026')
 
 WebUI.delay(2)
 
@@ -83,11 +85,21 @@ WebUI.click(findTestObject('09_Komponen_Umum/button_Simpan Perubahan'))
 
 WebUI.delay(2)
 
-WebUI.click(findTestObject('07_Manajemen_Data_Pegawai/span_Aktifkan Kembali Akun'))
+WebUI.click(findTestObject('05_Dashboard_HRD/a_Master Data Pegawai'))
+
+WebUI.delay(3)
+
+WebUI.setText(findTestObject('05_Dashboard_HRD/input_Tambah Pegawai_pegawaiSearch'), 'Salpi Tabita')
+
+WebUI.click(findTestObject('07_Manajemen_Data_Pegawai/a_Lihat Detail'))
 
 WebUI.delay(2)
 
-WebUI.click(findTestObject('09_Komponen_Umum/a_Kembali'))
+WebUI.scrollToElement(findTestObject('07_Manajemen_Data_Pegawai/div_Akun Akses Sistem'), 3)
+
+WebUI.delay(3)
+
+WebUI.click(findTestObject('07_Manajemen_Data_Pegawai/button_Aktifkan Kembali Akun'))
 
 WebUI.delay(2)
 
@@ -105,7 +117,7 @@ WebUI.delay(2)
 
 WebUI.click(findTestObject('01_Login/Rekam_Baru/button_Masuk_2'))
 
-WebUI.delay(2)
+WebUI.delay(4)
 
 WebUI.closeBrowser()
 

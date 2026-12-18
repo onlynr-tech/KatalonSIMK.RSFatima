@@ -51,13 +51,13 @@ WebUI.waitForElementClickable(findTestObject('DATA PEGAWAI/Page_SIMK RS Fatima P
 
 WebUI.click(findTestObject('DATA PEGAWAI/Page_SIMK RS Fatima Parepare/button_Ubah Peran'))
 
-WebUI.click(findTestObject('label_Kasub                                                                            Approver Tahap 1'))
+WebUI.click(findTestObject('01_Login/Rekam_Baru/label_Kasub                                                                            Approver Tahap 1'))
 
 WebUI.delay(3)
 
 WebUI.click(findTestObject('07_Manajemen_Data_Pegawai/button_Simpan Peran Akses'))
 
-WebUI.delay(2)
+WebUI.delay(10)
 
 WebUI.closeBrowser()
 

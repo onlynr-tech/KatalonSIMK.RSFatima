@@ -20,19 +20,50 @@ import org.openqa.selenium.Keys as Keys
 
 WebUI.openBrowser(null)
 
+WebUI.maximizeWindow()
+
 WebUI.navigateToUrl('https://simk-rsfatima.web.id')
+
+WebUI.setText(findTestObject('01_Login/Rekam_Baru/input_Masukkan Username Anda'), '00005')
+
+WebUI.setEncryptedText(findTestObject('01_Login/Rekam_Baru/input_Masukkan Password Anda'), 'A2r7hvYg7dQ=')
+
+WebUI.delay(2)
+
+WebUI.click(findTestObject('01_Login/Rekam_Baru/button_Masuk_2'))
+
+WebUI.delay(2)
 
 WebUI.setText(findTestObject('01_Login/Rekam_Baru/input_Masukkan Username Anda'), '01149')
 
 WebUI.setEncryptedText(findTestObject('01_Login/Rekam_Baru/input_Masukkan Password Anda'), 'l1j0uRz8Wyg=')
 
+WebUI.delay(2)
+
 WebUI.click(findTestObject('01_Login/Rekam_Baru/button_Masuk_2'))
 
-WebUI.click(findTestObject('05_Dashboard_HRD/Sidebar_dan_Pencarian/a_Master Data Pegawai'))
+WebUI.delay(2)
 
-WebUI.setText(findTestObject('07_Manajemen_Data_Pegawai/input_Pencarian cepat'), 'johanna')
+WebUI.click(findTestObject('05_Dashboard_HRD/Sidebar_dan_Pencarian/span_Master Data Pegawai'))
 
-WebUI.click(findTestObject('07_Manajemen_Data_Pegawai/span_Cari'))
+WebUI.delay(2)
+
+WebUI.setText(findTestObject('07_Manajemen_Data_Pegawai/input_Ketik nama, NIP, atau jabatan'), 'Selpi Tabita')
+
+WebUI.delay(2)
+
+WebUI.click(findTestObject('DATA PEGAWAI/Page_Manajemen Data Pegawai - SIMK RS Fatima/a_Aktif_Selpi'))
+
+WebUI.delay(2)
+
+WebUI.scrollToElement(findTestObject('DATA PEGAWAI/Page_Manajemen Data Pegawai - SIMK RS Fatima/div_Status Akun_Selpi'), 
+    3)
+
+WebUI.delay(3)
+
+WebUI.verifyTextPresent('Dinonaktifkan', false)
+
+WebUI.delay(5)
 
 WebUI.closeBrowser()
 

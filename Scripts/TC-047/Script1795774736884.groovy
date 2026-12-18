@@ -36,32 +36,13 @@ WebUI.click(findTestObject('06_Dashboard_Kasub_Kabag/Kasub/a_1'))
 
 WebUI.delay(3)
 
-boolean ketemu = false
+WebUI.scrollToElement(findTestObject('06_Dashboard_Kasub_Kabag/Kasub/div_Pengajuan Cuti Baru'), 3)
 
-for (int hal = 1; hal <= 10; hal++) {
-    if (WebUI.verifyTextPresent('Sabarina', false, FailureHandling.OPTIONAL)) {
-        ketemu = true
-
-        break
-    }
-    
-    boolean adaNext = WebUI.verifyElementPresent(findTestObject('06_Dashboard_Kasub_Kabag/Kasub/a_Berikutnya_inline-flex items-center justi_1b5a97'), 
-        2, FailureHandling.OPTIONAL)
-
-    if (!(adaNext)) {
-        break
-    }
-    
-    WebUI.click(findTestObject('06_Dashboard_Kasub_Kabag/Kasub/a_Berikutnya_inline-flex items-center justi_1b5a97'))
-
-    WebUI.delay(2)
-}
-
-WebUI.verifyEqual(ketemu, true)
+WebUI.verifyTextPresent('Sabarina', false)
 
 WebUI.takeScreenshot()
 
-WebUI.delay(3)
+WebUI.delay(5)
 
 WebUI.closeBrowser()
 

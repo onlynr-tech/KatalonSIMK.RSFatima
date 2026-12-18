@@ -37,7 +37,7 @@ WebUI.click(findTestObject('06_Dashboard_Kasub_Kabag/Kabag/a_Konfigurasi Perizin
 WebUI.delay(3)
 
 WebUI.scrollToElement(findTestObject('04_Cuti_dan_Persetujuan/Konfigurasi_SAW/h3_Tingkat Kepentingan Aspek Penilaian'), 
-    0)
+    3)
 
 WebUI.delay(3)
 
@@ -47,7 +47,7 @@ WebUI.delay(2)
 
 WebUI.click(findTestObject('04_Cuti_dan_Persetujuan/Konfigurasi_SAW/button_Rincian Bobot'))
 
-WebUI.delay(3)
+WebUI.delay(5)
 
 WebUI.closeBrowser()
 

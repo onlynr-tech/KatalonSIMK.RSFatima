@@ -120,9 +120,12 @@ WebUI.click(findTestObject('02_Dashboard_Pegawai/a_Perizinan Cuti               
 
 WebUI.delay(2)
 
+WebUI.scrollToElement(findTestObject('04_Cuti_dan_Persetujuan/Daftar_dan_Detail_Cuti/div_Riwayat Permohonan Cuti Anda'), 
+    3)
+
 WebUI.verifyTextPresent('Approved', false)
 
-WebUI.takeScreenshot()
+WebUI.delay(5)
 
-WebUI.delay(2)
+WebUI.closeBrowser()
 

@@ -47,13 +47,11 @@ WebUI.setText(findTestObject('04_Cuti_dan_Persetujuan/Konfigurasi_SAW/input_Bene
 
 WebUI.setText(findTestObject('04_Cuti_dan_Persetujuan/Konfigurasi_SAW/input_Cost_skala_3'), '3')
 
-WebUI.setText(findTestObject('04_Cuti_dan_Persetujuan/Konfigurasi_SAW/input_Benefit_skala_4'), 
-    '6')
+WebUI.setText(findTestObject('04_Cuti_dan_Persetujuan/Konfigurasi_SAW/input_Benefit_skala_4'), '6')
 
 WebUI.setText(findTestObject('04_Cuti_dan_Persetujuan/Konfigurasi_SAW/input_Cost_skala_5'), '4')
 
-WebUI.setText(findTestObject('04_Cuti_dan_Persetujuan/Konfigurasi_SAW/input_Benefit_skala_6'), 
-    '7')
+WebUI.setText(findTestObject('04_Cuti_dan_Persetujuan/Konfigurasi_SAW/input_Benefit_skala_6'), '7')
 
 WebUI.click(findTestObject('04_Cuti_dan_Persetujuan/Konfigurasi_SAW/button_Simpan Perubahan Parameter'))
 
@@ -68,11 +66,11 @@ WebUI.setText(findTestObject('04_Cuti_dan_Persetujuan/Konfigurasi_SAW/input__bat
 WebUI.setText(findTestObject('04_Cuti_dan_Persetujuan/Konfigurasi_SAW/input__batas_dipertimbangkan'), '0,60')
 
 WebUI.scrollToElement(findTestObject('04_Cuti_dan_Persetujuan/Konfigurasi_SAW/div_Tingkat Kepentingan Aspek Penilaian    _a90c95'), 
-    0)
+    3)
 
 WebUI.click(findTestObject('04_Cuti_dan_Persetujuan/Konfigurasi_SAW/button_Simpan Perubahan Parameter'))
 
-WebUI.delay(4)
+WebUI.delay(5)
 
 WebUI.closeBrowser()
 

@@ -20,6 +20,8 @@ import org.openqa.selenium.Keys as Keys
 
 WebUI.openBrowser('')
 
+WebUI.maximizeWindow()
+
 WebUI.navigateToUrl('https://simk-rsfatima.web.id')
 
 WebUI.setText(findTestObject('01_Login/input_Username_login'), '01149')
@@ -27,6 +29,44 @@ WebUI.setText(findTestObject('01_Login/input_Username_login'), '01149')
 WebUI.setEncryptedText(findTestObject('01_Login/input_Password_password'), 'l1j0uRz8Wyg=')
 
 WebUI.click(findTestObject('01_Login/button_Masuk'))
+
+WebUI.delay(3)
+
+WebUI.click(findTestObject('06_Dashboard_Kasub_Kabag/Kasub/a_1'))
+
+WebUI.delay(2)
+
+WebUI.click(findTestObject('05_Dashboard_HRD/Menu_dan_Kartu/a_Monitoring  Kirim Ulang WA               _be5c98'))
+
+WebUI.scrollToElement(findTestObject('08_Notifikasi_dan_Audit_Trail/Notifikasi/button_Kirim Ulang WA_Sherly'), 3)
+
+WebUI.delay(2)
+
+WebUI.click(findTestObject('05_Dashboard_HRD/a_Master Data Pegawai'))
+
+WebUI.delay(3)
+
+WebUI.setText(findTestObject('07_Manajemen_Data_Pegawai/input_Ketik nama, NIP, atau jabatan'), 'Sherly')
+
+WebUI.delay(3)
+
+WebUI.click(findTestObject('07_Manajemen_Data_Pegawai/a_Lihat Detail'))
+
+WebUI.delay(2)
+
+WebUI.click(findTestObject('07_Manajemen_Data_Pegawai/a_Ubah Pegawai'))
+
+WebUI.delay(2)
+
+WebUI.scrollToElement(findTestObject('07_Manajemen_Data_Pegawai/div_Nomor HP  WhatsApp Aktif'), 0)
+
+WebUI.delay(2)
+
+WebUI.setText(findTestObject('07_Manajemen_Data_Pegawai/input__no_hp'), '085954773849')
+
+WebUI.delay(3)
+
+WebUI.click(findTestObject('09_Komponen_Umum/button_Simpan Perubahan'))
 
 WebUI.delay(3)
 
@@ -54,9 +94,7 @@ WebUI.delay(2)
 
 WebUI.verifyTextPresent('WHATSAPP_NOTIFICATION_RESENT', false)
 
-WebUI.takeScreenshot()
-
-WebUI.delay(2)
+WebUI.delay(4)
 
 WebUI.closeBrowser()
 

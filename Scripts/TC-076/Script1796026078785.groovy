@@ -22,21 +22,7 @@ WebUI.openBrowser('')
 
 WebUI.navigateToUrl('https://simk-rsfatima.web.id')
 
-WebUI.setText(findTestObject('01_Login/Rekam_Baru/input_Username_login'), '00003')
-
-WebUI.setEncryptedText(findTestObject('01_Login/Rekam_Baru/input_Password_password'), '8BKEUdMdLmU=')
-
-WebUI.delay(3)
-
-WebUI.click(findTestObject('01_Login/Rekam_Baru/button_Masuk'))
-
-WebUI.delay(3)
-
-WebUI.click(findTestObject('08_Notifikasi_dan_Audit_Trail/Notifikasi/a_7'))
-
-WebUI.delay(3)
-
-WebUI.click(findTestObject('08_Notifikasi_dan_Audit_Trail/Notifikasi/button_Keluar Sistem'))
+WebUI.maximizeWindow()
 
 WebUI.setText(findTestObject('01_Login/Rekam_Baru/input_Username_login'), '01149')
 
@@ -50,7 +36,34 @@ WebUI.delay(3)
 
 WebUI.click(findTestObject('08_Notifikasi_dan_Audit_Trail/Notifikasi/a_7'))
 
+WebUI.delay(2)
+
+WebUI.click(findTestObject('08_Notifikasi_dan_Audit_Trail/Notifikasi/a_Semua Notifikasi'))
+
+WebUI.scrollToElement(findTestObject('08_Notifikasi_dan_Audit_Trail/Notifikasi/div_Peringatan Kontrak 1 Bulan_NasruddinKS'), 
+    2)
+
+WebUI.verifyTextPresent('Nasruddin', false)
+
 WebUI.delay(3)
+
+WebUI.click(findTestObject('08_Notifikasi_dan_Audit_Trail/Notifikasi/button_Keluar Sistem'))
+
+WebUI.delay(3)
+
+WebUI.setText(findTestObject('01_Login/Rekam_Baru/input_Username_login'), '00003')
+
+WebUI.setEncryptedText(findTestObject('01_Login/Rekam_Baru/input_Password_password'), '8BKEUdMdLmU=')
+
+WebUI.delay(3)
+
+WebUI.click(findTestObject('01_Login/Rekam_Baru/button_Masuk'))
+
+WebUI.delay(3)
+
+WebUI.click(findTestObject('08_Notifikasi_dan_Audit_Trail/Notifikasi/a_7'))
+
+WebUI.delay(5)
 
 WebUI.closeBrowser()
 

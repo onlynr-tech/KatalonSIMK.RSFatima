@@ -18,25 +18,59 @@ import com.kms.katalon.core.windows.keyword.WindowsBuiltinKeywords as Windows
 import internal.GlobalVariable as GlobalVariable
 import org.openqa.selenium.Keys as Keys
 
-WebUI.openBrowser(null)
+WebUI.openBrowser('')
+
+WebUI.maximizeWindow()
 
 WebUI.navigateToUrl('https://simk-rsfatima.web.id')
 
-WebUI.setText(findTestObject('01_Login/Rekam_Baru/input_Masukkan Username Anda'), '01149')
+// 1. Login sebagai HRD (01149) untuk cek status akun Sherly, Amk di Master Data Pegawai
+WebUI.setText(findTestObject('01_Login/input_Username_login'), '01149')
 
-WebUI.setEncryptedText(findTestObject('01_Login/Rekam_Baru/input_Masukkan Password Anda'), 'l1j0uRz8Wyg=')
+WebUI.setEncryptedText(findTestObject('01_Login/input_Password_password'), 'l1j0uRz8Wyg=')
 
-WebUI.click(findTestObject('01_Login/Rekam_Baru/button_Masuk_2'))
+WebUI.click(findTestObject('01_Login/button_Masuk'))
 
-WebUI.click(findTestObject('05_Dashboard_HRD/Sidebar_dan_Pencarian/a_Master Data Pegawai'))
+WebUI.delay(3)
 
-WebUI.click(findTestObject('07_Manajemen_Data_Pegawai/div_Johanna Epa, SE.Ak'))
+WebUI.click(findTestObject('05_Dashboard_HRD/a_Master Data Pegawai'))
 
-WebUI.click(findTestObject('07_Manajemen_Data_Pegawai/a_Edit Pegawai'))
+WebUI.delay(2)
 
-WebUI.setText(findTestObject('05_Dashboard_HRD/Monitoring_Kontrak_dan_Laporan/input_Tanggal Berakhir Masa Kontrak _'), '02/12/2027')
+WebUI.setText(findTestObject('07_Manajemen_Data_Pegawai/input_Ketik nama, NIP, atau jabatan'), 'Sherly')
 
-WebUI.click(findTestObject('09_Komponen_Umum/button_Simpan Perubahan'))
+WebUI.delay(2)
+
+WebUI.click(findTestObject('07_Manajemen_Data_Pegawai/a_Lihat Detail'))
+
+WebUI.delay(2)
+
+WebUI.scrollToElement(findTestObject('07_Manajemen_Data_Pegawai/div_Akun Akses Sistem'), 3)
+
+WebUI.verifyTextPresent('Pegawai Tetap', false)
+
+WebUI.delay(2)
+
+WebUI.verifyTextPresent('Aktif', false)
+
+WebUI.delay(2)
+
+WebUI.click(findTestObject('07_Manajemen_Data_Pegawai/button_Keluar Sistem'))
+
+WebUI.delay(2)
+
+// 2. Uji login langsung menggunakan akun Pegawai Tetap (00905 - Sherly, Amk)
+WebUI.setText(findTestObject('01_Login/input_Username_login'), '00905')
+
+WebUI.setText(findTestObject('01_Login/input_Password_password'), '00905')
+
+WebUI.click(findTestObject('01_Login/button_Masuk'))
+
+WebUI.delay(3)
+
+WebUI.verifyTextPresent('Sherly', false)
+
+WebUI.delay(3)
 
 WebUI.closeBrowser()
 
